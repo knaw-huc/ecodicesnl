@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd:CMD xmlns:clariah="http://www.clariah.eu/" xmlns:cmd="http://www.clarin.eu/cmd/1"
+    xmlns:cue="http://www.clarin.eu/cmd/cues/1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="             http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd             http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 https://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd"
+    CMDVersion="1.2">
+    <cmd:Header>
+        <cmd:MdCreator>test</cmd:MdCreator>
+        <cmd:MdCreationDate>2026-07-21</cmd:MdCreationDate>
+        <cmd:MdSelfLink>http://example.com/test</cmd:MdSelfLink>
+        <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+        <cmd:MdCollectionDisplayName/>
+    </cmd:Header>
+    <cmd:Resources>
+        <cmd:ResourceProxyList/>
+        <cmd:JournalFileProxyList/>
+        <cmd:ResourceRelationList/>
+        <cmd:IsPartOfList/>
+    </cmd:Resources>
+    <cmd:Components>
+        <cmdp:eCodices
+            xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+            <cmdp:Title>
+                <cmdp:status>Te doen<!--also valid: In bewerking, Klaar, Gecontroleerd--></cmdp:status>
+                <!--cmdp:verhuisdoos_title is optional!-->
+                <cmdp:verhuisdoos_title>test[verhuisdoos_title]</cmdp:verhuisdoos_title>
+                <cmdp:title>test[title]</cmdp:title>
+                <cmdp:creator>test[creator]</cmdp:creator>
+            </cmdp:Title>
+            <cmdp:Publication>
+                <cmdp:publisher>test[publisher]</cmdp:publisher>
+                <!--cmdp:manifestUri is optional!-->
+                <cmdp:manifestUri>test[manifestUri]</cmdp:manifestUri>
+            </cmdp:Publication>
+            <cmdp:Source>
+                <cmdp:MsIdentifier>
+                    <cmdp:settlement>Den Haag<!--also valid: Deventer, Leeuwarden, Rotterdam, Nijmegen--></cmdp:settlement>
+                    <cmdp:repository>House of the Book<!--also valid: Athenaeum Library, Tresoar, Radboud University, KB National Library of the Netherlands, Rotterdam Central Library--></cmdp:repository>
+                    <cmdp:shelfmark>test[shelfmark]</cmdp:shelfmark>
+                    <!--cmdp:formerShelfmark is optional!-->
+                    <cmdp:formerShelfmark>test[formerShelfmark]</cmdp:formerShelfmark>
+                </cmdp:MsIdentifier>
+                <cmdp:ManuscriptDescription>
+                    <cmdp:Summary>
+                        <!--cmdp:verhuisdoos_summary is optional!-->
+                        <cmdp:verhuisdoos_summary>test[verhuisdoos_summary]</cmdp:verhuisdoos_summary>
+                        <cmdp:summary>test[summary]</cmdp:summary>
+                    </cmdp:Summary>
+                    <cmdp:Contents>
+                        <cmdp:textLang>
+                            <!--cmdp:verhuisdoos_textLang is optional!-->
+                            <cmdp:verhuisdoos_textLang>test[verhuisdoos_textLang]</cmdp:verhuisdoos_textLang>
+                            <cmdp:textLang>Dutch<!--also valid: Latin, Icelandic, Undetermined, French, German, Middle Low German, Hebrew, Ancient Greek, Italian, Old Frisian, Yiddish, Miscellaneous, Gaelic, Arabic, Spanish, English, Provencal, Old Irish--></cmdp:textLang>
+                            <!--cmdp:otherLang is optional!-->
+                            <cmdp:otherLang>Dutch<!--also valid: Latin, Icelandic, Undetermined, French, German, Middle Low German, Hebrew, Ancient Greek, Italian, Old Frisian, Yiddish, Miscellaneous, Gaelic, Arabic, Spanish, English, Provencal, Old Irish--></cmdp:otherLang>
+                            <!--cmdp:note is optional!-->
+                            <cmdp:note>test[note]</cmdp:note>
+                        </cmdp:textLang>
+                        <!--cmdp:Item is optional!-->
+                        <cmdp:Item>
+                            <!--cmdp:verhuisdoos_item is optional!-->
+                            <cmdp:verhuisdoos_item>test[verhuisdoos_item]</cmdp:verhuisdoos_item>
+                            <cmdp:locusFrom>test[locusFrom]</cmdp:locusFrom>
+                            <cmdp:locusTo>test[locusTo]</cmdp:locusTo>
+                            <cmdp:itemOrder>1<!--also valid: 2, 3, 4, 5, 6, 7, 8, 9, 10--></cmdp:itemOrder>
+                            <cmdp:Title>
+                                <!--cmdp:verhuisdoos_title is optional!-->
+                                <cmdp:verhuisdoos_title>test[verhuisdoos_title]</cmdp:verhuisdoos_title>
+                                <cmdp:title>test[title]</cmdp:title>
+                                <!--cmdp:altTitle is optional!-->
+                                <cmdp:altTitle>test[altTitle]</cmdp:altTitle>
+                                <!--cmdp:title_uri is optional!-->
+                                <cmdp:title_uri>test[title_uri]</cmdp:title_uri>
+                            </cmdp:Title>
+                            <!--cmdp:Author is optional!-->
+                            <cmdp:Author>
+                                <!--cmdp:verhuisdoos_author is optional!-->
+                                <cmdp:verhuisdoos_author>test[verhuisdoos_author]</cmdp:verhuisdoos_author>
+                                <!--cmdp:author is optional!-->
+                                <cmdp:author>test[author]</cmdp:author>
+                                <!--cmdp:uri is optional!-->
+                                <cmdp:uri>test[uri]</cmdp:uri>
+                                <!--cmdp:authorStatus is optional!-->
+                                <cmdp:authorStatus>Named in
+                                    manuscript<!--also valid: Attributed, Anonymous--></cmdp:authorStatus>
+                                <!--cmdp:authorQualification is optional!-->
+                                <cmdp:authorQualification>Accepted
+                                    attribution<!--also valid: Traditional attribution, Pseudonymous, Dubious--></cmdp:authorQualification>
+                                <!--cmdp:scribalContext is optional!-->
+                                <cmdp:scribalContext>Original
+                                    scribe<!--also valid: Later hand--></cmdp:scribalContext>
+                                <!--cmdp:note is optional!-->
+                                <cmdp:note>test[note]</cmdp:note>
+                            </cmdp:Author>
+                            <!--cmdp:Translator is optional!-->
+                            <cmdp:Translator>
+                                <!--cmdp:translator is optional!-->
+                                <cmdp:translator>test[translator]</cmdp:translator>
+                                <!--cmdp:uri is optional!-->
+                                <cmdp:uri>test[uri]</cmdp:uri>
+                                <!--cmdp:translatorStatus is optional!-->
+                                <cmdp:translatorStatus>Named in
+                                    manuscript<!--also valid: Attributed, Anonymous--></cmdp:translatorStatus>
+                                <!--cmdp:authorQualification is optional!-->
+                                <cmdp:authorQualification>Accepted
+                                    attribution<!--also valid: Traditional attribution, Pseudonymous, Dubious--></cmdp:authorQualification>
+                                <!--cmdp:scribalContext is optional!-->
+                                <cmdp:scribalContext>Original
+                                    scribe<!--also valid: Later hand--></cmdp:scribalContext>
+                            </cmdp:Translator>
+                            <!--cmdp:Class is optional!-->
+                            <cmdp:Class>
+                                <!--cmdp:verhuisdoos_class is optional!-->
+                                <cmdp:verhuisdoos_class>test[verhuisdoos_class]</cmdp:verhuisdoos_class>
+                                <cmdp:class>test[class]</cmdp:class>
+                            </cmdp:Class>
+                            <!--cmdp:Colophon is optional!-->
+                            <cmdp:Colophon>
+                                <cmdp:locusFrom>test[locusFrom]</cmdp:locusFrom>
+                                <cmdp:locusTo>test[locusTo]</cmdp:locusTo>
+                                <!--cmdp:colText is optional!-->
+                                <cmdp:colText>test[colText]</cmdp:colText>
+                                <!--cmdp:Person is optional!-->
+                                <cmdp:Person>
+                                    <cmdp:name>test[name]</cmdp:name>
+                                    <!--cmdp:uri is optional!-->
+                                    <cmdp:uri>test[uri]</cmdp:uri>
+                                    <cmdp:personType>Dedicatee<!--also valid: Dedicator, Scribe, Owner, Unknown--></cmdp:personType>
+                                    <!--cmdp:personStatus is optional!-->
+                                    <cmdp:personStatus>Named in
+                                        manuscript<!--also valid: Attributed--></cmdp:personStatus>
+                                </cmdp:Person>
+                            </cmdp:Colophon>
+                            <cmdp:Note>
+                                <!--cmdp:verhuisdoos_note is optional!-->
+                                <cmdp:verhuisdoos_note>test[verhuisdoos_note]</cmdp:verhuisdoos_note>
+                                <!--cmdp:note is optional!-->
+                                <cmdp:note>test[note]</cmdp:note>
+                            </cmdp:Note>
+                        </cmdp:Item>
+                    </cmdp:Contents>
+                </cmdp:ManuscriptDescription>
+                <cmdp:PhysDesc>
+                    <cmdp:ObjectDesc>
+                        <cmdp:form>Codex<!--also valid: Scroll, Leaf, Wax tablet, Fragment, Other, Unknown--></cmdp:form>
+                        <!--cmdp:additions is optional!-->
+                        <cmdp:additions>test[additions]</cmdp:additions>
+                        <!--cmdp:accMat is optional!-->
+                        <cmdp:accMat>test[accMat]</cmdp:accMat>
+                        <!--cmdp:Collation is optional!-->
+                        <cmdp:Collation>
+                            <cmdp:verhuisdoos_collation>test[verhuisdoos_collation]</cmdp:verhuisdoos_collation>
+                            <!--cmdp:collation is optional!-->
+                            <cmdp:collation>test[collation]</cmdp:collation>
+                        </cmdp:Collation>
+                    </cmdp:ObjectDesc>
+                    <cmdp:Part>
+                        <!--cmdp:verhuisdoos_partTitle is optional!-->
+                        <cmdp:verhuisdoos_partTitle>test[verhuisdoos_partTitle]</cmdp:verhuisdoos_partTitle>
+                        <!--cmdp:PartTitle is optional!-->
+                        <cmdp:PartTitle>
+                            <cmdp:shelfmarkPlusPageRange>test[shelfmarkPlusPageRange]</cmdp:shelfmarkPlusPageRange>
+                        </cmdp:PartTitle>
+                        <!--cmdp:SupportDesc is optional!-->
+                        <cmdp:SupportDesc>
+                            <!--cmdp:condition is optional!-->
+                            <cmdp:condition>test[condition]</cmdp:condition>
+                            <!--cmdp:foliation is optional!-->
+                            <cmdp:foliation>test[foliation]</cmdp:foliation>
+                            <cmdp:Material>
+                                <!--cmdp:verhuisdoos_material is optional!-->
+                                <cmdp:verhuisdoos_material>test[verhuisdoos_material]</cmdp:verhuisdoos_material>
+                                <cmdp:material>Parchment<!--also valid: Paper, Parchment and paper, Papyrus, Wood and wax, Other, Unknown--></cmdp:material>
+                                <!--cmdp:note is optional!-->
+                                <cmdp:note>test[note]</cmdp:note>
+                            </cmdp:Material>
+                            <cmdp:Extent>
+                                <cmdp:MeasureLeavesCount>
+                                    <cmdp:type>leavesCount<!--also valid: pagesCount, membranesCount--></cmdp:type>
+                                    <!--cmdp:verhuisdoos_measure is optional!-->
+                                    <cmdp:verhuisdoos_measure>test[verhuisdoos_measure]</cmdp:verhuisdoos_measure>
+                                    <!--cmdp:measure is optional!-->
+                                    <cmdp:measure>test[measure]</cmdp:measure>
+                                </cmdp:MeasureLeavesCount>
+                                <!--cmdp:MeasurePageDimensions is optional!-->
+                                <cmdp:MeasurePageDimensions>
+                                    <!--cmdp:verhuisdoos_measure is optional!-->
+                                    <cmdp:verhuisdoos_measure>test[verhuisdoos_measure]</cmdp:verhuisdoos_measure>
+                                    <!--cmdp:height is optional!-->
+                                    <cmdp:height>test[height]</cmdp:height>
+                                    <!--cmdp:width is optional!-->
+                                    <cmdp:width>test[width]</cmdp:width>
+                                </cmdp:MeasurePageDimensions>
+                            </cmdp:Extent>
+                        </cmdp:SupportDesc>
+                        <cmdp:LayoutDesc>
+                            <cmdp:Layout>
+                                <!--cmdp:verhuisdoos_layout is optional!-->
+                                <cmdp:verhuisdoos_layout>test[verhuisdoos_layout]</cmdp:verhuisdoos_layout>
+                                <cmdp:Columns>
+                                    <!--cmdp:verhuisdoos_columns is optional!-->
+                                    <cmdp:verhuisdoos_columns>test[verhuisdoos_columns]</cmdp:verhuisdoos_columns>
+                                    <!--cmdp:columns is optional!-->
+                                    <cmdp:columns>test[columns]</cmdp:columns>
+                                </cmdp:Columns>
+                                <cmdp:WrittenLines>
+                                    <!--cmdp:verhuisdoos_writtenLines is optional!-->
+                                    <cmdp:verhuisdoos_writtenLines>test[verhuisdoos_writtenLines]</cmdp:verhuisdoos_writtenLines>
+                                    <!--cmdp:writtenLines is optional!-->
+                                    <cmdp:writtenLines>test[writtenLines]</cmdp:writtenLines>
+                                </cmdp:WrittenLines>
+                                <!--cmdp:MeasureTextBlock is optional!-->
+                                <cmdp:MeasureTextBlock>
+                                    <!--cmdp:verhuisdoos_measure is optional!-->
+                                    <cmdp:verhuisdoos_measure>test[verhuisdoos_measure]</cmdp:verhuisdoos_measure>
+                                    <!--cmdp:height is optional!-->
+                                    <cmdp:height>test[height]</cmdp:height>
+                                    <!--cmdp:width is optional!-->
+                                    <cmdp:width>test[width]</cmdp:width>
+                                </cmdp:MeasureTextBlock>
+                            </cmdp:Layout>
+                        </cmdp:LayoutDesc>
+                        <cmdp:HandDesc>
+                            <cmdp:HandNote>
+                                <!--cmdp:script is optional!-->
+                                <cmdp:script>Rustic capitals<!--also valid: Square capitals, Precaroline minuscule, Uncial, Half uncial, Carolingian minuscule, Visigothic minuscule, Insular minuscule, Beneventan minuscule, Praegothic, Gothic textualis, Gothic textualis Southern style, Gothic textualis Northern style, Hybrida, Cursiva, Cursiva Type A, Cursiva Type C, Cursiva Type AC, Cursiva Type Anglicana, Cursiva Type Bourguignonne, Humanistica, Cursiv humanistic script, Formal humanistic script, Other--></cmdp:script>
+                                <!--cmdp:verhuisdoos_handNote is optional!-->
+                                <cmdp:verhuisdoos_handNote>test[verhuisdoos_handNote]</cmdp:verhuisdoos_handNote>
+                                <!--cmdp:handNote is optional!-->
+                                <cmdp:handNote>test[handNote]</cmdp:handNote>
+                                <!--cmdp:Locus is optional!-->
+                                <cmdp:Locus>
+                                    <cmdp:locus>test[locus]</cmdp:locus>
+                                    <cmdp:from>test[from]</cmdp:from>
+                                    <cmdp:to>test[to]</cmdp:to>
+                                </cmdp:Locus>
+                            </cmdp:HandNote>
+                            <!--cmdp:Person is optional!-->
+                            <cmdp:Person>
+                                <cmdp:name>test[name]</cmdp:name>
+                                <!--cmdp:uri is optional!-->
+                                <cmdp:uri>test[uri]</cmdp:uri>
+                                <cmdp:personType>Annotator<!--also valid: Scribe, Owner, Collective, Unknown--></cmdp:personType>
+                                <!--cmdp:personStatus is optional!-->
+                                <cmdp:personStatus>Named in
+                                    manuscript<!--also valid: Attributed--></cmdp:personStatus>
+                            </cmdp:Person>
+                        </cmdp:HandDesc>
+                        <!--cmdp:MusicNotation is optional!-->
+                        <cmdp:MusicNotation>
+                            <!--cmdp:verhuisdoos_musicNotation is optional!-->
+                            <cmdp:verhuisdoos_musicNotation>test[verhuisdoos_musicNotation]</cmdp:verhuisdoos_musicNotation>
+                            <cmdp:musicNotation>staffed notation<!--also valid: neumes (unstaffed), tabulature, Hufnagelschrift, Square notation, other--></cmdp:musicNotation>
+                            <!--cmdp:note is optional!-->
+                            <cmdp:note>test[note]</cmdp:note>
+                        </cmdp:MusicNotation>
+                        <!--cmdp:DecoDesc is optional!-->
+                        <cmdp:DecoDesc>
+                            <!--cmdp:verhuisdoos_decoNote is optional!-->
+                            <cmdp:verhuisdoos_decoNote>test[verhuisdoos_decoNote]</cmdp:verhuisdoos_decoNote>
+                            <cmdp:decoNote>test[decoNote]</cmdp:decoNote>
+                            <cmdp:DecoElement>
+                                <cmdp:decoType>(decorated) canon
+                                    tables<!--also valid: border decoration, cadel letters, coats of arms, decorated initials, drawings, historiated initials, miniatures, pen-flourished initials, penwork, other--></cmdp:decoType>
+                                <!--cmdp:Locus is optional!-->
+                                <cmdp:Locus>
+                                    <cmdp:locus>test[locus]</cmdp:locus>
+                                    <!--cmdp:from is optional!-->
+                                    <cmdp:from>test[from]</cmdp:from>
+                                    <!--cmdp:to is optional!-->
+                                    <cmdp:to>test[to]</cmdp:to>
+                                </cmdp:Locus>
+                            </cmdp:DecoElement>
+                            <!--cmdp:Person is optional!-->
+                            <cmdp:Person>
+                                <cmdp:name>test[name]</cmdp:name>
+                                <!--cmdp:uri is optional!-->
+                                <cmdp:uri>test[uri]</cmdp:uri>
+                                <cmdp:personType>Illuminator<!--also valid: Penwork decorator, Unknown--></cmdp:personType>
+                                <!--cmdp:personStatus is optional!-->
+                                <cmdp:personStatus>Named in
+                                    manuscript<!--also valid: Attributed--></cmdp:personStatus>
+                            </cmdp:Person>
+                        </cmdp:DecoDesc>
+                    </cmdp:Part>
+                    <!--cmdp:BindingDesc is optional!-->
+                    <cmdp:BindingDesc>
+                        <!--cmdp:Binding is optional!-->
+                        <cmdp:Binding>
+                            <!--cmdp:verhuisdoos_binding is optional!-->
+                            <cmdp:verhuisdoos_binding>test[verhuisdoos_binding]</cmdp:verhuisdoos_binding>
+                            <!--cmdp:bindingDescription is optional!-->
+                            <cmdp:bindingDescription>test[bindingDescription]</cmdp:bindingDescription>
+                            <!--cmdp:notBefore is optional!-->
+                            <cmdp:notBefore>test[notBefore]</cmdp:notBefore>
+                            <!--cmdp:notAfter is optional!-->
+                            <cmdp:notAfter>test[notAfter]</cmdp:notAfter>
+                            <!--cmdp:date is optional!-->
+                            <cmdp:date>test[date]</cmdp:date>
+                        </cmdp:Binding>
+                        <!--cmdp:Person is optional!-->
+                        <cmdp:Person>
+                            <cmdp:name>test[name]</cmdp:name>
+                            <!--cmdp:uri is optional!-->
+                            <cmdp:uri>test[uri]</cmdp:uri>
+                            <cmdp:personType>Binder<!--also valid: Conservator, Unknown--></cmdp:personType>
+                        </cmdp:Person>
+                    </cmdp:BindingDesc>
+                </cmdp:PhysDesc>
+                <cmdp:History>
+                    <!--cmdp:Origin is optional!-->
+                    <cmdp:Origin>
+                        <cmdp:Part>
+                            <!--cmdp:verhuisdoos_origin is optional!-->
+                            <cmdp:verhuisdoos_origin>test[verhuisdoos_origin]</cmdp:verhuisdoos_origin>
+                            <cmdp:origPlace>test[origPlace]</cmdp:origPlace>
+                            <cmdp:placeUri>test[placeUri]</cmdp:placeUri>
+                            <cmdp:origDate>test[origDate]</cmdp:origDate>
+                            <!--cmdp:notBefore is optional!-->
+                            <cmdp:notBefore>test[notBefore]</cmdp:notBefore>
+                            <!--cmdp:notAfter is optional!-->
+                            <cmdp:notAfter>test[notAfter]</cmdp:notAfter>
+                            <!--cmdp:note is optional!-->
+                            <cmdp:note>test[note]</cmdp:note>
+                        </cmdp:Part>
+                    </cmdp:Origin>
+                    <!--cmdp:Provenance is optional!-->
+                    <cmdp:Provenance>
+                        <!--cmdp:verhuisdoos_provenance is optional!-->
+                        <cmdp:verhuisdoos_provenance>test[verhuisdoos_provenance]</cmdp:verhuisdoos_provenance>
+                        <!--cmdp:provenance is optional!-->
+                        <cmdp:provenance>test[provenance]</cmdp:provenance>
+                        <!--cmdp:provenanceUri is optional!-->
+                        <cmdp:provenanceUri>test[provenanceUri]</cmdp:provenanceUri>
+                        <!--cmdp:note is optional!-->
+                        <cmdp:note>test[note]</cmdp:note>
+                        <!--cmdp:PersName is optional!-->
+                        <cmdp:PersName>
+                            <!--cmdp:verhuisdoos_persName is optional!-->
+                            <cmdp:verhuisdoos_persName>test[verhuisdoos_persName]</cmdp:verhuisdoos_persName>
+                            <!--cmdp:persName is optional!-->
+                            <cmdp:persName>test[persName]</cmdp:persName>
+                            <!--cmdp:personUri is optional!-->
+                            <cmdp:personUri>test[personUri]</cmdp:personUri>
+                            <cmdp:personType>Former
+                                owner<!--also valid: Annotator, Auctioneer, Unknown--></cmdp:personType>
+                        </cmdp:PersName>
+                    </cmdp:Provenance>
+                    <!--cmdp:Acquisition is optional!-->
+                    <cmdp:Acquisition>
+                        <!--cmdp:verhuisdoos_acquisition is optional!-->
+                        <cmdp:verhuisdoos_acquisition>test[verhuisdoos_acquisition]</cmdp:verhuisdoos_acquisition>
+                        <!--cmdp:acquisition is optional!-->
+                        <cmdp:acquisition>test[acquisition]</cmdp:acquisition>
+                        <!--cmdp:acquisitionUri is optional!-->
+                        <cmdp:acquisitionUri>test[acquisitionUri]</cmdp:acquisitionUri>
+                        <!--cmdp:PersName is optional!-->
+                        <cmdp:PersName>
+                            <!--cmdp:verhuisdoos_persName is optional!-->
+                            <cmdp:verhuisdoos_persName>test[verhuisdoos_persName]</cmdp:verhuisdoos_persName>
+                            <!--cmdp:persName is optional!-->
+                            <cmdp:persName>test[persName]</cmdp:persName>
+                            <!--cmdp:personUri is optional!-->
+                            <cmdp:personUri>test[personUri]</cmdp:personUri>
+                            <cmdp:personType>Former
+                                owner<!--also valid: Annotator, Auctioneer, Book seller, Unknown--></cmdp:personType>
+                        </cmdp:PersName>
+                    </cmdp:Acquisition>
+                </cmdp:History>
+                <cmdp:Additional>
+                    <cmdp:Availability>
+                        <cmdp:state>Free<!--also valid: Licence CC-BY-4.0, other--></cmdp:state>
+                        <cmdp:licence>test[licence]</cmdp:licence>
+                        <cmdp:licenceUri>test[licenceUri]</cmdp:licenceUri>
+                    </cmdp:Availability>
+                    <!--cmdp:Bibliography is optional!-->
+                    <cmdp:Bibliography>
+                        <!--cmdp:onlineResource is optional!-->
+                        <cmdp:onlineResource>test[onlineResource]</cmdp:onlineResource>
+                        <!--cmdp:verhuisdoos_bibliography is optional!-->
+                        <cmdp:verhuisdoos_bibliography>test[verhuisdoos_bibliography]</cmdp:verhuisdoos_bibliography>
+                        <!--cmdp:note is optional!-->
+                        <cmdp:note>test[note]</cmdp:note>
+                        <cmdp:Bibliography>
+                            <cmdp:shortTitle>test[shortTitle]</cmdp:shortTitle>
+                            <cmdp:zoteroGroupItemLink>test[zoteroGroupItemLink]</cmdp:zoteroGroupItemLink>
+                            <!--cmdp:pageRange is optional!-->
+                            <cmdp:pageRange>test[pageRange]</cmdp:pageRange>
+                        </cmdp:Bibliography>
+                    </cmdp:Bibliography>
+                </cmdp:Additional>
+            </cmdp:Source>
+        </cmdp:eCodices>
+    </cmd:Components>
+</cmd:CMD>
