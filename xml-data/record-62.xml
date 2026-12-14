@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1796830144">2026-12-09</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://62</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Centrale Bibliotheek, 96 G 12</cmdp:title>
+            <cmdp:creator>T. Kiewiet</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96G12/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 G 12</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Early 15th-century parchment Book of hours and prayer book from Utrecht in a contemporary leather binding. With miniatures, decorated initials, border decoration, and pen-flourished initials in Utrecht style. Formerly owned by the city of Amsterdam in c. 1430.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>008r</cmdp:locusFrom>
+                     <cmdp:locusTo>369r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of hours and prayer book</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Coat of arms of city of Amsterdam on fols. 24r and 26r</cmdp:additions>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>370</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>127 mm</cmdp:height>
+                           <cmdp:width>88 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>12</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>57 mm</cmdp:height>
+                           <cmdp:width>37 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Miniatures, decorated initials, border decoration, pen-flourished initials in Utrecht style, and rubrics. Localisation and date according to Korteweg et al. (1992) and based on the style of the decoration. Decoration carried out over several years. Illustrated by the Master of the Brno Speculum and the Masters of Zweder van Culemborg (later additions)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:Person>
+                        <cmdp:name>Master of the Brno Speculum</cmdp:name>
+                        <cmdp:uri>http://viaf.org/viaf/95756815</cmdp:uri>
+                        <cmdp:personType>Illuminator</cmdp:personType>
+                        <cmdp:personStatus>Attributed</cmdp:personStatus>
+                     </cmdp:Person>
+                     <cmdp:Person>
+                        <cmdp:name>Masters of Zweder van Culemborg</cmdp:name>
+                        <cmdp:uri>https://www.wikidata.org/entity/Q1516034</cmdp:uri>
+                        <cmdp:personType>Illuminator</cmdp:personType>
+                        <cmdp:personStatus>Attributed</cmdp:personStatus>
+                     </cmdp:Person>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Medieval binding, contemporary, blind tooled, with metal remnants of two clasps</cmdp:bindingDescription>
+                     <cmdp:notBefore>1415</cmdp:notBefore>
+                     <cmdp:notAfter>1430</cmdp:notAfter>
+                     <cmdp:date>[c. 1415-1420 and c. 1425-1430]</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Utrecht (?)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q803</cmdp:placeUri>
+                     <cmdp:origDate>[c. 1415-1420 and c. 1425-1430]</cmdp:origDate>
+                     <cmdp:notBefore>1415</cmdp:notBefore>
+                     <cmdp:notAfter>1430</cmdp:notAfter>
+                     <cmdp:note>Localisation and date according to Korteweg et al. (1992) and based on the style of the decoration. Decoration carried out over several years. Van Heel (1948) dates the ms. c. 1460</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>The book was owned by the city of Amsterdam in c. 1430: ff. 24r and 26r contain the city's coat of arms. It was owned by the beguines of the Round Beguinage (Ronde Begijnhof), Amsterdam, in the 16th century (note on flyleaf), but also has a 16-century note of ownership of Trin Teunisdr. On f. 3r</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>City of Amsterdam</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Begijnhof</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q1629214</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Trin Teunisdochter</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Purchased from H. Oppermann, Basel, in 1933</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>H. Oppermann</cmdp:persName>
+                     <cmdp:personType>Book seller</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Heel 1948, pp. 34-38
+Defoer e.a. (1989), no. 20
+Korteweg et al. (1992), no. 6
+Stooker &amp; Verbeij 1997, no. 53</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

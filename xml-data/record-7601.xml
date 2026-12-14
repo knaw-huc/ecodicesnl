@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778174590">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://7601</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 10 T 1</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 10 T 1 KL</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen, I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/9af62909-84b2-a4ec-2b5e-3829521059e5</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>10 T 1 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>One leaf missing between ff. 8 and 9 and one between 29 and 30</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This 15th-century parchment manuscript contains a Gospel harmony in Latin attributed to Jean Gerson. The manuscript features pen-flourished initials in red and blue in the style of the IJssel region. A note on the opening flyleaf (f. 1r) suggests the monastery of Windesheim near Deventer as its place of origin.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 10 T 1</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>005r</cmdp:locusFrom>
+                     <cmdp:locusTo>109v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Monotessaron (Gospel harmony)</cmdp:title>
+                        <cmdp:title_uri>https://viaf.org/en/viaf/293447170</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Jean Gerson</cmdp:author>
+                        <cmdp:uri>https://viaf.org/en/viaf/100160310</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>fol. 5r: Incipit prohemium seu prologus in concordancias euangeliorum [...] quas intitulauit Monotesseron. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>003r</cmdp:locusFrom>
+                     <cmdp:locusTo>004v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>table of contents with lessons according to the liturgical calendar (incomplete)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>I+109+I (paper flyleaves)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Missing one leaf between ff. 8 and 9 and one leaf between 29 and 30</cmdp:condition>
+                     <cmdp:foliation>Contemporary foliation in Roman numerals in red ink begins on fol. 5r. Fol. v (between fols. 8 and 9) and fol. xxvij (between fols. 29 and 30) are missing, as a result of which the old foliation ends with Ciiij on fol. 106r.</cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>109</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>212 mm</cmdp:height>
+                           <cmdp:width>146 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>32</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>145 mm</cmdp:height>
+                           <cmdp:width>92 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 32 lines, littera hybrida</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>1 decorated initial over 8 lines, 1 decorated initial over 7 lines, border decoration, initials over 3 lines. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Paper-covered boards, probably eighteenth-century, marbled paper, red leather spine, four raised bands</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), first half or third quarter of the 15th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJsselregion (Zwolle-Zutphen), Windesheim?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>first half or third quarter of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1475</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Ownership by the Canons Regular of St. Mary, Windesheim, based on a note at the beginning of the manuscript. Perhaps also copied there</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Ownership by the Canons Regular of St. Mary, Windesheim, based on a note at the beginning of the manuscript. Perhaps also copied there.</cmdp:provenance>
+                  <cmdp:note>Note on fol. 1r: "Liber monasterij beate marie virginis in windesem prope zwollis Ordinis Canonicorum Regularium."</cmdp:note>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1820 with the collection of the Academia Gelro-Zuthphanica in Harderwijk</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1820 with the collection of the Academia Gelro-Zuthphanica in Harderwijk. Provenance from Harderwijk indicated by the stamp “ACAD.GEL-ZUT.” on the top edge and on fol. 1r.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/9af62909-84b2-a4ec-2b5e-3829521059e5/media/22a08ab0-bc96-05e2-5d30-ea3464230eb4?mode=detail</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314759</cmdp:onlineResource>
+                  <cmdp:note>E. Scheidius, Catalogus bibliothecae secundum ordinem pluteorum. Harderwijk, 1792 ("Concordantiae Evangeliorum collectae per Venerab. Magistrum J. Gerson. mss. in pergameno"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. Daventriae 1832, no. 1711; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 6; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

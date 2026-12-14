@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778485215">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1350573047</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 351
+Nijmegen, Radboud University copy
+Compendium veritatis theologiae /
+(Hs 351)
+Historiae parvae de historiis majoribus extractae
+(ff. 3r-77r) Compendium veritatis theologiae / Hugo Argentinensis (Hugo Ripelinus Argentoratus or Hugo Ripelin of Strasbourg). -- (ff. 77r-122v) Historiae parvae de historiis majoribus extractae. -- (f. 122v) Note by the copiist. -- (ff. 122v-124v) List of contents of the Historiae parvae de historiis majoribus extractae (incomplete).
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 351</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/89938/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 351</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript contains two theological texts in Latin, and a list of contents for one of those texts: the Compendium veritatis theologiae by Hugo Argentinensis, and the Historiae parvae de historiis majoribus extractae with a list of contents of the Historiae parvae de historiis majoribus extractae (incomplete). Based on the script and the style of illustrations, the manuscript is likely made in Germany. It is dated in the second half of the thirteenth century, but the illustrations, which are later added, are made in the first quarter of the fifteenth century. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 3r-77r) Compendium veritatis theologiae / Hugo Argentinensis (Hugo Ripelinus Argentoratus or Hugo Ripelin of Strasbourg). -- (ff. 77r-122v) Historiae parvae de historiis majoribus extractae. -- (f. 122v) Note by the copiist. -- (ff. 122v-124v) List of contents of the Historiae parvae de historiis majoribus extractae (incomplete).
+Compendium veritatis theologiae /
+Hugo Argentinensis
+Historiae parvae de historiis majoribus extractae
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>003r</cmdp:locusFrom>
+                     <cmdp:locusTo>077r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 351
+Nijmegen, Radboud University copy
+Compendium veritatis theologiae /
+(Hs 351)
+Historiae parvae de historiis majoribus extractae
+(ff. 3r-77r) Compendium veritatis theologiae / Hugo Argentinensis (Hugo Ripelinus Argentoratus or Hugo Ripelin of Strasbourg). -- (ff. 77r-122v) Historiae parvae de historiis majoribus extractae. -- (f. 122v) Note by the copiist. -- (ff. 122v-124v) List of contents of the Historiae parvae de historiis majoribus extractae (incomplete).
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Compendium veritatis theologiae</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Hugo,
+Argentinensis,
+approximately 1210-approximately 1270,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJdGGHgTt4hbPVVJ6MbWXd
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Hugo Argentinensis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/89550478</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>Hugo Argentinensis is also called Hugo Ripelinus Argentoratus or Hugo Ripelin of Strasbourg</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>Theology.
+Théologie.
+monasteries (institutions)
+aat
+theology.
+aat
+Manuscripts, Medieval
+fast
+Penwork (Decoration)
+fast
+Initials
+fast
+Monastic libraries
+fast
+Theology
+fast
+Marginalia
+fast
+Pen drawing
+fast
+manuscripts (documents)
+aat
+illuminated manuscripts.
+aat
+Illustrated works
+fast
+Manuscripts
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#theology">theology</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>077r</cmdp:locusFrom>
+                     <cmdp:locusTo>122v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Historiae parvae de historiis majoribus extractae, and an incomplete list of contents.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#theology">theology</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The copyist wrote a note on f. 122v. Here, the list of contents also start, and continues until f. 124v. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>parchment with paper paste-downs and endpapers
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                        <cmdp:note>parchment with paper paste-downs and endpapers</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (125 leaves) :
+215 x 145 mm
+writing area: two columns of 45 lines on 170 x 54 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>125</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (125 leaves) :
+215 x 145 mm
+writing area: two columns of 45 lines on 170 x 54 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>215 mm</cmdp:height>
+                           <cmdp:width>145 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>45</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>170 mm</cmdp:height>
+                           <cmdp:width>54 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis (13th-century) with additions (list of contents) in a littera cursiva (15th-century)
+HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Littera textualis (13th-century) with additions (list of contents) in a littera cursiva (15th-century).</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>1 pen-flourished initial, ink-drawn initials, 2 illustrations ;
+HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red decorated initials; red paraphs; rubrics; rubricated black initials. Two illustrations, which are later added. These illustrations are in German-style, and are dated in the first quarter of the fifteenth century. They depict: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured in with green, pink, red and light grey; and (f. 2v) a portrait of Saint Thomas of Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>drawings</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>002r-002v</cmdp:locus>
+                           <cmdp:from>002r</cmdp:from>
+                           <cmdp:to>002v</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A nineteenth-century binding: blind-tooled calf over wooden boards. The spine reads "S. Bonaventura Comp. Theologiae", "Historia" (third compartment) and "Ms 1505"(fourth compartment). The book block has green edges. The binding can be closed with two fastenings. </cmdp:bindingDescription>
+                     <cmdp:notBefore>1800</cmdp:notBefore>
+                     <cmdp:notAfter>1899</cmdp:notAfter>
+                     <cmdp:date>19th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1250 - 1300
+[Germany],
+[second half of the 13th century]
+HsLocalisation = Germany, based on the script and the style of illustrations.
+HsBinding = 19th-century binding, blind-stamped calf over wooden boards, spine lettered "S. Bonaventura Comp. Theologiae" (first compartment), "Historia" (third compartment) and "Ms. 1505" (fourth compartment), green edges, two fastenings.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 351, pp. 522-526.
+HsDecoration = 1 pen-flourished initial, ink-drawn initials, 2 illustrations. The 2 (later added) German-style illustrations, dated in the first quarter of the 15th-century, show: (f. 2r) Christ on the Cross, with Mary and John on both sides, drawn in black ink and coloured with green, pink red and light grey; (f. 2v) Portrait of Saint Thomas Aquinas in Augustinian apparel, standing on a pedestal, with a halo and holding a banderole.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Germany</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q183</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 13th century</cmdp:origDate>
+                     <cmdp:notBefore>1250</cmdp:notBefore>
+                     <cmdp:notAfter>1299</cmdp:notAfter>
+                     <cmdp:note>Based on the script and the style of the illustrations, the manuscript is likely made in Germany. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Library label of Wittem on recto of the front paste-down with the shelfmark (Hs. 51) written in ink. Below a typed piece of paper by father A.M. Sampers on the contents of the manuscript mounted to the front paste-down.
+Some marginal additions and corrections by the copiist; fore-edge marker on f. 77; manuscript notes on f. 1v, 3r and 125r made illegible.
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Library label of Wittem on recto of the front paste-down with the shelfmark (Hs. 51) written in ink. Below a typed piece of paper by father A.M. Sampers on the contents of the manuscript mounted to the front paste-down. </cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Some marginal additions and corrections by the copiist; fore-edge marker on f. 77; manuscript notes on f. 1v, 3r and 125r made illegible.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/89938</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314994</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 351, pp. 522-526.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>522-526</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

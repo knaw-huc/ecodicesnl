@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1795189746">2026-11-20</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://45</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Centrale Bibliotheek, 96 E 18</cmdp:title>
+            <cmdp:creator>T. Kiewiet</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96E18/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 E 18</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Manuscript with contemporary brown leather binding that was made in North Holland, in the first half 15th century. It contains a Dutch adaptation of Liber de sancta virginitate. According to a note on the flyleaf, the manuscript was owned by the Sisters of the Common Life of St. Mary (Mariengarden/Hortus BMV), Schüttorf.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>132r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Dat boec der reynicheit</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Henry of Ghent</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/37045656</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Note>
+                        <cmdp:note>Dutch adaptation of Liber de sancta virginitate</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>134</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>156 mm</cmdp:height>
+                           <cmdp:width>102 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>19</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>100 mm</cmdp:height>
+                           <cmdp:width>68 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Blue and red initials with red and purple pen-flourishes, red lombards, rubrics, rubrication</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Contemporary, blind stamped binding (stamp with Agnus Dei) with remnants of metal clasps.</cmdp:bindingDescription>
+                     <cmdp:notBefore>first half 15th century</cmdp:notBefore>
+                     <cmdp:notAfter>1400</cmdp:notAfter>
+                     <cmdp:date>1450</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>North Holland</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q701</cmdp:placeUri>
+                     <cmdp:origDate>first half 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1450</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to a note on the flyleaf, the ms. was owned by the Sisters of the Common Life of St. Mary (Mariengarden/Hortus BMV), Schüttorf (second half 15th century).</cmdp:provenance>
+                  <cmdp:note>"Dit boeck hoert den susteren to schutterpe in sancte marien gaerden"</cmdp:note>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Acquired from antiquarian bookshop M. Breslauer in 1931</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>M. Breslauer</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q15431928</cmdp:personUri>
+                     <cmdp:personType>Book seller</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Heel 1948, pp. 141-145
+Lambert 1969-1972, dl. IIIB, pp. 777-779
+Vreese 1962, p. 97</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

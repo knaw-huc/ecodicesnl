@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1789400064">2026-09-14</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://428</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 111 E 13</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 111 E 13 KL</cmdp:title>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>111 E 13 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>96</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>This chronicle is bound together with an incunable of Eusebius of Caesarea's Historia ecclesiastica, printed by Prosper and Matthaeus Palmieri, Venice, 1483, and the manuscript part forms a continuation of the printed book</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>NOTA BENE: IS ER EEN IIIF MANIFEST VAN DIT MANUSCRIPT? IK KAN HET NIET VINDEN
+Fourteen leaves written in the 16th century were bound together with an incunable of Eusebius of Caesarea's Historia ecclesiastica, printed by Prosper and Matthaeus Palmieri, Venice, 1483. The manuscript part forms a continuation of the printed book. It was written in the IJssel region, probably Deventer.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 111 E 13</cmdp:verhuisdoos_item>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>36</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 36 lines, littera cursiva</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>contemporary, 16th-century</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region, 16th century</cmdp:verhuisdoos_origin>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to a note on f.1r of the incunable with which the manuscript is bound together, the book was owned by the Brethren of the Common Life of SS. Mary, Gregory &amp; Jerome (Meester Florishuis/Fraterhuis), Deventer, and the manuscript was probably also written there</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>According to a note on f.1r of the incunable with which the manuscript is bound together, the book was owned by the Brethren of the Common Life of SS. Mary, Gregory &amp; Jerome (Meester Florishuis/Fraterhuis), Deventer.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>@Brethren of the Common Life of SS. Mary, Gregory &amp; Jerome (Meester Florishuis/Fraterhuis), Deventer$scr$</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>@Brethren of the Common Life of SS. Mary, Gregory &amp; Jerome (Meester Florishuis/Fraterhuis), Deventer$pat$</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

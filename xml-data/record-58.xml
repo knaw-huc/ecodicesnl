@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1795702207">2026-11-26</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://58</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Openbare Bibliotheek, 96 E 14</cmdp:title>
+            <cmdp:creator>A. Krijthe</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96E14/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 E 14</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Book of hours and prayer book with decorated initials, border decorations and penwork initials on parchment in a post-medieval binding. Calendar for the diocese of Tournai or Cambrai with the comput table starting in 1432.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>002r</cmdp:locusFrom>
+                     <cmdp:locusTo>126r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of hours and prayer book</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Marginal decorations and penwork</cmdp:additions>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Discolouration and holes on fol. 126v, discolouration on fol. 1r, 1v, 3r, 3v.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>126</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>160 mm</cmdp:height>
+                           <cmdp:width>110 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>17-20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>90 mm</cmdp:height>
+                           <cmdp:width>55 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Decorated initials with gold, red and blue and penwork. Larger initials with floral motifs, alternating blue or red with a golden background, gold, red and blue in a border around the text on these pages. Also floral border decorations in colour with various animals. Small initials in running text alternating gold with black penwork and blue with red penwork. Rubrics, occassionally followed by blue curly decorations. Fol. 91r-92v almost entirely written in red. No decorations from fol. 122v onwards. First and last endpaper decorated with a golden border.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Post-modern brown leather binding with gold stamped decorations. Front and back cover decorated with golden borders with curly decorations, back decorated with alternating rectangles in between the ribs. One with golden curls, one with small golden swirly stamps and a star in the center. The second rectangle from the top has small flowers in each corner and the title HORAE in gold.</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Purchased from A. Witsen in 1925</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>A. Witsen</cmdp:persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

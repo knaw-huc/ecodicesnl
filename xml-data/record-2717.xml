@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777636479">2026-05-01</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://2717</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 C 17</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 C 17</cmdp:title>
+            <cmdp:creator>C. Burgio, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_C_17/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 C 17</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Chirurgie / Guy de Chauliac - Medicines - Antidotarium Nicolai - Band-aids and ointments B; At the end (ff. 208r-208v), another text was made illegible</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript from around 1470 is a medical handbook in Dutch made in the Netherlands. It contains texts on surgery and medicines: Guy de Chouliac, Chirurgie and Medicines; Antidotarium Nicolai by Nicolaus Salernitanus (12th century); treatise on Band-aids and ointments. At the end (ff. 208r-208v), another text was made illegible. According to a note on f. 200r, the manuscript was written by Jaspar Johannis. The manuscript features decorated initials and border decoration.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 C 17</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r </cmdp:locusFrom>
+                     <cmdp:locusTo>200r </cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Chirurgie</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Chirurgia magna (in Dutch translation)</cmdp:altTitle>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q352130</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Guy de Chauliac</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100205722</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>200r</cmdp:locusFrom>
+                        <cmdp:locusTo>200r</cmdp:locusTo>
+                        <cmdp:colText xml:lang="en">Note in which Jasper Johannis identifies himself as scribe</cmdp:colText>
+                        <cmdp:Person>
+                           <cmdp:name>Jasper Johannis</cmdp:name>
+                           <cmdp:personType>Scribe</cmdp:personType>
+                        </cmdp:Person>
+                     </cmdp:Colophon>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>200v</cmdp:locusFrom>
+                     <cmdp:locusTo>202v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Medical recipes</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#recipe">recipes</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>202v</cmdp:locusFrom>
+                     <cmdp:locusTo>203v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Antidotarium Nicolai</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q21045303</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Nicolaus Salernitanus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/42197041</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#recipe">recipes</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>204r</cmdp:locusFrom>
+                     <cmdp:locusTo>208r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Een salve om wonden te ghenesen ... (text about band-aids and ointments)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>17 VI (204) + IV-4 (208)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:foliation>Contemporary ink foliation. Roman numbers. </cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>208</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>270 mm</cmdp:height>
+                           <cmdp:width>203 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>37-39</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>208 mm</cmdp:height>
+                           <cmdp:width>159 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 37-39 lines, littera cursiva</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>According to a note on f. 200r, written by Jaspar Johannis</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:Person>
+                        <cmdp:name>Jaspar Johannis</cmdp:name>
+                        <cmdp:personType>Scribe</cmdp:personType>
+                     </cmdp:Person>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Penwork initials with pen-flourishes </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>18th-century binding, half leather</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1800</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Netherlands
+Netherlands, c. 1470</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q476033</cmdp:placeUri>
+                     <cmdp:origDate>c. 1470</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1490</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to a note on f. 200r, written by Jaspar Johannis</cmdp:verhuisdoos_provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Acquired in 1799 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at an auction at Thierry and Mensing, The Hague. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852). </cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315903</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://mmm-web.adlibhosting.com/AIS6/Details/fullCatalogue/50000269</cmdp:onlineResource>
+                  <cmdp:note>R. Ekkart, Verluchte handschriften uit eigen bezit, 1300-1550. Exhibition catalogue Rijksmuseum Meermanno-Westreenianum. 's-Gravenhage 1979, no. 65
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, pp. 82-83
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 322</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

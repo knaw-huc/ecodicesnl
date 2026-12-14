@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776438931">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1456588659</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 81
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript (incomplete)]
+(IV 81)
+Liturgisch verzamelhandschrift
+Hymnal
+Marian antiphons for Compline
+Qui venturus est
+Antiphons
+Versicles
+Magnificat tonary
+Benedictus tonary
+Vigil of the Dead
+(ff. 1r-20v) Seven Penitential Psalms, with the Litany of the Saints. -- (ff. 20v-22r) hymn Veni Creator Spiritus. -- (ff. 22r-23v) Fifteen Gradual Psalms. -- (ff. 24r-70v) Vigil of the Dead (use of Windesheim), partly with Dutch rubrics.
+Part 1 (ff. 1-46, 49-55): Hymnal (incomplete).
+Part 2 (ff. 47-48): Marian antiphons for Compline and the antiphon Qui venturus est (fragmentary; text and music are complete).
+Part 3 (ff. 56-58): Antiphons and versicles (fragmentary).
+Part 4 (ff. 59-76): Responsories and incipits of antiphons for Sundays and feasts (fragmentary).
+Part 5 (ff. 77-85, 99-110: Magnificat and Benedictus tonary (fragmentary).
+Part 6 (ff. 86-90): Magnificat tonary (fragmentary).
+Part 7 (ff. 91-98): Responsories 5-9 for Matins of the minor office of the Vigil of the Dead (use of Windesheim), followed by antiphons and responsories in honour of the Holy Cross and the Blessed Sacrament.
+Officium pro defunctis (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 81</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/82507/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 81</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Incomplete composite liturgical manuscript, consisting of an incomplete hymnal, followed by parts of other liturgical music manuscripts. According to Kienhorst and Poirters, the manuscript can be divided into seven parts (codicological units), written by five different scribes.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is an incomplete composite liturgical manuscript in Latin, consisting of an incomplete hymnal, followed by parts other liturgical music manuscripts. According to Kienhorst and Poirters, the manuscript can be divided into seven parts (codicological units), written by five different scribes. The first part of the manuscript can  be dated ca. 1467-1470, based on the watermarks in the paper. The rest of the manuscript can therefore also be dated in the second half of the fifteenth century. It is not known where the manuscript is made.  </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-20v) Seven Penitential Psalms, with the Litany of the Saints. -- (ff. 20v-22r) hymn Veni Creator Spiritus. -- (ff. 22r-23v) Fifteen Gradual Psalms. -- (ff. 24r-70v) Vigil of the Dead (use of Windesheim), partly with Dutch rubrics.
+Part 1 (ff. 1-46, 49-55): Hymnal (incomplete).
+Part 2 (ff. 47-48): Marian antiphons for Compline and the antiphon Qui venturus est (fragmentary; text and music are complete).
+Part 3 (ff. 56-58): Antiphons and versicles (fragmentary).
+Part 4 (ff. 59-76): Responsories and incipits of antiphons for Sundays and feasts (fragmentary).
+Part 5 (ff. 77-85, 99-110: Magnificat and Benedictus tonary (fragmentary).
+Part 6 (ff. 86-90): Magnificat tonary (fragmentary).
+Part 7 (ff. 91-98): Responsories 5-9 for Matins of the minor office of the Vigil of the Dead (use of Windesheim), followed by antiphons and responsories in honour of the Holy Cross and the Blessed Sacrament.
+[Composite liturgical manuscript (incomplete)]
+Hymnal
+Marian antiphons for Compline
+Qui venturus est
+Antiphons
+Versicles
+Magnificat tonary
+Benedictus tonary
+Vigil of the Dead
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>055v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 81
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript (incomplete)]
+(IV 81)
+Liturgisch verzamelhandschrift
+Hymnal
+Marian antiphons for Compline
+Qui venturus est
+Antiphons
+Versicles
+Magnificat tonary
+Benedictus tonary
+Vigil of the Dead
+(ff. 1r-20v) Seven Penitential Psalms, with the Litany of the Saints. -- (ff. 20v-22r) hymn Veni Creator Spiritus. -- (ff. 22r-23v) Fifteen Gradual Psalms. -- (ff. 24r-70v) Vigil of the Dead (use of Windesheim), partly with Dutch rubrics.
+Part 1 (ff. 1-46, 49-55): Hymnal (incomplete).
+Part 2 (ff. 47-48): Marian antiphons for Compline and the antiphon Qui venturus est (fragmentary; text and music are complete).
+Part 3 (ff. 56-58): Antiphons and versicles (fragmentary).
+Part 4 (ff. 59-76): Responsories and incipits of antiphons for Sundays and feasts (fragmentary).
+Part 5 (ff. 77-85, 99-110: Magnificat and Benedictus tonary (fragmentary).
+Part 6 (ff. 86-90): Magnificat tonary (fragmentary).
+Part 7 (ff. 91-98): Responsories 5-9 for Matins of the minor office of the Vigil of the Dead (use of Windesheim), followed by antiphons and responsories in honour of the Holy Cross and the Blessed Sacrament.
+Officium pro defunctis (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Hymnal (incomplete)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Hymns
+fast
+Tonarius
+fast
+Antiphons (Music)
+fast
+manuscripts (documents)
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+hymns.
+aat
+Manuscripts
+fast
+Hymns
+fast
+Antiphons (Music)
+fast
+(OCoLC) fst01920005
+Hymnals
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hymns">hymns</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Part 1 (ff. 1-46, 49-55): Hymnal (incomplete).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>047r</cmdp:locusFrom>
+                     <cmdp:locusTo>048v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Maria antiphons for Compline and the antiphon Qui venturus est (fragmentary; text and music are complete).</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 2 (ff. 47-48): Marian antiphons for Compline and the antiphon Qui venturus est (fragmentary; text and music are complete). This part is bound in between the leaves of part 1.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>056r</cmdp:locusFrom>
+                     <cmdp:locusTo>058v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Antiphons and versicles (fragmentary)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 3 (ff. 56-58): Antiphons and versicles (fragmentary). </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>059r</cmdp:locusFrom>
+                     <cmdp:locusTo>076v</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Responsories and incipits of antiphons for Sundays and feasts (fragmentary)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 4 (ff. 59-76): Responsories and incipits of antiphons for Sundays and feasts (fragmentary).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>077r</cmdp:locusFrom>
+                     <cmdp:locusTo>110v</cmdp:locusTo>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Magnificat and Benedictus tonary (fragmentary). </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 5 (ff. 77-85, 99-110: Magnificat and Benedictus tonary (fragmentary).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>086r</cmdp:locusFrom>
+                     <cmdp:locusTo>090v</cmdp:locusTo>
+                     <cmdp:itemOrder>6</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Magnificat tonary (fragmentary). </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 6 (ff. 86-90): Magnificat tonary (fragmentary). 
+This part is bound in between the leaves of part 5. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>091r</cmdp:locusFrom>
+                     <cmdp:locusTo>098v</cmdp:locusTo>
+                     <cmdp:itemOrder>7</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Responsories 5-9 for Matins of the minor office of the Vigil of the Dead (use of Windesheim), followed by antiphons and responsories in honour of the Holy Cross and the Blessed Sacrament.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 7 (ff. 91-98): Responsories 5-9 for Matins of the minor office of the Vigil of the Dead (use of Windesheim), followed by antiphons and responsories in honour of the Holy Cross and the Blessed Sacrament.
+This part is bound in between the leaves of part 5. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>In part 1: pasted-in on f. 46r. </cmdp:additions>
+                  <cmdp:accMat>Reused material from various manuscript and printed sources, for rebinding purposes. </cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, ff. 1-46, 49-55</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>The manuscript is severely damaged and restored with (re-used) strips of paper, reinforcing and repairing the paper.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper in this first part contains watermarks, which can be used to date the manuscript.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (110 leaves) :
+190 x 136 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>53</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (110 leaves) :
+190 x 136 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis (5 hands)
+HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters ;
+HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>red initials; rubrics </cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, 47-48</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>The manuscript is severely damaged and restored with (re-used) strips of paper, reinforcing and repairing the paper.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>2</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>red initials; rubricated black initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, 56-58</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>3</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>red initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, ff. 59-76</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>17</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>rubrics; rubricated black initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, ff. 77-85, 99-110</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>damaged</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>19</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Decorated initials; red initials</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, ff. 86-90</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>5</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                     <cmdp:note>This is the only part in Hufnagel notation</cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>red initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 81, 91-98</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>8</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>136 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Black initials with red accents; rubrics</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>No binding</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1467 - 1470
+[S.l.],
+[second half of the 15th century, ca. 1467-1470]
+HsDate = Based on the watermarks in part 1, the manuscript is dated ca. 1467-1470, dating this part and the other parts in the second half of the 15th century.
+HsBinding = Binding gone.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 pen-flourished initial (partly covered), ink-drawn initials (very simple), cadel letters. Pen-flourished initial on f. 77r is barely visible.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 442-443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 106-107.
+HsAccompanyingMaterial = Reused material from various manuscript and printed sources, for rebinding purposes.
+HsMarginalia = In part 1: pasted-in on f. 46r.
+HsCondition = Very battered manuscript, being restored with many strips, reinforcing and repairing the paper. Part 4 not in the right liturgical order anymore.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1467-1470</cmdp:origDate>
+                     <cmdp:notBefore>1456</cmdp:notBefore>
+                     <cmdp:notAfter>1480</cmdp:notAfter>
+                     <cmdp:note>This first part of the manuscript is dated ca. 1467-1470, based on the watermarks in the paper. The other parts are dated accordingly in the second half of the 15th century.</cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note> </cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/82507</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+pp. 442-443
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 106-107
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>442-443</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>106-107</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

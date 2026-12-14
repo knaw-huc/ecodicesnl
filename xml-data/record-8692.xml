@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1789400199">2026-09-14</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://8692</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 21</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 21</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I.van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>geen manifest aanwezig </cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 21</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains an adaption of Petrus Comestor's Historia Scholastica (part 1, ff. 2r-151v) and an adaptation of Flavius Josephus's De Bello Judaico (part 2, ff. 153r-194v), which is also known as Wrake van Jherusalem</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript contains the Rijmbijbel (Rhymebible) by Jacob van Maerlant: a rhyming translation/adaptation of Petrus Comestor's Historia Scholastica (part 1, ff. 2r-151v) and Flavius Josephus's De Bello Judaico (part 2, ff. 153r-194v), known in Dutch as "Wrake van Jherusalem" (Vengeance of Jerusalem"). The book was written in 1332 (colophon on f. 152v) in the Netherlands. The book features miniatures, historiated and decorated initials and decorated borders with gold leaf.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1ned</cmdp:verhuisdoos_textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 B 21</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>002r</cmdp:locusFrom>
+                     <cmdp:locusTo>151v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Rijmbijbel / Jacob van Maerlant</cmdp:verhuisdoos_title>
+                        <cmdp:title>Rijmbijbel</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!068901062!Jacob van Maerlant (1230/35-ca. 1291) (ISNI 0000 0001 1571 168X)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Jacob van Maerlant</cmdp:author>
+                        <cmdp:uri>ISNI 0000 0001 1571 168X</cmdp:uri>
+                     </cmdp:Author>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>153r</cmdp:locusFrom>
+                     <cmdp:locusTo>194v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Wrake van Jherusalem</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Jacob van Maerlant</cmdp:author>
+                     </cmdp:Author>
+                     <cmdp:Note>
+                        <cmdp:note>Contains an adaptation of Flavius Josephus' De Bello Judaico ff. 153r-194v, which is also known as Wrake van Jherusalem.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:Collation>
+                     <cmdp:collation>I-1 (fol. I) + II (fol. II-IV en fol. 1) + 23 IV (fol. 2-185) + V-1 (fol. 186-194)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>194</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>345mm</cmdp:height>
+                           <cmdp:width>235mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>46</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>245mm</cmdp:height>
+                           <cmdp:width>160mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:verhuisdoos_handNote>2 columns, 46 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>miniatures, historiated and decorated initials, border decoration</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>miniatures</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Netherlands
+Netherlands, 1332
+Netherlands
+1332</cmdp:verhuisdoos_origin>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:persName>J. Meerman</cmdp:persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778175683">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1403387065</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 233
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 233)
+Gebedenboek
+(ff. 1r-30r) Devotional prayer on the Passion. -- (ff. 30r-33v) Spiritual exercise. -- (ff. 33v-39r) Spiritual exercises. -- (ff. 39v-41v) Ten prayers on the Arma Christi. -- (ff. 41v-43r) Short prayers. -- (ff. 43r-44v) Prayers to the Virgin. -- (ff. 45r-57r) Fragment / Ubertino of Casale. -- (ff. 57v-77r) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 77r-85v) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 85v-87r) Fragment / Ubertino of Casale. -- (ff. 87r-89r) Nine obstacles in the contemplation on the Passion of Christ. -- (ff. 89r-89v) Fragment (in Dutch) from De contemptu mundi / Jean Gerson. -- (ff. 89v-91r) Nine points to know if a person is chosen by God. -- (ff. 91r-91v) Commentaries (by Bernardino of Siena) and other devotional texts. -- (ff. 96r-98v) Exempli. -- (ff. 98v-101r) Five Pater Noster and Ave Maria. -- (ff. 101r-102v) Exhortation to perseverance in the faith of God. -- (ff. 103r) Short reflection. -- (ff. 103r-103v) Two rhymes. -- (ff. 106r) Pen proof. -- (ff. 106v) Notes by father Bonaventura Kruitwagen on the contents of the manuscript. -- Empty: ff. 104r-105v.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 233</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/64307/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 233</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper book of prayer in Dutch was made after 1503. This is the earliest possible date, because Popes Alexander VI (1493-1503) and Julius II (1503-1513) are mentioned in the text. It features some decorated and pen-flourished initials in red and blue. The style of the penwork suggests that the manuscript was produced in South Holland. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-30r) Devotional prayer on the Passion. -- (ff. 30r-33v) Spiritual exercise. -- (ff. 33v-39r) Spiritual exercises. -- (ff. 39v-41v) Ten prayers on the Arma Christi. -- (ff. 41v-43r) Short prayers. -- (ff. 43r-44v) Prayers to the Virgin. -- (ff. 45r-57r) Fragment / Ubertino of Casale. -- (ff. 57v-77r) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 77r-85v) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 85v-87r) Fragment / Ubertino of Casale. -- (ff. 87r-89r) Nine obstacles in the contemplation on the Passion of Christ. -- (ff. 89r-89v) Fragment (in Dutch) from De contemptu mundi / Jean Gerson. -- (ff. 89v-91r) Nine points to know if a person is chosen by God. -- (ff. 91r-91v) Commentaries (by Bernardino of Siena) and other devotional texts. -- (ff. 96r-98v) Exempli. -- (ff. 98v-101r) Five Pater Noster and Ave Maria. -- (ff. 101r-102v) Exhortation to perseverance in the faith of God. -- (ff. 103r) Short reflection. -- (ff. 103r-103v) Two rhymes. -- (ff. 106r) Pen proof. -- (ff. 106v) Notes by father Bonaventura Kruitwagen on the contents of the manuscript. -- Empty: ff. 104r-105v.
+[Book of prayer]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>106v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 233
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 233)
+Gebedenboek
+(ff. 1r-30r) Devotional prayer on the Passion. -- (ff. 30r-33v) Spiritual exercise. -- (ff. 33v-39r) Spiritual exercises. -- (ff. 39v-41v) Ten prayers on the Arma Christi. -- (ff. 41v-43r) Short prayers. -- (ff. 43r-44v) Prayers to the Virgin. -- (ff. 45r-57r) Fragment / Ubertino of Casale. -- (ff. 57v-77r) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 77r-85v) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 85v-87r) Fragment / Ubertino of Casale. -- (ff. 87r-89r) Nine obstacles in the contemplation on the Passion of Christ. -- (ff. 89r-89v) Fragment (in Dutch) from De contemptu mundi / Jean Gerson. -- (ff. 89v-91r) Nine points to know if a person is chosen by God. -- (ff. 91r-91v) Commentaries (by Bernardino of Siena) and other devotional texts. -- (ff. 96r-98v) Exempli. -- (ff. 98v-101r) Five Pater Noster and Ave Maria. -- (ff. 101r-102v) Exhortation to perseverance in the faith of God. -- (ff. 103r) Short reflection. -- (ff. 103r-103v) Two rhymes. -- (ff. 106r) Pen proof. -- (ff. 106v) Notes by father Bonaventura Kruitwagen on the contents of the manuscript. -- Empty: ff. 104r-105v.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Gebedenboek</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Book of prayer</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Gimbrère, Lucie,
+Zr,
+restorationist
+binder
+Ubertino, da Casale,
+1259-approximately 1329
+attributed name
+Gerson, Jean,
+1363-1429,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJqKbbY7xWv64DVpXYjBfq
+Bernardino,
+da Siena, Saint,
+1380-1444,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJbxCDYXQDrVcwh73dbmVC
+Kruitwagen, Bonaventura, OFM
+Father,
+1874-1954
+annotator
+Arntz, Wilhelm Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>private devotion.
+aat
+Initials
+fast
+Penwork (Decoration)
+fast
+Prayer books
+fast
+Manuscripts, Medieval
+fast
+manuscripts (documents)
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(ff. 1r-30r) Devotional prayer on the Passion. -- (ff. 30r-33v) Spiritual exercise. -- (ff. 33v-39r) Spiritual exercises. -- (ff. 39v-41v) Ten prayers on the Arma Christi. -- (ff. 41v-43r) Short prayers. -- (ff. 43r-44v) Prayers to the Virgin. -- (ff. 45r-57r) Fragment / Ubertino of Casale. -- (ff. 57v-77r) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 77r-85v) Fragment (in Dutch) from Arbor Vitae Crucifixae IV / Ubertino of Casale. -- (ff. 85v-87r) Fragment / Ubertino of Casale. -- (ff. 87r-89r) Nine obstacles in the contemplation on the Passion of Christ. -- (ff. 89r-89v) Fragment (in Dutch) from De contemptu mundi / Jean Gerson. -- (ff. 89v-91r) Nine points to know if a person is chosen by God. -- (ff. 91r-91v) Commentaries (by Bernardino of Siena) and other devotional texts. -- (ff. 96r-98v) Exempli. -- (ff. 98v-101r) Five Pater Noster and Ave Maria. -- (ff. 101r-102v) Exhortation to perseverance in the faith of God. -- (ff. 103r) Short reflection. -- (ff. 103r-103v) Two rhymes. -- (ff. 106r) Pen proof. -- (ff. 106v) Notes by father Bonaventura Kruitwagen on the contents of the manuscript. -- Empty: ff. 104r-105v.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Some errors are crossed or scratched out and sometimes the corrections are written right over the errors.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (106 leaves) :
+145 x 100 mm
+writing area: 22 lines on 90 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>106</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (106 leaves) :
+145 x 100 mm
+writing area: 22 lines on 90 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>145 mm</cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>22</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>90 mm</cmdp:height>
+                           <cmdp:width>63 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida with letter a appearing both in a littera textualis and a littera cursiva
+HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+Gimbrère, Lucie,
+Zr,
+restorationist
+binder
+Ubertino, da Casale,
+1259-approximately 1329
+attributed name
+Gerson, Jean,
+1363-1429,
+author.
+Bernardino,
+da Siena, Saint,
+1380-1444,
+attributed name.
+Kruitwagen, Bonaventura, OFM
+Father,
+1874-1954
+annotator
+Arntz, Wilhelm Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Littera hybrida. The letter a has two different shapes (two storeys or one storey).</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials, penwork ;
+HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Decorated and/or pen-flourished initials in blue and red, with red and black penwork (e.g. ff. 002r; 045r; 046v; 048r, 101r). The penwork shows characteristics that place it in the "aubergine-group" and places its making in South-Holland. Red and blue initials; red underlinings and rubrics.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr. Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206 of the Radboud collection. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère</cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Conservator</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1503 - uuuu
+[South-Holland],
+after 1503.
+HsLocalisation = The localisation of South-Holland is based upon the penwork.
+HsDate = The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been produced.
+HsBinding = The bookblock is sewn upon a leather strap which is as wide as the spine, to which a vellum wrapper is attached by Zr Lucie Gimbrère in 1974. The binding can be compared to the "copertorium" of Hs 206.
+HsWatermark = letter P, a hand (cf. Briquet 11417-11430, dated 1477-1553), an animal. The watermarks are hard to identify, as they are located in the upper parts of the leaves.
+HsDecoration = pen-flourished initials, ink-drawn initials, penwork. The penwork is in the style of the "aubergine-groep" ("eggplant group"), located in South Holland.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 233, pp. 209-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsMarginalia = Some errors are striked through or scratched out and sometimes the corrections are written right over the errors.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>South-Holland</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q694</cmdp:placeUri>
+                     <cmdp:origDate>after 1503</cmdp:origDate>
+                     <cmdp:notBefore>1503</cmdp:notBefore>
+                     <cmdp:notAfter>1533</cmdp:notAfter>
+                     <cmdp:note>The manuscript must have been written in the first half of the sixteenth century, based upon the script, but also because the names of the Popes Alexander VI (1493-1503) (f. 44r) and Julius II (1503-1513) (ff. 42r, 43r) appear in the text. Therefore, 1503 is the earliest possible date when this manuscript could have been made.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Wilhelmus Johannes Arnoldus Arntz (-1961?). Gift by W.J.A. Arntz (Nijmegen, 1911-1995) to Radboud University, likely in 1961.
+The manuscript was likely made for or by Franciscan Observantines, given ff. 46v-87r: excerpts from Ubertino of Casale's Arbor vitae crucifixae and notes by Bernardinus of Siena.
+Bookplate of W.J.A. loosely inserted into the front of the book.
+With an erased owner's inscription on the front endpaper.
+Inscriptions on f. 106v by father Bonaventura Kruitwagen OFM.
+Gimbrère, Lucie,
+Zr,
+restorationist
+binder
+Ubertino, da Casale,
+1259-approximately 1329
+attributed name
+Gerson, Jean,
+1363-1429,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJqKbbY7xWv64DVpXYjBfq
+Bernardino,
+da Siena, Saint,
+1380-1444,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJbxCDYXQDrVcwh73dbmVC
+Kruitwagen, Bonaventura, OFM
+Father,
+1874-1954
+annotator
+Arntz, Wilhelm Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Bookplate of W.J.A. Arntz loosely inserted into the front of the book.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr,
+restorationist
+binder
+Ubertino, da Casale,
+1259-approximately 1329
+attributed name
+Gerson, Jean,
+1363-1429,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJqKbbY7xWv64DVpXYjBfq
+Bernardino,
+da Siena, Saint,
+1380-1444,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJbxCDYXQDrVcwh73dbmVC
+Kruitwagen, Bonaventura, OFM
+Father,
+1874-1954
+annotator
+Arntz, Wilhelm Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>With an erased owner's inscription on the front endpaper.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>The manuscript was likely made for or by Franciscan Observantines, given ff. 46v-87r: excerpts from Ubertino of Casale's Arbor vitae crucifixae and notes by Bernardinus of Siena. </cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Inscriptions on f. 106v by father Bonaventura Kruitwagen OFM.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Wilhelmus Johannes Arnoldus Arntz (Nijmegen, 1911-1995),
+Gift,
+1961?
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Gift by W.J.A. Arntz (Nijmegen, 1911-1995) to Radboud University, likely in 1961. </cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr,
+restorationist
+binder
+Ubertino, da Casale,
+1259-approximately 1329
+attributed name
+Gerson, Jean,
+1363-1429,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJqKbbY7xWv64DVpXYjBfq
+Bernardino,
+da Siena, Saint,
+1380-1444,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJbxCDYXQDrVcwh73dbmVC
+Kruitwagen, Bonaventura, OFM
+Father,
+1874-1954
+annotator
+Arntz, Wilhelm Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/64307</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314963</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 233, pp. 209-221
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>209-221</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

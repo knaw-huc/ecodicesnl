@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778175072">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://8335</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 A 8</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 A 8</cmdp:title>
+            <cmdp:creator>C. Burgio, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_A_8/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 A 8</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This late 14th- or early 15th-century manuscript contains Albertus Magnus' Commentary on Aristotle's Meteora. The work is also known by its Latin title "In libros IV meteorum". It used to be bound together with Den Haag, Huis van het boek: MMW 10 A 9. It features decorated and pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 A 8</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>081v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Commentary on Aristotle's Meteora / Albertus Magnus</cmdp:verhuisdoos_title>
+                        <cmdp:title>Commentary on Aristotle's Meteora (Commentum super librum metheororum Aristotelis)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!069279365!Albertus Magnus (1193/1206-1280)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Albertus Magnus </cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/88125532</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>The author's name is supplied in the closing rubric</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#natural-philosophy">natural philosophy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#commentaries">commentaries</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>6 VI (72) + V-1 (81)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>81</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height> 354mm</cmdp:height>
+                           <cmdp:width>258mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>60 </cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>284mm</cmdp:height>
+                           <cmdp:width>198mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva Type Bourguignonne</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 60 lines, littera cursiva (Bourguignonne)</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>decorated and pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>decorated initials with red, blue and gold (ff. 1r, 4v, 7v, 10r, 19v, etc.), pen-flourished initials (ff. 1r, 1v, 2r, 2v, 3r, etc.)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding; 19th-century half leather; made by Willem Carbentus (1834). Until 1834 this manuscript was bound together with Den Haag, Huis van het boek: MMW 10 A 9 as a single volume. </cmdp:bindingDescription>
+                     <cmdp:notBefore>1800</cmdp:notBefore>
+                     <cmdp:notAfter>1899</cmdp:notAfter>
+                     <cmdp:date>Post-medieval, 19th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>France
+France, c. 1390-1410
+France
+1390-1410 $ [late 14th or early 15th century]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q142</cmdp:placeUri>
+                     <cmdp:origDate>Late 14th or early 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1390</cmdp:notBefore>
+                     <cmdp:notAfter>1410</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Paris, Collège Louis-le-Grand (Collège de Clermont) purchased by Gerard Meerman containing both 10 A 8 and 10 A 9. </cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q21708235</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Bought in 1834 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from antiquarian bookseller Luchtmans, Leiden. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>purchased in 1764 by Gerard Meerman; sold or presented to H. van Wijn; purchased in 1834 at the Van Wijn sale (cat. 7 Feb., no. 24) by antiquarian bookseller Luchtmans, Leiden and sold to Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Bought in 1834 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from antiquarian bookseller Luchtmans, Leiden. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Luchtmans (antiquarian bookseller)</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4385813</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Gerard Meerman</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q15392399</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Hendrik van Wijn </cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q2618070</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315298</cmdp:onlineResource>
+                  <cmdp:note>P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, pp. 8-10
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 19-20
+L.M. de Rijk, Olga Weijers, Repertorium commentariorum medii aevi in Aristotelem latinorum quae in bibliothecis publicis Neerlandicis asservantur. Amsterdam 1981, pp. 40-50
+R. Ekkart, Verluchte handschriften uit eigen bezit, 1300-1550. Exhibition catalogue Rijksmuseum Meermanno-Westreenianum. 's-Gravenhage 1979, no. 20</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

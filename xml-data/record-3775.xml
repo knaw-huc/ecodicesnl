@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778174677">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://3775</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 D 13, 101 D 14 and 101 F 16</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 D 13 KL</cmdp:title>
+            <cmdp:creator>M. Teeuwen; I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bca159e-3487-11e6-98a1-e72b2c86d518</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 D 13 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>71</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>101 D 13 (no. 71) contains 14 sermons for feast days in summer, 101 D 14 (no. 72) the 'second and third part' of the sermons of Beernt Arbostier (of the Canons Regular of St. Salvator, Thabor near Sneek) and 101 F 16 (no. 73) the 'fourth part' t; 101 F 16 (no. 73) also contains four sermons by Johannes Tauler</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This is a one of a set of three manuscripts, written between 1451 and 1454 (colophons) in the IJssel region, possibly Diepenveen. They contain sermons in Dutch: 101 D 13 KL contains 14 sermons for feast days in summer; 101 D 14 KL the 'second and third part' of the sermons of Beernt Arbostier (of the Canons Regular of St. Salvator, Thabor near Sneek); 101 F 16 KL  the 'fourth part' and four sermons by Johannes Tauler. They were probably copied by one scribe who identifies herself as a "suster" in the colophon of 101 F 16 KL: Suster Adriaen Mant. They feature pen-flourished initials in red, blue and brown.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:otherLang>Latin</cmdp:otherLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 101 D 13, 101 D 14 and 101 F 16</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>150v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Sermonen des somers vanden hoechtiden </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Beernt Arborstier</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/285830045</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>The name of the author is mentioned in the table of contents on fol. IIv: Dit sijn die sermonen des somers vanden hoechtiden Die gemaket heeft. die deuoete prior van thabor. geheten. beernt. arborstier</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The sermons are preceded by a table of contents on fol. IIv</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>151r</cmdp:locusFrom>
+                     <cmdp:locusTo>159v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Sermon on humility</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Beernt Arborstier</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/285830045</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>On fol. 151 the sermon is preceded by a short Latin text, with the word 'vacat' added in the margin. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Contains binding fragments: parchment leaves in the front and back of the manuscript, 12th century, liturgical, with music notation (neumes) on two lines</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>II+159+I</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:foliation>contemporary foliation in red ink</cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>159</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>213</cmdp:height>
+                           <cmdp:width>145</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>27-30 </cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>140 </cmdp:height>
+                           <cmdp:width>92</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 27-30 lines, littera hybrida</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>2 hands. From fol. 138v the text was probably copied by Adriaen Mant (Wierda &amp; Kok 2000). She identifies herself as a "suster" in the colophon of one of the three manuscripts in this set, 101 F 16 KL</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:Person>
+                        <cmdp:name>Suster Adriaan Mant</cmdp:name>
+                        <cmdp:personType>Scribe</cmdp:personType>
+                        <cmdp:personStatus>Attributed</cmdp:personStatus>
+                     </cmdp:Person>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>One pen-flourished initial in red, blue, and brown; red initials</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>001r</cmdp:locus>
+                           <cmdp:from>001r</cmdp:from>
+                           <cmdp:to>001r</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval bindings, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Fifteenth-century binding of brown leather over wooden boards. The leather is rather damaged. Double raised bands; sewn endbands. Blind tooling with line fillets in a simple lozenge pattern. One brass boss and hook; remains of a leather clasp strap on which the clasp hook was once attached. On the back board, holes from a chain fitting at the upper right; a chain fitting still present at the lower rightal binding, contemporary</cmdp:bindingDescription>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:date>15th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), Netherlands, 1451-1454</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Convent of regular canonesses of St Mary and St Agnes, Diepenveen, IJssel region </cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q14517047</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1451</cmdp:origDate>
+                     <cmdp:notBefore>1451</cmdp:notBefore>
+                     <cmdp:notAfter>1451</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Set of three manuscripts with the sermons of Beernt Arbostier, probably copied by one scribe. Mss. Deventer SAB 101 D 14 and 101 F 16 (cat. I, no. 72 and 73) have a mark of ownership of the Canonesses Regular of SS. Mary &amp; Agnes, Diepenveen. It is probable that the manuscripts were also copied there (style of the decorations, copied by a 'suster'). In 101 F 16 (no. 73) the scribe, suster Adriaen Mant, is mentioned in the colophon on f. 242v s; According to Wierda &amp; Kok 2000, of 101 F 16 (no. 71) only ff. 138v-159 were copied by Adriaen Mant</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>The manuscript has a mark of ownership of the Canonesses Regular of SS. Mary &amp; Agnes, Diepenveen. It is probable that the manuscript was also copied there</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the closure of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bca159e-3487-11e6-98a1-e72b2c86d518/media/5c25374f-d699-4049-30d4-58b968276c2d</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314762</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 64 (“Sermoenen van de Hoogtijden.”); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. Daventriae 1832, no. 1764; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, Vol. I, no. 71; J.G.R. Acquoy, Het Klooster te Windesheim en zijn invloed, 3 dln. Utrecht 1875-1880, dl. II, p. 320; J.C. van Slee, 'Het necrologium en cartularium van het convent der reguliere kanunnikessen te Diepenveen', Archief voor de geschiedenis van het aartsbisdom Utrecht, XXXIII (1908), p. 440; W.J. Kühler, Johannes Brinckerinck en zijn klooster te Diepenveen. Rotterdam 1908, p. 250; W.H. Keikes, Inventaris der archieven van Bolsward. Bolsward 1952, p. 129; S. Axters, Geschiedenis van de vroomheid in de Nederlanden. Antwerpen 1956, Vol. III, p. 139; R. Steensma, Het klooster Thabor bij Sneek en zijn nagelaten geschriften. Een inleiding en inventarisatie. Leeuwarden 1970, p. 202-221; Anton G. Weiler and Noël Geirnaert, Monasticon Windeshemense, Teil 3: Niederlande. Brussel 1980, p. 415-426, esp. 421; G.C. Zieleman, De preek bij de moderne devoten. Een verkenning. Deventer 1984, p. 8-11; K. Stooker &amp; Th. Verbeij, Collecties op orde. Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden, 2 Vols. Leuven 1997, no. 385; Lydia Wierda and Ina Kok, Middeleeuwse handschriften uit het klooster Diepenveen. Catalogus. Deventer 2000, p. 16, no. 8; Daniël Ermens &amp; Willemien van Dijk, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550, 7 Vols. Leuven 2003-2008, vol. 5, p. 149-156; Suzan Folkerts and Garrelt Verhoeven eds., Deventer Boekenstad. Twaalf eeuwen boekcultuur aan de IJssel. Zutphen 2018, p. 64-65.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

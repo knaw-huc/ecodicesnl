@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776247846">2026-04-15</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1409138938</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 313
+Nijmegen, Radboud University copy
+Epistele vanden lyden ons heren Ihesu Xpisti /
+(Hs 313)
+Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis
+Sermo de vitae et passione Jesu Christi
+Invoco te
+Prekelinghe van dat leven ende dat liden ons heren Ihesu Christi
+Eenlike sprake
+(pp. 3-163) Epistele vanden lyden ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis) / Johannes van Schoonhoven. -- (pp. 163-230) Prekelinghe van dat leven ende dat liden ons Heren Ihesu Christi (Middle Dutch translation of Sermo de vita et passione Jesu Christi) / Eckbert von Schonau. -- (pp. 231-262) Eenlike sprake / Saint Bernard of Clairvaux. -- (pp. 263-280) Prayer of Saint Bernard to the wounds of Christs. -- (pp. 280-285) Prayer of Saint Bernard to Mary. -- (pp. 285-291) Prayer of Saint Ambrose on the Passion. -- (pp. 291-300) Prayer to the limbs of Christ. -- (pp. 302) Prayer by Saint Ambrose. -- (pp. 303-307) Prayer to the crucifixion wounds of Christ. -- (pp. 307-314) Middle Dutch translation of Invoco te / Jean de Fécamp. -- (pp. 314-332) Prayers. -- (pp. 334-338) Prayers by Saint Bernard. -- (pp. 339-394) Learning on the Holy Communion. -- (pp. 395-410) Mass prayers. -- (pp. 411-453) Hours on the Sorrows of Mary. -- (pp. 453-460) Short hours (for the metten) of the Virgin. -- (pp. 460) Statement by Saint Bernard. -- (pp. 461-468) Sacrament prayer. -- (pp. 468-470) Middle Dutch translation of Adore te / Thomas Aquinas. -- (pp. 470-472) Prayer. -- (pp. 472-482) Prayer. -- (pp. 483-500) Pater Noster of Cologne. -- (pp. 500-501) Text on receiving the sacred sacrament / Thomas Aquinas?. -- Empty: pp. 301, 333, 502.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 313</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/93612/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 313</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This 15th-century paper manuscript contains various devotional texts, epistles and prayers in Dutch. Most likely it was made in the tertiary convent of Saint Agnes, in Rhenen, based on an owner's inscription. The paper has eight different watermarks. The leaves are paginated from pp. 3-501. Some leaves are later inserted, and soms leaves are bound in the wrong order. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>Some of the texts are translated from Latin.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(pp. 3-163) Epistele vanden lyden ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis) / Johannes van Schoonhoven. -- (pp. 163-230) Prekelinghe van dat leven ende dat liden ons Heren Ihesu Christi (Middle Dutch translation of Sermo de vita et passione Jesu Christi) / Eckbert von Schonau. -- (pp. 231-262) Eenlike sprake / Saint Bernard of Clairvaux. -- (pp. 263-280) Prayer of Saint Bernard to the wounds of Christs. -- (pp. 280-285) Prayer of Saint Bernard to Mary. -- (pp. 285-291) Prayer of Saint Ambrose on the Passion. -- (pp. 291-300) Prayer to the limbs of Christ. -- (pp. 302) Prayer by Saint Ambrose. -- (pp. 303-307) Prayer to the crucifixion wounds of Christ. -- (pp. 307-314) Middle Dutch translation of Invoco te / Jean de Fécamp. -- (pp. 314-332) Prayers. -- (pp. 334-338) Prayers by Saint Bernard. -- (pp. 339-394) Learning on the Holy Communion. -- (pp. 395-410) Mass prayers. -- (pp. 411-453) Hours on the Sorrows of Mary. -- (pp. 453-460) Short hours (for the metten) of the Virgin. -- (pp. 460) Statement by Saint Bernard. -- (pp. 461-468) Sacrament prayer. -- (pp. 468-470) Middle Dutch translation of Adore te / Thomas Aquinas. -- (pp. 470-472) Prayer. -- (pp. 472-482) Prayer. -- (pp. 483-500) Pater Noster of Cologne. -- (pp. 500-501) Text on receiving the sacred sacrament / Thomas Aquinas?. -- Empty: pp. 301, 333, 502.
+Epistele vanden lyden ons heren Ihesu Xpisti /
+Johannes van Schoonhoven
+Prekelinghe van dat leven ende dat liden ons heren Ihesu Christi
+Eenlike sprake
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>003</cmdp:locusFrom>
+                     <cmdp:locusTo>163</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 313
+Nijmegen, Radboud University copy
+Epistele vanden lyden ons heren Ihesu Xpisti /
+(Hs 313)
+Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis
+Sermo de vitae et passione Jesu Christi
+Invoco te
+Prekelinghe van dat leven ende dat liden ons heren Ihesu Christi
+Eenlike sprake
+(pp. 3-163) Epistele vanden lyden ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis) / Johannes van Schoonhoven. -- (pp. 163-230) Prekelinghe van dat leven ende dat liden ons Heren Ihesu Christi (Middle Dutch translation of Sermo de vita et passione Jesu Christi) / Eckbert von Schonau. -- (pp. 231-262) Eenlike sprake / Saint Bernard of Clairvaux. -- (pp. 263-280) Prayer of Saint Bernard to the wounds of Christs. -- (pp. 280-285) Prayer of Saint Bernard to Mary. -- (pp. 285-291) Prayer of Saint Ambrose on the Passion. -- (pp. 291-300) Prayer to the limbs of Christ. -- (pp. 302) Prayer by Saint Ambrose. -- (pp. 303-307) Prayer to the crucifixion wounds of Christ. -- (pp. 307-314) Middle Dutch translation of Invoco te / Jean de Fécamp. -- (pp. 314-332) Prayers. -- (pp. 334-338) Prayers by Saint Bernard. -- (pp. 339-394) Learning on the Holy Communion. -- (pp. 395-410) Mass prayers. -- (pp. 411-453) Hours on the Sorrows of Mary. -- (pp. 453-460) Short hours (for the metten) of the Virgin. -- (pp. 460) Statement by Saint Bernard. -- (pp. 461-468) Sacrament prayer. -- (pp. 468-470) Middle Dutch translation of Adore te / Thomas Aquinas. -- (pp. 470-472) Prayer. -- (pp. 472-482) Prayer. -- (pp. 483-500) Pater Noster of Cologne. -- (pp. 500-501) Text on receiving the sacred sacrament / Thomas Aquinas?. -- Empty: pp. 301, 333, 502.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Epistele vanden lyden ons heren Ihesu Xpisti Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis), and other texts</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Schoonhoven, Johannes van,
+approximately 1356-1432,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJxWRDvQfTvHRpkxKdV6Kd
+Ekbert,
+Abbot of Schönau,
+-1184,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJpV7RqjRmQkVPrHYXWJjC
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Ambrose,
+Saint, Bishop of Milan,
+-397,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJhxtqV3qKYfb98YQcvfv3
+Jean, de Fécamp,
+-1078
+attributed name
+Thomas,
+Aquinas, Saint,
+1225?-1274,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJyMkPRmyFpxV4XVwgRVG3
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Johannes van Schoonhoven</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/64362540</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>(pp. 3-163) Epistele vanden lyden ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis) / Johannes van Schoonhoven.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Ekbert von Schonau</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/280373133</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>(pp. 163-230) Prekelinghe van dat leven ende dat liden ons Heren Ihesu Christi (Middle Dutch translation of Sermo de vita et passione Jesu Christi) / Eckbert von Schonau. </cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Bernard of Clairvaux</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59875293</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>(pp. 263-284) Eenlike sprake / Saint Bernard of Clairvaux. -- (pp. 263-280) Prayer of Saint Bernard to the wounds of Christs. -- (pp. 280-285) Prayer of Saint Bernard to Mary. -- (pp. 285-291)  -- (pp. 334-338) Prayers by Saint Bernard  -- (pp. 460) Statement by Saint Bernard</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Ambrosius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100227669</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>(pp. 285-291) Prayer of Saint Ambrose on the Passion -- (pp. 302) Prayer by Saint Ambrose. </cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jean de Fécamp</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100185235</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>(pp. 307-314) Middle Dutch translation of Invoco te / Jean de Fécamp</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Thomas Aquinas</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100910150</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>(pp. 468-470) Middle Dutch translation of Adore te / Thomas Aquinas. -- (pp. 500-501) Text on receiving the sacred sacrament / Thomas Aquinas?.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Monastic libraries
+fast
+Spirituality
+fast
+Passion of Jesus Christ
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(pp. 3-163) Epistele vanden lyden ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrem Wilhelmum Vrijman, ordinis Carthusiensis) / Johannes van Schoonhoven. -- (pp. 163-230) Prekelinghe van dat leven ende dat liden ons Heren Ihesu Christi (Middle Dutch translation of Sermo de vita et passione Jesu Christi) / Eckbert von Schonau. -- (pp. 231-262) Eenlike sprake / Saint Bernard of Clairvaux. -- (pp. 263-280) Prayer of Saint Bernard to the wounds of Christs. -- (pp. 280-285) Prayer of Saint Bernard to Mary. -- (pp. 285-291) Prayer of Saint Ambrose on the Passion. -- (pp. 291-300) Prayer to the limbs of Christ. -- (pp. 302) Prayer by Saint Ambrose. -- (pp. 303-307) Prayer to the crucifixion wounds of Christ. -- (pp. 307-314) Middle Dutch translation of Invoco te / Jean de Fécamp. -- (pp. 314-332) Prayers. -- (pp. 334-338) Prayers by Saint Bernard. -- (pp. 339-394) Learning on the Holy Communion. -- (pp. 395-410) Mass prayers. -- (pp. 411-453) Hours on the Sorrows of Mary. -- (pp. 453-460) Short hours (for the metten) of the Virgin. -- (pp. 460) Statement by Saint Bernard. -- (pp. 461-468) Sacrament prayer. -- (pp. 468-470) Middle Dutch translation of Adore te / Thomas Aquinas. -- (pp. 470-472) Prayer. -- (pp. 472-482) Prayer. -- (pp. 483-500) Pater Noster of Cologne. -- (pp. 500-501) Text on receiving the sacred sacrament / Thomas Aquinas?. -- Empty: pp. 301, 333, 502.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Pieces of paper are cut away throughout the book in no recognisable pattern.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has eight different watermarks (among others Briquet 4398).</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (3 unnumbered, 250 leaves) :
+145 x 100 mm
+writing area variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>250</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (3 unnumbered, 250 leaves) :
+145 x 100 mm
+writing area variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>145 mm</cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>varies</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>varies</cmdp:height>
+                           <cmdp:width>varies</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida and littera textualis (4 different hands)
+The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+Ekbert,
+Abbot of Schönau,
+-1184,
+attributed name.
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author,
+attributed name.
+Ambrose,
+Saint, Bishop of Milan,
+-397,
+attributed name.
+Jean, de Fécamp,
+-1078
+attributed name
+Thomas,
+Aquinas, Saint,
+1225?-1274,
+author,
+attributed name.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Four different hands in the manuscript.</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials (very simple), "pen-flourished" initials (very simple) ;
+The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Simple decorated initials in red and black; red initials; rubrication; red underlining. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>An 18th-century binding: brown calf over paste-paper boards. The back paste-down is a later addition.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1799</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1400 - 1500
+Rhenen :
+tertiary convent of Saint Agnes,
+[15th century]
+The 250 leaves are not foliated, but paginated from pp. 3-501. Some leaves are later inserted, some leaves should have been bound at other places: for more information, see Huisman.
+HsLocalisation = Based upon the owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3.
+HsBinding = 18th-century binding, brown calf over paste-paper boards. The back paste-down is a later addition.
+HsWatermark = 8 different watermarks (among others Briquet 4398).
+HsDecoration = ink-drawn initials (very simple), "pen-flourished" initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 313, pp. 430-440
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 216-217.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 1052.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsCondition = Pieces of paper are cut away scattered throughout the book.
+HsMarginalia = Some marginal annotations in the lower margin (some are partly gone due to trimming of the leaves).
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Tertiary convent of Saint Agnes, Rhenen</cmdp:origPlace>
+                     <cmdp:origDate>15th century</cmdp:origDate>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>The localization of the manuscript is based on an owner's inscription of the tertiary convent of Saint Agnes in Rhenen on p. 3. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Tertiary convent of Saint Agnes, Rhenen; Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Contemporary owner's inscription on p. 3: "Dit boec hoert totte[n] beslotene[n] Sustere[n] van Ste Agnieten te rienen". Also on this page: "f25" (left upper corner) and "fi" (right upper corner).
+Library label of Wittem on the verso of the first free endpaper (p. 2) with the shelfmark (Hs. 13) written in pencil.
+Part of an auction catalogue mounted on the front board, with another fragment from a catalogue mounted over it (only glued at the one side).
+Handwritten list of contents on p. 1 (being the recto of the first free endpaper), added in the 18th or 19th century.
+Ekbert,
+Abbot of Schönau,
+-1184,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJpV7RqjRmQkVPrHYXWJjC
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Ambrose,
+Saint, Bishop of Milan,
+-397,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJhxtqV3qKYfb98YQcvfv3
+Jean, de Fécamp,
+-1078
+attributed name
+Thomas,
+Aquinas, Saint,
+1225?-1274,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJyMkPRmyFpxV4XVwgRVG3
+Tertiary convent Saint Agnes
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Contemporary owner's inscription on p. 3: "Dit boec hoert totte[n] beslotene[n] Sustere[n] van Ste Agnieten te rienen". Also on this page: "f25" (left upper corner) and "fi" (right upper corner).</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Ekbert,
+Abbot of Schönau,
+-1184,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJpV7RqjRmQkVPrHYXWJjC
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Ambrose,
+Saint, Bishop of Milan,
+-397,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJhxtqV3qKYfb98YQcvfv3
+Jean, de Fécamp,
+-1078
+attributed name
+Thomas,
+Aquinas, Saint,
+1225?-1274,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJyMkPRmyFpxV4XVwgRVG3
+Tertiary convent Saint Agnes
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Library label of Wittem on the verso of the first free endpaper (p. 2) with the shelfmark (Hs. 13) written in pencil.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Part of an auction catalogue mounted on the front board, with another fragment from a catalogue mounted over it (only glued at the one side).</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Handwritten list of contents on p. 1 (being the recto of the first free endpaper), added in the 18th or 19th century.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Ekbert,
+Abbot of Schönau,
+-1184,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJpV7RqjRmQkVPrHYXWJjC
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Ambrose,
+Saint, Bishop of Milan,
+-397,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJhxtqV3qKYfb98YQcvfv3
+Jean, de Fécamp,
+-1078
+attributed name
+Thomas,
+Aquinas, Saint,
+1225?-1274,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJyMkPRmyFpxV4XVwgRVG3
+Tertiary convent Saint Agnes
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/93612</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 313, pp. 430-440
+Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008),
+part VI, pp. 216-217
+Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997),
+nr. 1052
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta. This manuscript is digitized by the mobile scanning team of eCodicesNL in 2025, with thanks to Janou Munnik and Annelynn Koenders. 
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>430-440</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Sherwood-Smith &amp; Stoop 2003-2008</cmdp:shortTitle>
+                     <cmdp:pageRange>216-217</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Stooker &amp; Verbeij 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>nr. 1052</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

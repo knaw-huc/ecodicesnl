@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484584">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1428166743</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 301
+Nijmegen, Radboud University copy
+Epistele vanden dode des sancti Iheronimi /
+(Hs 301)
+Epistola de morte Hieronymi ad Damasi
+Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi
+De miraculis Hieronymi ad sanctum Augustinum episcopum
+Episotla seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi
+Epistele vander groetheit des sante Iheronimi
+Epistele vanden mirakelen des sante Iheronimus
+Epistele vanden lyde ons heren Ihesu Xpisti
+Epistele van Eemstein
+Ascetische punten
+(ff. 1r-52v) Epistele vanden dode des sancti Iheronimi (Middle Dutch translation of Epistola de morte Hieronymi ad Damasi) / Pseudo-Eusebius. -- (ff. 52v-62r) Epistele vander groetheit des sante Iheronimi (Middle Dutch translation of Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi) / Pseudo-Augustine. -- (ff. 63r-109r) Epistele vanden mirakelen des sante Iheronimus (Middle Dutch translation of De miraculis Hieronymi ad sanctum Augustinum episcopum) / Pseudo-Cyrillus. -- (ff. 110r-151r) Epistele vanden lyde ons heren Ihesu Xpisti (Middle Dutch translation of Episotla seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi) / Johannes van Schoonhoven.  -- (ff. 152r-179v) Epistele van Eemstein (First letter to Simon an Eemstein) / Johannes van Schoonhoven. -- (ff. 179v-198r) Devotional texts. -- (f. 189r) Pen proofs. -- (f. 189v) Owner's inscription Lamme van Diesehuis and recipe. -- Empty: ff. 62v, 109v, 151v.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 301</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/51512/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 301</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper and parchment manuscript, made in the second half of the 14th century, contains texts around Jerome: letters from Eusebius, Pseudo Augustine, Pseudo Cyrillus, Johannes of Schoonhoven. Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis in Deventer, the manuscript was probably made in the eastern Netherlands, possibly in Deventer.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; many of the texts in this manuscript translated from Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-52v) Epistele vanden dode des sancti Iheronimi (Middle Dutch translation of Epistola de morte Hieronymi ad Damasi) / Pseudo-Eusebius. -- (ff. 52v-62r) Epistele vander groetheit des sante Iheronimi (Middle Dutch translation of Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi) / Pseudo-Augustine. -- (ff. 63r-109r) Epistele vanden mirakelen des sante Iheronimus (Middle Dutch translation of De miraculis Hieronymi ad sanctum Augustinum episcopum) / Pseudo-Cyrillus. -- (ff. 110r-151r) Epistele vanden lyde ons heren Ihesu Xpisti (Middle Dutch translation of Episotla seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi) / Johannes van Schoonhoven.  -- (ff. 152r-179v) Epistele van Eemstein (First letter to Simon an Eemstein) / Johannes van Schoonhoven. -- (ff. 179v-198r) Devotional texts. -- (f. 189r) Pen proofs. -- (f. 189v) Owner's inscription Lamme van Diesehuis and recipe. -- Empty: ff. 62v, 109v, 151v.
+Epistele vanden dode des sancti Iheronimi /
+Pseudo-Eusebius
+Epistele vander groetheit des sante Iheronimi
+Epistele vanden mirakelen des sante Iheronimus
+Epistele vanden lyde ons heren Ihesu Xpisti
+Epistele van Eemstein
+Ascetische punten
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>052v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 301
+Nijmegen, Radboud University copy
+Epistele vanden dode des sancti Iheronimi /
+(Hs 301)
+Epistola de morte Hieronymi ad Damasi
+Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi
+De miraculis Hieronymi ad sanctum Augustinum episcopum
+Episotla seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi
+Epistele vander groetheit des sante Iheronimi
+Epistele vanden mirakelen des sante Iheronimus
+Epistele vanden lyde ons heren Ihesu Xpisti
+Epistele van Eemstein
+Ascetische punten
+(ff. 1r-52v) Epistele vanden dode des sancti Iheronimi (Middle Dutch translation of Epistola de morte Hieronymi ad Damasi) / Pseudo-Eusebius. -- (ff. 52v-62r) Epistele vander groetheit des sante Iheronimi (Middle Dutch translation of Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi) / Pseudo-Augustine. -- (ff. 63r-109r) Epistele vanden mirakelen des sante Iheronimus (Middle Dutch translation of De miraculis Hieronymi ad sanctum Augustinum episcopum) / Pseudo-Cyrillus. -- (ff. 110r-151r) Epistele vanden lyde ons heren Ihesu Xpisti (Middle Dutch translation of Episotla seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi) / Johannes van Schoonhoven.  -- (ff. 152r-179v) Epistele van Eemstein (First letter to Simon an Eemstein) / Johannes van Schoonhoven. -- (ff. 179v-198r) Devotional texts. -- (f. 189r) Pen proofs. -- (f. 189v) Owner's inscription Lamme van Diesehuis and recipe. -- Empty: ff. 62v, 109v, 151v.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Epistele vanden dode des sancti Iheronimi (Middle Dutch translation of Epistola de morte Hieronymi ad Damasi)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Pseudo-Eusebius,
+Cremonensis.
+author.
+Pseudo-Augustine,
+author.
+Pseudo-Cyrillus.
+author.
+Schoonhoven, Johannes van,
+approximately 1356-1432,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJxWRDvQfTvHRpkxKdV6Kd
+Dechering, Fabianus,
+former owner
+Nieuwenhuyzen, Jacobus Johannes,
+1816-1869,
+former owner
+Swinden, Jan Hendrik van,
+1746-1823,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgxqVxMkB4TWwWvwrxbh3
+Muller, Frederik,
+1817-1881,
+auctioneer.
+bookseller.
+https://id.oclc.org/worldcat/entity/E39PBJg4mDDyVVBdP8DC7d6Myd
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Eusebius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/15110967</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>Attribute to Eusebius in rubric; now Pseudo-Eusebius</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+saints.
+aat
+Passion cycles.
+aat
+Manuscripts, Medieval
+fast
+Marginalia
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Passion of Jesus Christ
+fast
+Christian hagiography
+fast
+Christian saints
+fast
+manuscripts (documents)
+aat
+hagiographies (literary genre)
+aat
+Manuscripts
+fast
+Hagiographies
+fast
+Devotional literature
+fast
+Hagiographies.
+lcgft
+Hagiographies.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>052v</cmdp:locusFrom>
+                     <cmdp:locusTo>062r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epistele vander groetheit des sante Iheronimi (Middle Dutch translation of Epistola ad Cyrillum Iherosolymitanum episcopi de magnificentiis beati Hieronymi)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Augustinus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/7386286</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>Attributed to Augustine in rubric; now Pseudo-Augustinus</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>063r</cmdp:locusFrom>
+                     <cmdp:locusTo>109r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epistele vanden mirakelen des sante Iheronimus (Middle Dutch translation of De miraculis Hieronymi ad sanctum Augustinum episcopum)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Cyrillus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/265359758</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>Attributed to Cyrillus in rubric; now Pseudo-Cyrillus</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>110r</cmdp:locusFrom>
+                     <cmdp:locusTo>151r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epistele vanden lyde ons heren Ihesu Xpisti (Middle Dutch translation of Epistola seu tractatus de Passione Domini ad fratrum Wilhelmum Vrijman, ordinis Cartusiensi) </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Johannes van Schoonhoven</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/64362540</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>Named in the rubric at the top of the text</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epistele van Eemstein (First letter to Simon an Eemstein)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Johannes van Schoonhoven</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/64362540</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>Named on f. 110r</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>179v</cmdp:locusFrom>
+                     <cmdp:locusTo>198r</cmdp:locusTo>
+                     <cmdp:itemOrder>6</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Devotional texts and a recipe</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>(f. 189r) Pen proofs. -- (f. 189v) Owner's inscription Lamme van Diesehuis and recipe (in a later hand). -- Empty: ff. 62v, 109v, 151v.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>There are many marginal corrections and additions. The copyist has made some corrections, and some corrections are made by another contemporary hand.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper and parchment (inner bifolium of each quire made of parchment, with exception of quire 15 and 19; outer bifolium of quire 1 is also made of parchment)
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>Paper and parchment (inner bifolium of each quire made of parchment, with exception of quire 15 and 19; outer bifolium of quire 1 is also made of parchment). The paper contains a watermark: a letter P. 
+</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (189 leaves) :
+202 x 142 mm
+writing area: two columns of 30 lines on 157 x 108 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>189</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (189 leaves) :
+202 x 142 mm
+writing area: two columns of 30 lines on 157 x 108 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>202 mm</cmdp:height>
+                           <cmdp:width>142 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>30</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>157 mm</cmdp:height>
+                           <cmdp:width>108 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida (one hand)
+HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+Pseudo-Eusebius,
+Cremonensis.
+author.
+Pseudo-Augustine,
+author.
+Pseudo-Cyrillus.
+author.
+Schoonhoven, Johannes van,
+approximately 1356-1432,
+author,
+attributed name.
+Dechering, Fabianus,
+former owner
+Nieuwenhuyzen, Jacobus Johannes,
+1816-1869,
+former owner
+Swinden, Jan Hendrik van,
+1746-1823,
+former owner.
+Muller, Frederik,
+1817-1881,
+auctioneer.
+bookseller.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>One hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished and decorated initials, penwork ;
+HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Blue and red pen-flourished and decorated initials, with contrasting red and brown penwork; rubrics and red underlinings. The penwork is in the style charachteristic for the eastern Netherlands. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The manuscript has a 19th-century binding: calf over wooden,  blind-stamped boards with stamps and motives within a lozenge pattern. The spine labels reads "Epistelen" and "Ms./15e EEUW". The binding has two fastenings and the book block has green edges.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1800</cmdp:notBefore>
+                     <cmdp:notAfter>1899</cmdp:notAfter>
+                     <cmdp:date>19th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1500
+Deventer?,
+[second half of the 15th century]
+HsLocalisation = Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis, Deventer s on f. 189v, the manuscript should be located in the eastern Netherlands, possibly in Deventer.
+HsBinding = 19th-century binding, calf over wooden boards, blind-stamped boards with stamps and motives within a lozenge pattern, spine labels reading "Epistelen" and "Ms./15e EEUW", two fastenings, green edges.
+HsWatermark = letter P.
+HsDecoration = pen-flourished and decorated initials, penwork. The style of the penwork is typical for the eastern Netherlands.
+HsLanguage = Dutch; many of the texts in this manuscript translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 301, pp. 349-354.
+HsBibliography =  Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 347.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+HsMarginalia = Many marginal corrections and additions. Some corrections by another contemporary hand. Also some corrections by the copyist.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Deventer?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q26296883</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork and the contemporary owner's inscription of the Lamme van Diesehuis in Deventer on f. 189v, the manuscript should be localized in the eastern Netherlands, possibly in Deventer.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Lamme van Diesehuis, Deventer (15th century?); Fabianus Dechering (1786); Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Contemporary owner's inscription of the Lamme van Diesehuis, Deventer, on f. 189v: "Dit boec hoert den susteren in lammenhuysen van diese te deuenter".
+Owner's inscription on f. 1r: "F. Fabianus Dechering S.O. 1786".
+A recipe is written on f. 189v, in the same hand (18th-century?) as the one who wrote the pen proofs on f. 189r.
+Library label of Wittem on the front pastedown with the shelfmark (Hs. 1) written in pencil.
+Based on auction sale catalogues of Frederik Muller, mentioned in the BNM-I, we know the manuscript was also possessed by Jean Henri van Swinden (1746-1823) and by Jacobus Johannes van Nieuwenhuyzen.
+Pseudo-Eusebius,
+Cremonensis.
+author.
+Pseudo-Augustine,
+author.
+Pseudo-Cyrillus.
+author.
+Schoonhoven, Johannes van,
+approximately 1356-1432,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJxWRDvQfTvHRpkxKdV6Kd
+Dechering, Fabianus,
+former owner
+Nieuwenhuyzen, Jacobus Johannes,
+1816-1869,
+former owner
+Swinden, Jan Hendrik van,
+1746-1823,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgxqVxMkB4TWwWvwrxbh3
+Muller, Frederik,
+1817-1881,
+auctioneer.
+bookseller.
+https://id.oclc.org/worldcat/entity/E39PBJg4mDDyVVBdP8DC7d6Myd
+Lamme van Diesehuis
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Contemporary owner's inscription of the Lamme van Diesehuis, Deventer, on f. 189v: "Dit boec hoert den susteren in lammenhuysen van diese te deuenter".
+
+</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Pseudo-Eusebius,
+Cremonensis.
+author.
+Pseudo-Augustine,
+author.
+Pseudo-Cyrillus.
+author.
+Schoonhoven, Johannes van,
+approximately 1356-1432,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJxWRDvQfTvHRpkxKdV6Kd
+Dechering, Fabianus,
+former owner
+Nieuwenhuyzen, Jacobus Johannes,
+1816-1869,
+former owner
+Swinden, Jan Hendrik van,
+1746-1823,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgxqVxMkB4TWwWvwrxbh3
+Muller, Frederik,
+1817-1881,
+auctioneer.
+bookseller.
+https://id.oclc.org/worldcat/entity/E39PBJg4mDDyVVBdP8DC7d6Myd
+Lamme van Diesehuis
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Library label of Wittem on the front pastedown with the shelfmark (Hs. 1) written in pencil.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Owner's inscription on f. 1r: "F. Fabianus Dechering S.O. 1786".
+</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Fabianus Dechering</cmdp:persName>
+                     <cmdp:personUri>https://data.biblissima.fr/entity/Q347054</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Based on auction sale catalogues of Frederik Muller, mentioned in the BNM-I, we know the manuscript was also possessed by Jean Henri van Swinden (1746-1823) and by Jacobus Johannes van Nieuwenhuyzen.
+</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Johan Hendrik van Swinden</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/96238</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Frederik Muller</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/64183474</cmdp:personUri>
+                     <cmdp:personType>Auctioneer</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>A recipe is written on f. 189v, in the same hand (18th-century?) as the one who wrote the pen trials on f. 189r.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Pseudo-Eusebius,
+Cremonensis.
+author.
+Pseudo-Augustine,
+author.
+Pseudo-Cyrillus.
+author.
+Schoonhoven, Johannes van,
+approximately 1356-1432,
+author,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJxWRDvQfTvHRpkxKdV6Kd
+Dechering, Fabianus,
+former owner
+Nieuwenhuyzen, Jacobus Johannes,
+1816-1869,
+former owner
+Swinden, Jan Hendrik van,
+1746-1823,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgxqVxMkB4TWwWvwrxbh3
+Muller, Frederik,
+1817-1881,
+auctioneer.
+bookseller.
+https://id.oclc.org/worldcat/entity/E39PBJg4mDDyVVBdP8DC7d6Myd
+Lamme van Diesehuis
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/51512</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314975</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 301, pp. 349-354
+Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997),
+nr. 347
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>394-354</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Stooker &amp; Verbeij 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>Nr. 347</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

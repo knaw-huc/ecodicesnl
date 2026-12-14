@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776429085">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1450554395</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 79
+Nijmegen, Radboud University copy
+[Noted nocturnal breviary : summer part]
+(IV 79)
+Brevier: zomerdeel
+Breviarium nocturnale notatum: pars aestivalis
+(ff. [a]-[q]) Proper of time, summer part. -- (ff. 139r-148v, 137rv, 21r-28v, 138rv, 37r-116r) Proper of saints, including the dedication of a church. -- (ff. 117r-134r) Common of saints. -- Empty: f. 116v.
+Breviary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 79</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/80938/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 79</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>IV 79 contains an incomplete noted nocturnal breviary. Originally, IV 79 consisted of 167 folia (foliated 1-148, not including the first 17 folia, the folium after f. 28 (f. [28a]) and the folium after f. 36 (f. [36a]). In 2005, it was discovered that ff. 11-20 and [28a], 29-36 and [36a] belonged to the quires d and c of another manuscript, so they were removed and now make up IV 79A. It was also found out that ff. 1-10 belonged to IV 80, to which they were added at the same time. The remaining 137 folia were put in the right liturgical order.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is a paper manuscript with an incomplete noted nocturnal breviary, dated to around 1477-1480 (based on watermark research). It may have been made in the Augustinian monastery Mariënhage in Woensel-Eindhoven, since the used paper types and writing hand are similar to Nijmegen, Radboud University, IV 16, which is also placed there.  Originally, the manuscript consisted of 167 folia. In 2005, some quires were removed to restore them to their original contexts: Nijmegen, Radboud University, IV 79A and IV 80. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. [a]-[q]) Proper of time, summer part. -- (ff. 139r-148v, 137rv, 21r-28v, 138rv, 37r-116r) Proper of saints, including the dedication of a church. -- (ff. 117r-134r) Common of saints. -- Empty: f. 116v.
+[Noted nocturnal breviary : summer part]
+</cmdp:verhuisdoos_item>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 79
+Nijmegen, Radboud University copy
+[Noted nocturnal breviary : summer part]
+(IV 79)
+Brevier: zomerdeel
+Breviarium nocturnale notatum: pars aestivalis
+(ff. [a]-[q]) Proper of time, summer part. -- (ff. 139r-148v, 137rv, 21r-28v, 138rv, 37r-116r) Proper of saints, including the dedication of a church. -- (ff. 117r-134r) Common of saints. -- Empty: f. 116v.
+Breviary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Noted nocturnal breviary: summer part</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Brevier: zomerdeel</cmdp:altTitle>
+                        <cmdp:altTitle xml:lang="en">Breviarium nocturnale notatum: pars aestivalis</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Monastic libraries
+fast
+Breviaries
+fast
+Breviaries
+fast
+manuscripts (documents)
+aat
+breviaries.
+aat
+Manuscripts
+fast
+Breviaries
+fast
+Bréviaires.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#breviaries">breviaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(ff. [a]-[q]) Proper of time, summer part. -- (ff. 139r-148v, 137rv, 21r-28v, 138rv, 37r-116r) Proper of saints, including the dedication of a church. -- (ff. 117r-134r) Common of saints. -- Empty: f. 116v.
+</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper were used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (137 leaves) :
+213 x 146 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>137</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (137 leaves) :
+213 x 146 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>213 mm</cmdp:height>
+                           <cmdp:width>146 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>27 (when there is no music notation)</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida (1 hand)
+HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>One hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials, cadel letters ;
+HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red initials; black initials with red accents; rubrication</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The book block is separately stored in a later, loose "portfolio", made of two paste-paper boards which are bound and held together with two cloth ties, which are of the same material as the closing ties. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1477 - 1480
+[S.l.] (Woensel-Eindhoven, Marïenhage monastery?),
+[ca. 1477-1480]
+HsLocalisation = Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based on the watermarks.
+HsBinding = Book block loosely stored in a later loose "portfolio" made of two paste-paper boards which are bound and held together with two cloth ties, which could also be used as closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = ink-drawn initials, cadel letters.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 442
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 100-101.
+HsMarginalia = Additions on the originally blank ff. 134v-136v: chants in honour of Christ and the Blessed Sacrament.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1477-1480</cmdp:origDate>
+                     <cmdp:notBefore>1467</cmdp:notBefore>
+                     <cmdp:notAfter>1490</cmdp:notAfter>
+                     <cmdp:note>Based on the similarities with IV 16 (the used paper types and the writing hand), the manuscript may have been made in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+The manuscript is dated ca. 1477-1480 based on the watermarks.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/80938</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 442
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 100-101
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:zoteroGroupItemLink>442</cmdp:zoteroGroupItemLink>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>100-101</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

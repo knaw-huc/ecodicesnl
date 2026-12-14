@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484746">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1373386314</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 307
+Nijmegen, Radboud University copy
+Der vader boec
+(Hs 307)
+Vitae Patrum
+Historia monachorum in Aegypto
+(ff. 1r-253r) Der Vaderboec (1r-253r) (Middle Dutch translation of Historia monachorum in Aegypto) / [Timotheus I of Alexandria].
+Historia monachorum in Aegypto
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 307</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/59895/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 307</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>The present manuscript contains the first Middle Dutch translation of Historia monachorum in Aegypto (Vitae Patrum, II).
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This paper manuscript, written in the second half of the fifteenth century, contains the first Middle Dutch translation of the Latin text Historia monachorum in Aegypto (Vitae Patrum, II). Based on the style of the penwork, an origin in in the eastern provinces of the Northern Netherlands has been suggested.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; translated from Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-253r) Der Vaderboec (1r-253r) (Middle Dutch translation of Historia monachorum in Aegypto) / [Timotheus I of Alexandria].
+Der vader boec
+(Hs 307)
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>253r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 307
+Nijmegen, Radboud University copy
+Der vader boec
+(Hs 307)
+Vitae Patrum
+Historia monachorum in Aegypto
+(ff. 1r-253r) Der Vaderboec (1r-253r) (Middle Dutch translation of Historia monachorum in Aegypto) / [Timotheus I of Alexandria].
+Historia monachorum in Aegypto
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Der Vaderboec (Middle Dutch translation of Historia monachorum in Aegypto)</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Vitae Patrum; Historia monachorum in Aegypto</cmdp:altTitle>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q3138334</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Timotheus
+I,
+Archbishop of Alexandria,
+-385,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PCjMppgTJ9Rw9H3HdQvVvjK
+Bible translator of 1360
+translator
+Curtvrient, Chrystyntgen,
+Zr,
+former owner
+Wale, Jan de
+former owner
+Hutsebaert, Chrystintgen
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Timotheus I of Alexandria</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/283399594</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>in Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Penwork (Decoration)
+fast
+Initials
+fast
+Monastic libraries
+fast
+manuscripts (documents)
+aat
+hagiographies (literary genre)
+aat
+Manuscripts
+fast
+Hagiographies
+fast
+Hagiographies.
+lcgft
+Hagiographies.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hagiographies">hagiographies</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>The manuscript has many marginal owner's inscriptions, mostly concerning Jan de Wale:  "Jan de Wale 1628" (f. 25r), "Jan de Wale est ipsius patruum intelligis ..." (f. 112r), "hunc librum totum perlegit Joannes WWale 1624 c et qui legit inveniet bonam instructionem ad salutis ipsius animae 1625" (f. 145r) and "Joannes de Wale | wale perlegit totum hunc librum anno 1628" (f. 168r). Other marginal owner's inscriptions are ""Chrystintgen hutsebaert"" (f. 64v) and ""Suster Chrystyntgen Curtvrient | anno 1611"" (f. 139v). </cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Many leaves are repaired with small strokes. There are many water stains and at a few places some offsetting of the red ink on the facing page.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (253 leaves) :
+265 x 195 mm
+writing area: two columns of 31 lines on 198 x 139 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>253</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (253 leaves) :
+265 x 195 mm
+writing area: two columns of 31 lines on 198 x 139 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>265 mm</cmdp:height>
+                           <cmdp:width>195 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>31</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>139 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida
+HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+Bible translator of 1360
+translator
+Curtvrient, Chrystyntgen,
+Zr,
+former owner
+Wale, Jan de
+former owner
+Hutsebaert, Chrystintgen
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials (simple) ;
+HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has one blue decorated initials (with white) and penwork in red and green (f. 001r); one red pen-flourished initial (with purple penwork, f. 134v); undecorated red Lombard initials; rubrication. The style of the penwork suggests an origin in the eastern provinces of the Northern Netherlands.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The manuscript has a 18th-century binding with a green half calf cover over paste-paper boards, green-blue marbled sides, and a red morocco spine label reading "LEVENS / DER VADEREN / VAN EYIPTEN" in gold. There are gilt-stamped flowers in the spine compartments.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1799</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1500
+[Northern Netherlands] :
+[eastern provinces],
+[second half of the 15th century]
+HsLocalisation = Likely the Northern Netherlands, eastern provinces, based on the style of the penwork.
+HsBinding = 18th-century binding, green half calf over paste-paper boards, green-blue marbled sides, red morocco spine label with "LEVENS / DER VADEREN / VAN EYIPTEN" in gold, gilt-stamped flowers in spine compartments.
+HsWatermark = coat of arms (Briquet 1813), crowned heart with some letters underneath (quires 1-8, 13-14, 19-20; cf. Briquet 4325-6), vase (quires 9-12 and last leaf of 14-16; cf. Briquet 12511), letter P (quires 17-18, 22-31; cf. Briquet 8636), letter P with flower (quire 32; cf. Briquet 8535).
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 307, pp. 379-383.
+HsBibliography = J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972), p. 172 and p. 203.
+HsBibliography = Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972), IIIB, p. 784.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials, ink-drawn initials (simple).
+HsCondition = Many leaves are repaired with small strokes, many waterstains, at a few places some offsetting of the red ink on the facing page.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Eastern provinces of the Northern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2863378</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>Localization in the eastern provinces of the Northern Netherlands is based on the style of the penwork in the manuscript. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Chrystintgen Hutsebaert (?); Zr Chrystyntgen Curtvrient (1611); Jan de Wale (1624-1628); Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+With many marginal owner's inscriptions, mostly concerning Jan de Wale:  "Jan de Wale 1628" (f. 25r), "Jan de Wale est ipsius patruum intelligis ..." (f. 112r), "hunc librum totum perlegit Joannes WWale 1624 c et qui legit inveniet bonam instructionem ad salutis ipsius animae 1625" (f. 145r) and "Joannes de Wale | wale perlegit totum hunc librum anno 1628" (f. 168r). Other marginal owner's inscriptions are "Chrystintgen hutsebaert" (f. 64v) and "Suster Chrystyntgen Curtvrient | anno 1611" (f. 139v).
+With "No. 395" written with pen on the recto of the first free endpaper (cf. Hs 306).
+Library label of Wittem on the front paste-down with the shelfmark (Hs. 7) written in ink.
+Bible translator of 1360
+translator
+Curtvrient, Chrystyntgen,
+Zr,
+former owner
+Wale, Jan de
+former owner
+Hutsebaert, Chrystintgen
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>The manuscript has many marginal owner's inscriptions, mostly concerning Jan de Wale:  "Jan de Wale 1628" (f. 25r), "Jan de Wale est ipsius patruum intelligis ..." (f. 112r), "hunc librum totum perlegit Joannes WWale 1624 c et qui legit inveniet bonam instructionem ad salutis ipsius animae 1625" (f. 145r) and "Joannes de Wale | wale perlegit totum hunc librum anno 1628" (f. 168r). Other marginal owner's inscriptions are ""Chrystintgen hutsebaert"" (f. 64v) and ""Suster Chrystyntgen Curtvrient | anno 1611"" (f. 139v). </cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Bible translator of 1360
+translator
+Curtvrient, Chrystyntgen,
+Zr,
+former owner
+Wale, Jan de
+former owner
+Hutsebaert, Chrystintgen
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Johannes Walaeus</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/51680129</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>With "No. 395" written with pen on the recto of the first free endpaper (cf. Hs 306). 
+</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Library label of Wittem on the front paste-down with the shelfmark (Hs. 7) written in ink.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/59895</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314979</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 307, pp. 379-383.
+J. Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken: tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis (1972),
+p. 172 and p. 203.
+Bernard Lambert, Bibliotheca hieronymia manuscripta : la tradition manuscrite des oeuvres de Saint Jérôme (1969-1972),
+IIIB, p. 784.
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>379-383</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Deschamps 1972</cmdp:shortTitle>
+                     <cmdp:pageRange>172, 203</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Lambert 1969-1972</cmdp:shortTitle>
+                     <cmdp:pageRange>784</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

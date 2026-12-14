@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1789399968">2026-09-14</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://11140</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 9</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 9</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_B_9/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 9</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Excerpts: (II,96-III,228 (ff. 1r-8v) V,56-VI,185 (ff. 9r-16v) and VI,224-451 (ff. 17r-22v)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, written in the 10th century, contains excerpts of Juvenal's Satyres: II,96-III,228 (ff. 1r-8v) V,56-VI,185 (ff. 9r-16v) and VI,224-451 (ff. 17r-22v). The place of production is uncertain. The manuscript was once part of a composite manuscript with Den Haag, Huis van het boek: MMW 10 D 3, 10 A 10a, 10 B 9 and 10 D 10. It features one decorated initial (f. 3r). 
+</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 B 9</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>022v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Satyrae / Juvenal</cmdp:verhuisdoos_title>
+                        <cmdp:title>Satyrae (excerpts)</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q115205368</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!068845723!D. Junius Juvenalis (ca. 60-140)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Juvenalis</cmdp:author>
+                        <cmdp:uri>https://viaf.org/en/viaf/83985148</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#satires">satires</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Interlinear and marginal glosses</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:collation>IV (8) + V-2 (6) + III (22)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>22</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>305 mm</cmdp:height>
+                           <cmdp:width>210 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>19</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>206 mm</cmdp:height>
+                           <cmdp:width>120 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Carolingian minuscule</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 19 lines, littera carolina</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>decorated initial</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>f. 003r</cmdp:locus>
+                           <cmdp:from>003r</cmdp:from>
+                           <cmdp:to>003r</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>[S.l.]
+Sine loco, 10th century
+[S.l.]
+0900-1000 $ [10th century]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>sine loco</cmdp:origPlace>
+                     <cmdp:origDate>tenth century</cmdp:origDate>
+                     <cmdp:notBefore>900</cmdp:notBefore>
+                     <cmdp:notAfter>999</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Meerman bought the codex (no. 587 from the auction catalogue of the Collège de Clermont) in 1764 and decided to separate the units.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q21708235</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Jesuits of the College of Clermont, Paris. Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from the collection of J. Meerman (d. 1815), although not at the Meerman-auction of 1824. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Jesuits of the College of Clermont, Paris. Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from the collection of J. Meerman (d. 1815), although not at the Meerman-auction of 1824. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q21708235</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Johan Meerman </cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q3173480</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

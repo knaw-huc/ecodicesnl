@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1775645437">2026-04-08</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1376494912</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 99
+Nijmegen, Radboud University copy
+De imitatione Christi /
+(Hs 99)
+De navolging van Christus
+The imitation of Christ
+Imitatio Christi
+Speculum peccatorum
+(ff. 42r-48r) Speculum peccatorum. -- (ff. 48v-101v) De imitatione Christi, libri I, II, IV (according to the numbering in the manuscript) / Thomas à Kempis. -- Empty: ff. 102rv-103rv.
+Imitatio Christi
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 99</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/61378/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 99</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper manuscript contains the Speculum peccatorum and De imitatione Christi by Thomas à Kempis, both in Latin. According to the colophon, where the place "Sexow" is mentioned, the manuscript is probably written in Sezau, in the Black Forest, Germany, or in Seckau, in Styria, Austria. The first part of the manuscript is dated 1471, the colophon on f. 101v in the last part mentions that the manuscript was finished in 1501. Originally, this manuscript was bound with Hs 94-98 of the Radboud collection.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 42r-48r) Speculum peccatorum. -- (ff. 48v-101v) De imitatione Christi, libri I, II, IV (according to the numbering in the manuscript) / Thomas à Kempis. -- Empty: ff. 102rv-103rv.
+De imitatione Christi /
+Thomas à Kempis
+Speculum peccatorum
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>042r</cmdp:locusFrom>
+                     <cmdp:locusTo>048r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 99
+Nijmegen, Radboud University copy
+De imitatione Christi /
+(Hs 99)
+De navolging van Christus
+The imitation of Christ
+Imitatio Christi
+Speculum peccatorum
+(ff. 42r-48r) Speculum peccatorum. -- (ff. 48v-101v) De imitatione Christi, libri I, II, IV (according to the numbering in the manuscript) / Thomas à Kempis. -- Empty: ff. 102rv-103rv.
+Imitatio Christi
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Speculum peccatorum</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Thomas,
+à Kempis,
+1380-1471,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJm4WMy3DjDTBCDRDVmjmd
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Ochs von Ochsenstein, Heinrich Wilhelm,
+1702-1751,
+former owner.
+Goldschmidt, Ernst Philip,
+former owner
+Willems, H.L.M.,
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>private devotion.
+aat
+Manuscripts, Medieval
+fast
+Mysticism
+fast
+Devotio moderna
+fast
+Marginalia
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-literature">religious literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>048r</cmdp:locusFrom>
+                        <cmdp:locusTo>048r</cmdp:locusTo>
+                        <cmdp:colText xml:lang="en">"Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰".</cmdp:colText>
+                     </cmdp:Colophon>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>This manuscript was bound together with Hs 94-98. The first folio in this binding is f. 042r. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>048v</cmdp:locusFrom>
+                     <cmdp:locusTo>101v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>De imitatione Christi</cmdp:title>
+                        <cmdp:altTitle>The imitation of Christ </cmdp:altTitle>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q284595</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Thomas à Kempis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59077661</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#mysticism">mysticism</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>101v</cmdp:locusFrom>
+                        <cmdp:locusTo>101v</cmdp:locusTo>
+                        <cmdp:colText>"Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow."</cmdp:colText>
+                     </cmdp:Colophon>
+                     <cmdp:Note>
+                        <cmdp:note>Empty: ff. 102rv-103rv.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out). With inscriptions (of numbers) on the first leaf (unsigned): "2152⁶", "668" and "folia scripta 60 complet". Also "Lr.r.-WRN" and "6588". Also, a small (contemporary) inscription (which was not originally part of the text?) in the right upper corner of f. 42r.</cmdp:additions>
+                  <cmdp:accMat>Fore-edge markers made of vellum to ff. 42, 48, 64 and 72.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: 3 different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P). The manuscript foliation starts at 42rv. The total leaves count is: 103-42= 61 leaves.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (42-103 leaves) ;
+210 x 145 mm
+writing area: 45 lines on 150 x 96 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>61</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (42-103 leaves) ;
+210 x 145 mm
+writing area: 45 lines on 150 x 96 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>210 mm</cmdp:height>
+                           <cmdp:width>145 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>45</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>150 mm</cmdp:height>
+                           <cmdp:width>96 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida currens
+Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Ochs von Ochsenstein, Heinrich Wilhelm,
+1702-1751,
+former owner.
+Goldschmidt, Ernst Philip,
+former owner
+Willems, H.L.M.,
+former owner
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Littera hybrida currens</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Although the representatives of the initials are present in spaces left empty, the initials themselves are missing</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Binding by Zr. Lucie Gimbrère, dated 1967: brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).</cmdp:bindingDescription>
+                     <cmdp:date>1967</cmdp:date>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère</cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Binder</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1471 - 1501
+Germany (?),
+1471 and 1501.
+Originally, this manuscript was bound with Hs 94-98.
+HsLocalisation = The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria).
+HsDate = According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.
+HsColophon = "Completum crastino palmarum horam quartam anni 1501. per me h. rectorem in Sexow." (f. 101v). Also with a statement concerning the manufacture of the manuscript of the first part in the explicit (f. 48r): "Et sic est finis speculum peccatorum etc. anno domini m⁰cccc⁰71⁰."
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1967, brown calf cover, blind-stamped front and back wrappers, quires sewn upon three leather strokes which are laced through the cover. On the upper edge of the book block 9 lines of text are written, likely titles of the works which were part of the original codex (not the titles of Hs 94-99).
+HsWatermark = three different P watermarks (cf. Piccard, P x 251-278, Utrecht-Rijnland 1468-1471, for the two watermarks P which only appear in the first quire; Piccard, P XIII 358, Xanten 1469, 1470, for the third watermark P).
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 99, pp. 70-73.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = Although the representatives of the initials are present, the manuscript itself is not illuminated with initials.
+HsMarginalia = Some underlinings, some marginal annotations in the Speculum peccatorum (some crossed out).
+HsCondition = Before and after the present book block, there is very likely a part missing (based on the contemporary foliation and the titles written on the upper edge of the book block).
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Germany?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q183</cmdp:placeUri>
+                     <cmdp:origDate>1471-1501</cmdp:origDate>
+                     <cmdp:notBefore>1471</cmdp:notBefore>
+                     <cmdp:notAfter>1501</cmdp:notAfter>
+                     <cmdp:note>The place "Sexow" appears in the colophon, which is probably Sezau (?) in the Black Forest or Seckau (Styria, Austria). According to the explicit, the first part of the manuscript was written in 1471. According to the colophon on f. 101v in the last part, the manuscript was finished in 1501.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Heinrich Wilhelm Ochs ab Ochsenstein; Ernst Philip Goldschmidt (London, 1924); H.L.M. Willems (Zwolle, 1924-1966). Purchase of Hs 94-99 by Radboud University from H.L.M. Willems in 1966.
+Description by Dom J. Huyben OSB dated 1926 in BNM, describing the parts as 2152⁶.
+With inscriptions (of numbers) on the first leaf (unsigned): "2152⁶", "668" and "folia scripta 60 complet". Also "Lr.r.-WRN" and "6588".
+Also with a small (contemporary) inscription (which was not originally part of the text?) in the right upper corner of f. 42r.
+With fore-edge markers made of vellum to ff. 42, 48, 64 and 72.
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Ochs von Ochsenstein, Heinrich Wilhelm,
+1702-1751,
+former owner.
+Goldschmidt, Ernst Philip,
+former owner
+Willems, H.L.M.,
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>With inscriptions (of numbers) on the first leaf (unsigned): "2152⁶", "668" and "folia scripta 60 complet". Also "Lr.r.-WRN" and ""6588". Also with a small (contemporary) inscription (which was not originally part of the text?) in the right upper corner of f. 42r.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Ochs von Ochsenstein, Heinrich Wilhelm,
+1702-1751,
+former owner.
+Goldschmidt, Ernst Philip,
+former owner
+Willems, H.L.M.,
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Description by Dom J. Huyben OSB dated 1926 in BNM, describing the parts as 2152⁶.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>H.L.M Willems (Zwolle),
+Purchase (Hs 94-99),
+1966.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased (Hs 94-99) by Radboud University from H.L.M. Willems in 1966.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Ochs von Ochsenstein, Heinrich Wilhelm,
+1702-1751,
+former owner.
+Goldschmidt, Ernst Philip,
+former owner
+Willems, H.L.M.,
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>H.L.M. Willems</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/61378</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 99, pp. 70-73
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>70-73</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

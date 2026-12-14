@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1796833694">2026-12-09</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://65</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Centrale Bibliotheek, 96 E 20</cmdp:title>
+            <cmdp:creator>T. Kiewiet</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96E20/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 E 20</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Mid 16th-century book of hours with prayers, made in the Southern Netherlands on parchment and paper. With border decoration, decorated initials, penwork initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>105v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of hours with prayers</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>John of Fécamp</cmdp:author>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Ambrose of Milan</cmdp:author>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>001r</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Contains a Dutch translation of the "Summe sacerdos et vere pontifex" by John of Fécamp (11th century) but in the manuscript attributed to Ambrose of Milan, several other prayers, explanations of the credo and the Pater Noster ; According to Van Heel (1948)</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>paper flyleaves in front and back</cmdp:accMat>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>105</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>149 mm</cmdp:height>
+                           <cmdp:width>111 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20-25</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>125 mm</cmdp:height>
+                           <cmdp:width>87 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:handNote>The ms. can be divided in three parts: ff. 1-50 and 66-81 were written by one hand and were decorated with painted initials, ff. 51-65 were written by a second, contemporary hand, and ff. 82-106 by a third, later hand, possibly c. 1580. One of the flyleaves has a drawing of a lion, encompanied by the word "vryheit" (liberty) and a Latin inscription. The ms. also contains a few 19th-century additions</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Illustrations in the margin, decorated initials, penwork initials, border decoration, rubrics, rubrication</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Southern Netherlands (?)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q6581823</cmdp:placeUri>
+                     <cmdp:origDate>[c. 1550]</cmdp:origDate>
+                     <cmdp:notBefore>1540</cmdp:notBefore>
+                     <cmdp:notAfter>1560</cmdp:notAfter>
+                     <cmdp:note>Possibly written in the Southern Netherlands (Byvanck database)</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Purchased from P.J. Lekkerkerker (Zoeterwoude) in 1930 (and before that, sold by antiquarian bookseller Meyer Elte, The Hague (1925)</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>P.J. Lekkerkerker</cmdp:persName>
+                     <cmdp:personType>Book seller</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Meyer Elte</cmdp:persName>
+                     <cmdp:personType>Book seller</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Heel 1948, pp. 106-113</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

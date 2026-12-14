@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1795189145">2026-11-20</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://27</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Centrale Bibliotheek, 96 B 6 (1)</cmdp:title>
+            <cmdp:creator>T. Kiewiet</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96B6-1/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 B 6 (1)</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Two fragments of one leaf of a Dutch adaptation of the French Chanson de Roland, Roelantslied. Written in the western part of the Northern Netherlands.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>001v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Roelantslied</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q123746036</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#allegorical-literature">allegorical literature</cmdp:class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#poetry">poetry</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Fragment</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Upper and lower fourth part of one leaf</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment</cmdp:material>
+                        <cmdp:note>[240-250×170] (?×126) mm</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>1</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>240 mm</cmdp:height>
+                           <cmdp:width>170 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>42</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>?? mm</cmdp:height>
+                           <cmdp:width>126 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis Northern style</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Rubrication</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Northern Low Countries</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q27996474</cmdp:placeUri>
+                     <cmdp:origDate>[late 14th or early 15th century]</cmdp:origDate>
+                     <cmdp:notBefore>1390</cmdp:notBefore>
+                     <cmdp:notAfter>1410</cmdp:notAfter>
+                     <cmdp:note>Localisation based on the dialect</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Purchased from J. Husung in Berlin in 1933</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>J. Husung</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q1912780</cmdp:personUri>
+                     <cmdp:personType>Book seller</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Deschamps 1972, no. 2c
+Kienhorst 1988, Vol. I, no. H102
+Klein 1995, p. 16</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Deschamps 1972</cmdp:shortTitle>
+                     <cmdp:zoteroGroupItemLink>https://www.zotero.org/groups/6097405/items/G5PEHHQL</cmdp:zoteroGroupItemLink>
+                     <cmdp:pageRange>no. 2c</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 1988</cmdp:shortTitle>
+                     <cmdp:zoteroGroupItemLink>https://www.zotero.org/groups/6097405/items/7FPWX329</cmdp:zoteroGroupItemLink>
+                     <cmdp:pageRange>Vol. I, no. H102</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Klein 1995</cmdp:shortTitle>
+                     <cmdp:zoteroGroupItemLink>https://www.zotero.org/groups/6097405/items/FCDJHRVQ</cmdp:zoteroGroupItemLink>
+                     <cmdp:pageRange>p. 16</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

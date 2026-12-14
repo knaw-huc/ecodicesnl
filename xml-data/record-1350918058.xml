@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484915">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1350918058</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 314
+Nijmegen, Radboud University copy
+[Book of hours]
+(Hs 314)
+Getijdenboek
+(f. 3rv) List of contents (later addition). -- (ff. 4r-168r) Book of hours, with: (ff. 4r-15v) Calendar (Utrecht). -- (ff. 16v-53v) Hours of the Virgin. -- (ff. 54r-72v) Hours of Eternal Wisdom. -- (ff. 73r-94r) Long Hours of the Cross. -- (ff. 94v-110r) Hours of the Holy Spirit. -- (ff. 110v-129v) Penitential Psalms and Litany. -- (ff. 129v-131r) Prayer. -- (ff. 131v-168r) Office of the Dead. -- Empty: ff. 168v-170v.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 314</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/57331/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 314</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This fifteenth-century book of hours is written on parchment, except for one inserted paper leaf. The manuscript begins with a calendar, use of Utrecht, and follows with Hours of the Virgin, the Hours of Eternal Wisdom, the Long Hours of the Cross, the Hours of the Holy Spirit, Penitential Psalms and Litany, Prayer and concludes with the Office of the Dead. The sections start with large and delicate red and blue decorated puzzle initials with pen flourishes. There is some debate on where the manuscript was made; Axters (1966) claims it to be made in Brabant, where Huisman (1997) suggests the IJsselregion based on the penwork.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(f. 3rv) List of contents (later addition). -- (ff. 4r-168r) Book of hours, with: (ff. 4r-15v) Calendar (Utrecht). -- (ff. 16v-53v) Hours of the Virgin. -- (ff. 54r-72v) Hours of Eternal Wisdom. -- (ff. 73r-94r) Long Hours of the Cross. -- (ff. 94v-110r) Hours of the Holy Spirit. -- (ff. 110v-129v) Penitential Psalms and Litany. -- (ff. 129v-131r) Prayer. -- (ff. 131v-168r) Office of the Dead. -- Empty: ff. 168v-170v.
+[Book of hours]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>003rv</cmdp:locusFrom>
+                     <cmdp:locusTo>003rv</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 314
+Nijmegen, Radboud University copy
+[Book of hours]
+(Hs 314)
+Getijdenboek
+(f. 3rv) List of contents (later addition). -- (ff. 4r-168r) Book of hours, with: (ff. 4r-15v) Calendar (Utrecht). -- (ff. 16v-53v) Hours of the Virgin. -- (ff. 54r-72v) Hours of Eternal Wisdom. -- (ff. 73r-94r) Long Hours of the Cross. -- (ff. 94v-110r) Hours of the Holy Spirit. -- (ff. 110v-129v) Penitential Psalms and Litany. -- (ff. 129v-131r) Prayer. -- (ff. 131v-168r) Office of the Dead. -- Empty: ff. 168v-170v.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>List of contents (later addition), on paper</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).
+HsBinding = 18th-century binding, red morocco over wooden boards, richly gold-tooled boards and spine, black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 314, pp. 440-444.
+HsBibliography = Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften', in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>004r</cmdp:locusFrom>
+                     <cmdp:locusTo>168r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of hours</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>(f. 3rv) List of contents (later addition). -- (ff. 4r-168r) Book of hours, with: (ff. 4r-15v) Calendar (Utrecht). -- (ff. 16v-53v) Hours of the Virgin. -- (ff. 54r-72v) Hours of Eternal Wisdom. -- (ff. 73r-94r) Long Hours of the Cross. -- (ff. 94v-110r) Hours of the Holy Spirit. -- (ff. 110v-129v) Penitential Psalms and Litany. -- (ff. 129v-131r) Prayer. -- (ff. 131v-168r) Office of the Dead. -- Empty: ff. 168v-170v.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>At the beginning of the manuscript, a paper leaf with a list of contents (f. 3r-v) was added at a later point in time.</cmdp:accMat>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>parchment (and one inserted paper leaf) with paper paste-down and endpapers
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                        <cmdp:note>Parchment (and one inserted paper leaf) with paper paste-down and endpapers.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (170 leaves) :
+135 x 95 mm
+writing area: 20 lines on 91 x 63 (calendar) and 91 x 62 (text) mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>170</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (170 leaves) :
+135 x 95 mm
+writing area: 20 lines on 91 x 63 (calendar) and 91 x 62 (text) mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>135 mm</cmdp:height>
+                           <cmdp:width>95 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>91 mm</cmdp:height>
+                           <cmdp:width>62 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis, added title on 3rv in another hand
+HsLocalisation = Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).
+HsBinding = 18th-century binding, red morocco over wooden boards, richly gold-tooled boards and spine, black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 314, pp. 440-444.
+HsBibliography = Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften', in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Littera textualis, added title on f. 3rv in a post-medieval script</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).
+HsBinding = 18th-century binding, red morocco over wooden boards, richly gold-tooled boards and spine, black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 314, pp. 440-444.
+HsBibliography = Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften', in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials ;
+HsLocalisation = Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).
+HsBinding = 18th-century binding, red morocco over wooden boards, richly gold-tooled boards and spine, black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 314, pp. 440-444.
+HsBibliography = Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften', in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has large and delicate decorated and pen-flourished puzzle initials in red and blue, with purple and red penwork at the beginning of each section; red and blue lombard initials; rubrication </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>An eighteenth-century binding: red morocco over wooden boards,  richly gold-tooled. The spine is also gold-tooled, and has a black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1799</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1480
+[Northern Netherlands] :
+[eastern provinces (IJsselstreek?)],
+[ca. 1450-1480]
+HsLocalisation = Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).
+HsBinding = 18th-century binding, red morocco over wooden boards, richly gold-tooled boards and spine, black morocco gilt-lettered spine label: "GETYDE / BOEK" gilt edges.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),  Hs 314, pp. 440-444.
+HsBibliography = Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften', in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished initials.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Brabant?; IJssel region?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q3051218</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1450-1480</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1480</cmdp:notAfter>
+                     <cmdp:note>For information over the localization of the manuscript: Axters (1966): Brabant; Huisman (1997): IJsselstreek (penwork).</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Part of auction catalogue on front paste-down (cf. Hs 320);
+f. 3 is an inserted paper leaf with a list of contents in imitated gothic script.
+(Faded) owner's inscription on f. 2r. Also another owner's inscription on f. 53v, being a rubric.
+Library label of Wittem on recto of the front paste-down with the shelfmark (Hs. 14) written in ink. Below written in pencil: "D.V. 14" (= De Vreese 14).
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Part of auction catalogue on front paste-down (cf. Hs 320)</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>(Faded) owner's inscription on f. 2r. Also another owner's inscription on f. 53v, in an orange-brown, faded ink.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Library label of Wittem on recto of the front paste-down with the shelfmark (Hs. 14) written in ink. Below written in pencil: "D.V. 14" (= De Vreese 14).</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975
+
+</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/57331</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314985</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 314, pp. 440-444.
+Stephanus G. Axters, 'De zalige Heinrich Seuse in Nederlandse handschriften',
+in: Ephrem M. Filthaut, Heinrich Seuse: Studien zum 600. Todestag, 1366-1966 (1966), pp. 343-396.
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>440-444</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Axters 1966</cmdp:shortTitle>
+                     <cmdp:pageRange>343-396</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

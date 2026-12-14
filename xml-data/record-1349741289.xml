@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777024855">2026-04-24</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1349741289</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 260
+Nijmegen, Radboud University copy
+[Collection of legal rules for the city Grave]
+(Hs 260)
+Verzameling rechtsregels voor de stad Grave
+(ff. 1r-162v) Transcript of legal rules.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 260</cmdp:title>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/55979</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 260</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Transcript of legal rules for the city of Grave, established in the past, but still valid at the time of recording and also supplemented by new legal rules. Included are case histories, rates of excise, weights and measures, monetary values, tolls and examples of aldermen's deeds.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript contains copies of legal rules for the city of Grave which are decreed in the past, but still valid at the time of recording and supplemented by new legal rules. A few transcripts are signed by Willem Robyn(s) van Bocholt, secretary of Grave (active 1476-1516?). New legal rules were copied by notary Henricus Creeft. Included are case histories, rates of excise, weights and measures, monetary values, tolls and examples of aldermen's deeds. The manuscript is written in Dutch, in the beginning of the sixteenth century. 
+</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-162v) Transcript of legal rules.
+[Collection of legal rules for the city Grave]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>162v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 260
+Nijmegen, Radboud University copy
+[Collection of legal rules for the city Grave]
+(Hs 260)
+Verzameling rechtsregels voor de stad Grave
+(ff. 1r-162v) Transcript of legal rules.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Collection of legal rules for the city Grave</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Bocholt, Willem Robyn van,
+secretary of Grave,
+active 1476-1516?
+transcriber
+Creeft, Henricus,
+notary
+transcriber
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Willem Robyn van Bocholt</cmdp:author>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>secretary of Grave, active 1476-1516?</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Henricus Creeft</cmdp:author>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>notary, transcriber, fl. 1575</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>Value.
+Valeur.
+laws (legal concept)
+aat
+rights (legal concept)
+aat
+value (economic concept)
+aat
+Manuscripts, Medieval
+fast
+Cartularies
+fast
+Charters
+fast
+Civil rights
+fast
+Law
+fast
+Value
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Charters and articles of incorporation
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#law-regulations">law &amp; regulations</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsPersonalName = The manuscript was very likely manufactured by an officer from Grave with judicial interest and probably remained in possession of persons with the same interest for quite some time, who likely wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).
+HsDate = Based on the active years of the secretary Willem Robyn van Bocholt, signing the older part of the transcripts.
+HsBinding = 20th-century binding, overlapping vellum over wooden boards, leather ties.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 260, pp. 285-287.
+HsCondition = Major parts of the first leaves (ff. 1-21) are gone (with loss of text). The remnants of these leaves were restored.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>The manuscript was very likely manufactured by an officer from Grave with judicial interest and probably remained in possession of persons with the same interest for quite some time, who likely wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Major parts of the first leaves (ff. 1-21) are gone (with loss of text). The remnants of these leaves were restored. Missing several folia internally, loose folia between ff. 50-51 and ff. 135-136.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (162 leaves) ; 220 x 145 mm
+writing area highly variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>162</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (162 leaves) ; 220 x 145 mm
+writing area highly variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>220 mm</cmdp:height>
+                           <cmdp:width>145 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera cursiva
+HsPersonalName = The manuscript was very likely manufactured by an officer from Grave with judicial interest and probably remained in possession of persons with the same interest for quite some time, who likely wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).
+HsDate = Based on the active years of the secretary Willem Robyn van Bocholt, signing the older part of the transcripts.
+HsBinding = 20th-century binding, overlapping vellum over wooden boards, leather ties.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 260, pp. 285-287.
+HsCondition = Major parts of the first leaves (ff. 1-21) are gone (with loss of text). The remnants of these leaves were restored.
+Bocholt, Willem Robyn van,
+secretary of Grave,
+active 1476-1516?
+transcriber
+Creeft, Henricus,
+notary
+transcriber
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsPersonalName = The manuscript was very likely manufactured by an officer from Grave with judicial interest and probably remained in possession of persons with the same interest for quite some time, who likely wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).
+HsDate = Based on the active years of the secretary Willem Robyn van Bocholt, signing the older part of the transcripts.
+HsBinding = 20th-century binding, overlapping vellum over wooden boards, leather ties.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 260, pp. 285-287.
+HsCondition = Major parts of the first leaves (ff. 1-21) are gone (with loss of text). The remnants of these leaves were restored.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A twentieth century binding: overlapping vellum over wooden boards, with leather ties.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1900</cmdp:notBefore>
+                     <cmdp:notAfter>1999</cmdp:notAfter>
+                     <cmdp:date>20th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1500 - 1510
+[Grave],
+[beginning of the 16th century]
+HsPersonalName = The manuscript was very likely manufactured by an officer from Grave with judicial interest and probably remained in possession of persons with the same interest for quite some time, who likely wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).
+HsDate = Based on the active years of the secretary Willem Robyn van Bocholt, signing the older part of the transcripts.
+HsBinding = 20th-century binding, overlapping vellum over wooden boards, leather ties.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 260, pp. 285-287.
+HsCondition = Major parts of the first leaves (ff. 1-21) are gone (with loss of text). The remnants of these leaves were restored.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Grave</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q14205608</cmdp:placeUri>
+                     <cmdp:origDate>Beginning of the 16th century</cmdp:origDate>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1530</cmdp:notAfter>
+                     <cmdp:note>The date and localization are based on the active years of the secretary Willem Robyn van Bocholt, signing the older part of the transcripts.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>On 19 September 1941 "the Jesuits" handed over an archive titled "familiearchief Hengst" to the university library of Radboud University. Hs 260 was part of this family archive.
+Bocholt, Willem Robyn van,
+secretary of Grave,
+active 1476-1516?
+transcriber
+Creeft, Henricus,
+notary
+transcriber
+Schrijen Boekbinders &amp; Boekrestaurateurs
+restorationist
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>After being produced in Grave, the manuscript probably remained in this place and in possession of persons with judicial interests for quite some time. (Some of) these owners wrote additional notes to the manuscript. A few transcripts are signed by Willem Robyn van Bocholt (or Bouchout), secretary of Grave since 1476 until at least 1500 and who was still alive in 1516. A few transcripts in the younger part (f. 154r-162v) are signed by notary Henricus Creeft (fl. 1575).</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Bocholt, Willem Robyn van,
+secretary of Grave,
+active 1476-1516?
+transcriber
+Creeft, Henricus,
+notary
+transcriber
+Schrijen Boekbinders &amp; Boekrestaurateurs
+restorationist
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem Robyn van Bocholt, secretary of Grave (active 1476-1516?)</cmdp:persName>
+                     <cmdp:persName>Henricus Creeft, notary (fl. 1575)</cmdp:persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Familiearchief Hengst,
+Gift?,
+1941.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>On 19 September 1941 "the Jesuits" handed over an archive titled "familiearchief Hengst" to the university library of Radboud University. Hs 260 was part of this family archive.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Bocholt, Willem Robyn van,
+secretary of Grave,
+active 1476-1516?
+transcriber
+Creeft, Henricus,
+notary
+transcriber
+Schrijen Boekbinders &amp; Boekrestaurateurs
+restorationist
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/55979</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 260, pp. 285-287.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>285-287</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

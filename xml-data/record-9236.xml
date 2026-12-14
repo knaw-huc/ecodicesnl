@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776960435">2026-04-23</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://9236</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 10 F 4</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 10 F 4 KL</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bc06364-3487-11e6-b1e1-7b46952dd4e0</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>10 F 4 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Also contains a list with explanations of Hebrew names (perhaps by Stephen Langton), rules for a life in accordance with the Scriptures and a list of pericopes for feast days</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This is a manuscript from the last quarter of the 13th century in France with a Latin Bible with Old and New Testament. Added are a list with explanations of Hebrew names (perhaps by Stephen Langton), rules for a life in accordance with the Scriptures and a list of pericopes for feast days. The style of script and decoration suggest an origin in Paris. The manuscript features a historiated initial, decorated initials, border decoration and pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 10 F 4</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>625v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Biblia latina: vetus et novum testamentum</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q1845</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom> 625v</cmdp:locusFrom>
+                     <cmdp:locusTo>677r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Interpretationes hebraicorum nominum</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q284534</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Stephen Langton</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/7385506</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>Uncertain identification of the work</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#biblical-commentary">biblical commentary</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>677r</cmdp:locusFrom>
+                     <cmdp:locusTo>697r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Concordanciae</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#biblical-commentary">biblical commentary</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>List in five parts with themes and references to matching lectures from the Bible</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>697r</cmdp:locusFrom>
+                     <cmdp:locusTo>699r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Pericope lists</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>List with pericopes for liturgical feasts</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Added leaf (fol. Ir-v) at the beginning with a list of the books of the Bible in a later hand.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>III+699+II folia</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>699</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>136 mm</cmdp:height>
+                           <cmdp:width>94 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>44</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>95 mm</cmdp:height>
+                           <cmdp:width>70 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 44 lines each, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Historiated initial, decorated initials, border decoration, pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>One historiated initial (opening page); painted initials with blue, red, orange and gold, sometimes animated; red and blue pen-flourished initials with red and blue penwork.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>historiated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval leather binding (probably a 19th-century binding from G.J. Eilander in Deventer); fragments of an older darkbrown leather binding, blind tooled (17th century?), are glued to the more modern binding.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1600</cmdp:notBefore>
+                     <cmdp:notAfter>1900</cmdp:notAfter>
+                     <cmdp:date>17th and 19th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>France
+France, last quarter of the 13th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Paris</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q90</cmdp:placeUri>
+                     <cmdp:origDate>Second half of the 13th century or first quarter of the 14th century</cmdp:origDate>
+                     <cmdp:notBefore>1250</cmdp:notBefore>
+                     <cmdp:notAfter>1325</cmdp:notAfter>
+                     <cmdp:note>Dating in MMDC: last quarter of the 13th century</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>collection of the Academia Gelro-Zuthphanica</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Collection of the Academia Gelro-Zuthphanica</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1820 with the collection of the Academia Gelro-Zuthphanica in Harderwijk</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1820 with the collection of the Academia Gelro-Zuthphanica in Harderwijk</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bc06364-3487-11e6-b1e1-7b46952dd4e0/media/8a4d97b3-7ea2-4c04-f739-540c3d12a530</cmdp:onlineResource>
+                  <cmdp:note>Bibliotheca Burmanniana, sive Catalogus librorum, instructissimae Bibliothecae viri celeberrimi Petri Burmanni Secundi. Quorum publica fiet auctio per S. et J. Luchtmans, die 27. Septembris et seqq. diebus 1779. Leiden 1779, Octavo, p. 38, no. 3633; E. Scheidius, Catalogus bibliothecae secundum ordinem pluteorum. Harderwijk, 1792 ("Codex S. Bibliorum Latinorum mss. in pergameno cum literis coloratis. Accedit Glossarium in S. Biblia"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. Daventriae 1832, no. 1705; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 1; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek; A.C.F. Koch, 'De collecties van de Athenaeumbibliotheek in historisch perspectief', in: J.C. Bedaux e.a., Stads- of Athenaeumbibliotheek Deventer 1560-1985. Deventer, 1985, p. 30-95, at 69-70; F. van Wijk, Van middeleeuws handschrift tot Statenvertaling. Bijbels uit de collectie van de Athenaeumbibliotheek. Deventer, 1999, p. 4; S. Folkerts and G. Verhoeven red., Deventer Boekenstad. Twaalf eeuwen boekcultuur aan de IJssel. Zutphen 2018, p. 30-31.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

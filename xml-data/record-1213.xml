@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1770728034">2026-02-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1213</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 691 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 691 hs</cmdp:title>
+            <cmdp:creator>E. Joppe, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_691_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 691 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This is a richly decorated Book of hours in Dutch, made at the end of the 15th century or early years of the 16th century in the North-eastern Netherlands, Salland, Twente, Guelders (Cleves). The manuscript is written by multiple hands. It features decorated initials (with gold leaf), decorated and pen-flourished initials and border decoration.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 691 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom> 001r</cmdp:locusFrom>
+                     <cmdp:locusTo>132v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of Hours</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>132</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>142 mm</cmdp:height>
+                           <cmdp:width>102 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>17-29 (29 for ff. 118-135)</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>90-115 mm</cmdp:height>
+                           <cmdp:width>60-75 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 17-29 lines (29 for ff. 118-135), littera textualis and littera hybrida</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Decorated initials, pen-flourished initials, border decoration</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Decorated initials with border decoration (ff. 4r, 21r); decorated initials (ff. 43r, 56v); penwork initials with pen-flourishes (ff. 6r, 9r, 24v, 39v, 47r, etc.)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Contemporary binding, blind-stamped. Brown leather</cmdp:bindingDescription>
+                     <cmdp:notBefore>1490</cmdp:notBefore>
+                     <cmdp:notAfter>1520</cmdp:notAfter>
+                     <cmdp:date>c. 1500</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Northern Netherlands, eastern part: Salland, Twente, Guelders (Cleves)
+North-eastern Netherlands (Salland, Twente, Guelders), c. 1500</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>North-eastern Netherlands (Salland, Twente, Guelders)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q771808</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q1455944</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q775</cmdp:placeUri>
+                     <cmdp:origDate>c. 1500</cmdp:origDate>
+                     <cmdp:notBefore>1492</cmdp:notBefore>
+                     <cmdp:notAfter>1510</cmdp:notAfter>
+                     <cmdp:note>Pope Alexander VI (1492-1503) is mentioned on f. 39v</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired from the library of J.H. Halbertsma (1789-1869)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired from the library of J.H. Halbertsma (1789-1869).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired from the library of J.H. Halbertsma (1789-1869)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Joost Hiddes Halbertsma</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/29817816</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315807</cmdp:onlineResource>
+                  <cmdp:note>L.S. Wierda, De Sarijs-handschriften: laat-middeleeuwse handschriften uit de IJsselstreek. Zwolle 1995, p. 188, passim [J.J.M. Timmers], Verluchte handschriften uit de Nederlanden tot 1550 uit Nederlands bezit. Exhibition catalogue Museum Willet Holthuijsen. Amsterdam 1954, no. 92 J.M.M. Hermans, K. van der Hoek and L.S. Wierda, Gebeden- en getijdenboeken en andere devote handschriften in de Provinciale Bibliotheek van Friesland. Exhibition catalogue Provinciale Bibliotheek van Friesland. Leeuwarden 1987, no. 8, fig Illuminated manuscripts in Dutch collections. An inventory compiled by the Aelxander Willem Byvanck Foundation: preliminary precursor. 3 vols., The Hague 1989-1993, part 1. (Second, revised edition), Den Haag 1991, pp. 37-38.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

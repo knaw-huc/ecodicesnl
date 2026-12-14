@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777474642">2026-04-29</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://11139</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 D 7</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 D 7</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>access.ecodices.nl/iiif/presentation/MMW_10_D_7/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 D 7</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: De herba vettonica / pseudo-Antonius Musa - Herbary / pseudo-Apuleius - Liber medicinae ex animalibus / Sextus Placitus Papyriensis</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>Illustrated book on plants and animals made in the 10th century in France. It contains: De herba vettonica by pseudo-Antonius Musa; Herbary by pseudo-Apuleius; Liber medicinae ex animalibus by Sextus Placitus Papyriensis. Illustrated with 167 uncoloured pen drawings, mostly of plants, but also animals familiar from the bestiary.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1onb</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 D 7, ff. 083r-090v, 034r-041v</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>034r</cmdp:locusFrom>
+                     <cmdp:locusTo>090v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Liber medicinae ex animalibus / Sextus Placitus Papyriensis</cmdp:verhuisdoos_title>
+                        <cmdp:title>Liber medicinae ex animalibus</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q287238</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!074934252!Sextus Placitus (ISNI 0000 0000 1360 252X)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Sextus Placitus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/25399669</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Incomplete, the end is missing. This text occurs on ff. 34r-41v and 83r-90v and overlaps another text: Herbarium by pseudo-Apuleius (ff. 3r-33v and 42r-82v).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 D 7, ff. 003r-033v, 042r-082v</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>003r</cmdp:locusFrom>
+                     <cmdp:locusTo>082v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Herbarium / pseudo-Apuleius</cmdp:verhuisdoos_title>
+                        <cmdp:title>Herbarium</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>#Pseudo-#@Apuleius"</cmdp:verhuisdoos_author>
+                        <cmdp:author>Pseudo-Apuleius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/77901738</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#natural-history">natural history</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Herbarium by pseudo-Apuleius. Incomplete, the end is missing (ends at XLVIII, Nomen herbae lapatium). This text occurs on ff. 3r-33v and 42r-82v but is interrupted by another text (ff. 34r-41v and 83r-90v).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 D 7, ff. 001r-003r</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>003r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@De herba vettonica / pseudo-Antonius Musa</cmdp:verhuisdoos_title>
+                        <cmdp:title>De herba vettonica</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q286385</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>#Pseudo-#Antonius@Musa</cmdp:verhuisdoos_author>
+                        <cmdp:author>Pseudo-Antonius Musa</cmdp:author>
+                        <cmdp:uri>https://data.biblissima.fr/entity/Q14323</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>In a note in a later hand at the top of the page, the text is attributed to Apuleius </cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#natural-history">natural history</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>De herba vettonica by pseudo-Antonius Musa. Incomplete (starts at ch.4). The authorship of this text is under discussion. It has both been ascribed to Antonius Musa and pseudo-Apuleius.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>The manuscript is misbound and the texts are in an odd order. II (4) + V-1 (13) + 2 IV (29) + II (33) + 2 IV (49) + V-1 (58) + IV-2 (65) + IV (73) + V-1 (82) + IV (90)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Misbound</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>90</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>235 mm</cmdp:height>
+                           <cmdp:width>170 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>22-23</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>190 mm</cmdp:height>
+                           <cmdp:width>140 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Carolingian minuscule</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 22-23 lines, littera carolina</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-drawings</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Numerous (167) pen-drawings of plants and animals</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>drawings</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>18th-century brown leather binding; gilt</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1800</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>France
+France, 10th century
+France
+0900-1000 $ [10th century]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q142</cmdp:placeUri>
+                     <cmdp:origDate>10th century</cmdp:origDate>
+                     <cmdp:notBefore>900</cmdp:notBefore>
+                     <cmdp:notAfter>1000</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Owned by an unknown French abbey (rhythm in 12th century script on f. 83r). In the 16th century owned by Anthoyne Bourguignon (notes on ff. 42v, 70v)</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Owned by an unknown French abbey (rhythm in 12th century script on f. 83r). In the 16th century owned by Anthoyne Bourguignon (notes on ff. 42v, 70v)</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Anthoyne Bourguignon</cmdp:persName>
+                     <cmdp:personType>Unknown</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague. Date and way of acquisition unknown. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague. Date and way of acquisition unknown. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague. Date and way of acquisition unknown. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/314314</cmdp:onlineResource>
+                  <cmdp:note>Heide Grape-Albers, Spätantike Bilder aus der Welt des Arztes: meizinische Bilderhandschriften der Spätantike und ihre mittelalterliche Überlieferung. Wiesbaden 1977, pp. 4, 5, passim, 165, figs. 32, 43, 55, 67, 87;
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 315;
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, pp. 100-101</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

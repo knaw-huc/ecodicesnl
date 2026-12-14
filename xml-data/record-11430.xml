@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1774369320">2026-03-24</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://11430</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 55 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 55 hs</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_55_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 55 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This almost square manuscript, written in 836 in Fulda (Germany), contains a copy of Aulus Gellius' Noctes Atticae. It is partly written in  insular script, partly in Caroline minuscule in multiple hands. The manuscript has been identified with the one mentioned by Lupus of Ferrières in a letter: the date and localisation are based on that witness. Notes are found in the margins.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 55 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>192v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Noctes Atticae / Aulus Gellius</cmdp:verhuisdoos_title>
+                        <cmdp:title>Noctes Atticae</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q660519</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!069708827!Aulus Gellius (123-ca.165) (ISNI 0000 0001 2096 7225)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Aulus Gellius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100198334</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:scribalContext>Later hand</cmdp:scribalContext>
+                        <cmdp:note>Note in the top margin (later hand): "A gellus"</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#classical-histories">classical histories</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:foliation>II + 192 + II ff. </cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>192</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>215 mm</cmdp:height>
+                           <cmdp:width>190 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>23</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>160-165 mm</cmdp:height>
+                           <cmdp:width>110-122 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Insular minuscule</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 23 lines, insular script and littera minuscula carolina (Fulda)</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>10 different hands in insular and continental style</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Carolingian minuscule</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>German regions
+Fulda, Germany, 836
+German regions
+0836 $ 836</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Germany, Fulda</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q183</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q3963</cmdp:placeUri>
+                     <cmdp:origDate>0836</cmdp:origDate>
+                     <cmdp:notBefore>0836</cmdp:notBefore>
+                     <cmdp:notAfter>0836</cmdp:notAfter>
+                     <cmdp:note>As witnessed by a letter of Lupus of Ferrieres to Einhard, Gellius' text was in the process of being copied at Fulda in 836.
+</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843). According to Engels 1985 (pp. 279-282), the ms. was probably purchased together with mss. 52 hs, 53 hs and 54 hs at some date between 1670 and 1675 (see Hermans and Pastoor 2002, pp. 82-83). It was probably bought at the auction of the collection of Steinberg in 1671.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1293929</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:persName>J.M. Steinberg</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q55136112</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Bischoff 1998-2017, vol. 2 (2004), no. 2133; Hermans &amp; Pastoor 2002, no. 12; CMD-NL 1, no. 139; Engels 1985; Cat. Verwijs 1881, pp. 1773-1774; Unpublished institutional documentation
+</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

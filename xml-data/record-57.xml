@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1795190186">2026-11-20</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://57</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>In bewerking</cmdp:status>
+            <cmdp:title>Rotterdam, Openbare Bibliotheek, 96 E 12</cmdp:title>
+            <cmdp:creator>A. Krijthe</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://images.diginfra.net/ecodices-manifests/MMDC_digitized/Rotterdam_CB/96E12/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Rotterdam</cmdp:settlement>
+               <cmdp:repository>Rotterdam Central Library</cmdp:repository>
+               <cmdp:shelfmark>96 E 12</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>Early 16th century prayer book on parchment with miniatures, illustrations in the margin and pen flourished initials. Post-medieval binding with gold leaf stamps and an ornate clamp. Marbled flyleaves.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>223r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Prayer Book</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Marginal illuminations in full colour, various full page illustrations and diagrams with text, notes on fol. 30v, 222v and 223r</cmdp:additions>
+                  <cmdp:accMat>Three woodcut prints on paper pasted on fol. 34v, 65r, 85r</cmdp:accMat>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Discolouration on the first and last foliated pages.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment</cmdp:material>
+                        <cmdp:note>With paper flyleaves</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>223</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>169 mm</cmdp:height>
+                           <cmdp:width>122 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>23</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>115 mm</cmdp:height>
+                           <cmdp:width>72 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                     <cmdp:Person>
+                        <cmdp:name>Brother Jacob</cmdp:name>
+                        <cmdp:personType>Scribe</cmdp:personType>
+                        <cmdp:personStatus>Named in manuscript</cmdp:personStatus>
+                     </cmdp:Person>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Initials in red and blue with red and blue pen flourishes. Full-colour border decorations with floral motifs, animals and people. Rubrics, smaller initials alternating red or blue. Full page illuminations of a nail with a foot covered in blood placed inside running text, the hands, feet, heart and crown of Christ with text, another nail inside a border of text. Three woodcut prints on paper pasted and coloured with added borders.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>drawings</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Brown post-modern leather binding with discolouration / staining and gold stamps around the edges of the boards. Five gold stamped rows of short diagonal lines on the spine, with one straight line above and two below. Small flowers in between the lines on the spine. Large ornate clasp made of two infinity signs connected by a larger infinity sign in the middle.</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Southern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q6581823</cmdp:placeUri>
+                     <cmdp:origDate>[c.1515 or c. 1520]</cmdp:origDate>
+                     <cmdp:notBefore>1505</cmdp:notBefore>
+                     <cmdp:notAfter>1530</cmdp:notAfter>
+                     <cmdp:note>Possibly Brabant</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Purchased in 1932 (Van Stockum, The Hague)</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q73897797</cmdp:acquisitionUri>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Heel 1948, pp. 68-96|IMDC 1991|Cat. Van Stockum ('s-Gravenhage 6-6-1859), no. 7|Rudy 2006, pp. 77 and 86</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484881">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1369998400</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 312
+Nijmegen, Radboud University copy
+[Pseudo-Augustinian collection of texts: Hantboec, Eenlike sprake, and other texts] /
+(Hs 312)
+Soliloquia
+Manuale
+The Life of Christ
+Hantboec
+Eenlike sprake
+Het Leven van Jezus
+(ff. 1r-50v) Hantboec (Middle Dutch translation of Manuale / Pseudo-Augustine. -- (ff. 50v-141r) Eenlike sprake (Middle Dutch translation of Soliloquia) / Pseudo-Augustine. (ff. 141v-151r) Fragment from The Life of Christ (S-tekst). -- (ff. 151r-157v) Prayer to the limbs of Christ / Saint Bernard of Clairvaux. -- (ff. 157v-163v) Prayer on the Holy Trinity. -- (ff. 163v-171r) Prayer. -- (ff. 171r-174r) Prayer on the birth of Christ. -- (ff. 174r-182v) Sermon. --  (f. 183rv) Pater noster and Prayer to the Holy Virgin / (addition by Willem Gerrit Haken?). -- (f .184v) Owner's inscriptions. -- Empty: f. 184r.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 312</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/66705/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 312</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript is a collection of Pseudo-Augustinian texts in Middle Dutch. It contains the Manuale, Soliloquia, a fragment from The Life of Christ, and various prayers. Red initials with pen flourishes mark the beginning of each text. Based on the style of the penwork, the manuscript can be localized in North-Brabant and it can be dated in the second half of the fifteenth century. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; translated from Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>Written in Dutch, translated from Latin.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-50v) Hantboec (Middle Dutch translation of Manuale / Pseudo-Augustine. -- (ff. 50v-141r) Eenlike sprake (Middle Dutch translation of Soliloquia) / Pseudo-Augustine. (ff. 141v-151r) Fragment from The Life of Christ (S-tekst). -- (ff. 151r-157v) Prayer to the limbs of Christ / Saint Bernard of Clairvaux. -- (ff. 157v-163v) Prayer on the Holy Trinity. -- (ff. 163v-171r) Prayer. -- (ff. 171r-174r) Prayer on the birth of Christ. -- (ff. 174r-182v) Sermon. --  (f. 183rv) Pater noster and Prayer to the Holy Virgin / (addition by Willem Gerrit Haken?). -- (f .184v) Owner's inscriptions. -- Empty: f. 184r.
+[Pseudo-Augustinian collection of texts: Hantboec, Eenlike sprake, and other texts] /
+[Pseudo-Augustine]
+Hantboec
+Eenlike sprake
+Het Leven van Jezus
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>050v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 312
+Nijmegen, Radboud University copy
+[Pseudo-Augustinian collection of texts: Hantboec, Eenlike sprake, and other texts] /
+(Hs 312)
+Soliloquia
+Manuale
+The Life of Christ
+Hantboec
+Eenlike sprake
+Het Leven van Jezus
+(ff. 1r-50v) Hantboec (Middle Dutch translation of Manuale / Pseudo-Augustine. -- (ff. 50v-141r) Eenlike sprake (Middle Dutch translation of Soliloquia) / Pseudo-Augustine. (ff. 141v-151r) Fragment from The Life of Christ (S-tekst). -- (ff. 151r-157v) Prayer to the limbs of Christ / Saint Bernard of Clairvaux. -- (ff. 157v-163v) Prayer on the Holy Trinity. -- (ff. 163v-171r) Prayer. -- (ff. 171r-174r) Prayer on the birth of Christ. -- (ff. 174r-182v) Sermon. --  (f. 183rv) Pater noster and Prayer to the Holy Virgin / (addition by Willem Gerrit Haken?). -- (f .184v) Owner's inscriptions. -- Empty: f. 184r.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Hantboec (Middle Dutch translation of Manuale)</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Manuale</cmdp:altTitle>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q284541</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Pseudo-Augustine
+attributed name
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Otten, Antonis
+former owner
+Haken, Willem Gerrit
+former owner
+Geers, Jan
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Augustine</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/7386286</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>private devotion.
+aat
+monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Penwork (Decoration)
+fast
+Initials
+fast
+Monastic libraries
+fast
+Spirituality
+fast
+manuscripts (documents)
+aat
+sermons.
+aat
+Devotional literature
+fast
+Manuscripts
+fast
+Sermons
+fast
+Prayers and devotions
+fast
+Sermons.
+lcgft
+Sermons.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>050v</cmdp:locusFrom>
+                     <cmdp:locusTo>141r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Eenlike sprake (Middle Dutch translation of Soliloquia)</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q284277</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Augustine</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/7386286</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>141v</cmdp:locusFrom>
+                     <cmdp:locusTo>151r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Fragment from The Life of Christ (S-tekst)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>151r</cmdp:locusFrom>
+                     <cmdp:locusTo>184v</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Various prayers (and ownership notes)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Bernard of Clairvaux</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59875293</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Prayer to the limbs of Christ / Saint Bernard of Clairvaux. -- (ff. 157v-163v) Prayer on the Holy Trinity. -- (ff. 163v-171r) Prayer. -- (ff. 171r-174r) Prayer on the birth of Christ. -- (ff. 174r-182v) Sermon. --  (f. 183rv) Pater noster and Prayer to the Holy Virgin / (addition by Willem Gerrit Haken?). -- (f .184v) Owner's inscriptions. -- Empty: f. 184r.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Includes a piece of paper, mounted on the recto of the first free endpaper when the manuscript was in Wittem, with a remark (based upon an unknown source) regarding to the contents of the work and its origin: ''Waarschijnlijk afkomstig uit het klooster der Clarissen, ook Zwarte Zusters en Vrouwe Novissen gheheeten te Haarlem op de oude gracht over de Jacobijnenbrug''.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper with paper paste-downs and endpapers
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>Paper with paper paste-downs and endpapers. The paper has watermarks: unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P. 
+</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (184 leaves) :
+140 x 100 mm
+writing area: 19 lines on 90 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>184</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (184 leaves) :
+140 x 100 mm
+writing area: 19 lines on 90 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>140 mm</cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>19</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>90 mm</cmdp:height>
+                           <cmdp:width>63 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida
+HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+attributed name.
+Otten, Antonis
+former owner
+Haken, Willem Gerrit
+former owner
+Geers, Jan
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished and ink-drawn initials ;
+HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Pen-flourished and ink-drawn initials. The manuscript is localized by the penwork, which seems to be in Brabant style. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The binding can  be dated ca. 1900. It is brown calf over wooden boards and has blind-tooled sides with stamps in a lozenge pattern. The title and date are blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."). One brass fastening on a green-painted leather strap closes the binding. The edges are also green.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1890</cmdp:notBefore>
+                     <cmdp:notAfter>1910</cmdp:notAfter>
+                     <cmdp:date>ca. 1900</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1500
+[North Brabant?],
+[second half of the 15th century]
+HsLocalisation = Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.
+HsBinding = Binding dated ca. 1900, brown calf over wooden boards, blind-tooled sides with stamps in a lozenge pattern, title and date blind-stamped on the spine ("Sinte Augustijns / Hantboeckijn" with underneath "Ms. 1450."), one brass fastening on a green-painted leather strap, green edges.
+HsWatermark = unicorn (cf. Briquet 10014); pope (cf. Briquet 7546); coat of arms (cf. Briquet 1701); letter P.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 312, pp. 425-430.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 526.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 214-216.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = pen-flourished and ink-drawn initials.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>North Brabant?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q1101</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>Except for the penwork (which seems to be in Brabant style), there are no further clues to locate the manuscript.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Antonis Otten (13 March 1609-?); Willem Gerrit Haken (1622-?); Jan Geers (1733-?); Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Library label of Wittem on recto of the first free endpaper with the shelfmark (Hs. 12 ) written in ink.
+With owner's inscriptions of Antonis Otten, Willem Gerrit Haken (who also added some additions to f. 183rv?) and Jan Geers on f. 184v, including some dates. Also with an inscription on f. 184v with a request to pray for Meeus Peter Reyersz., who died 1461.
+With a piece of paper, mounted on the recto of the first free endpaper when the manuscript was in Wittem, with a remark (based upon an unknown source) regarding to the contents of the work and its origin: "Waarschijnlijk afkomstig uit het klooster der Clarissen, ook Zwarte Zusters en Vrouwe Novissen gheheeten te Haarlem op de oude gracht over de Jacobijnenbrug".
+Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Otten, Antonis
+former owner
+Haken, Willem Gerrit
+former owner
+Geers, Jan
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Library label of Wittem on recto of the first free endpaper with the shelfmark (Hs. 12 ) written in ink. There is also a piece of paper, which is mounted on the recto of the first free endpaper when the manuscript was in Wittem, with a remark (based upon an unknown source) regarding to the contents of the work and its origin: "Waarschijnlijk afkomstig uit het klooster der Clarissen, ook Zwarte Zusters en Vrouwe Novissen gheheeten te Haarlem op de oude gracht over de Jacobijnenbrug".</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>With owner's inscriptions of Antonis Otten, Willem Gerrit Haken (who also added some additions to f. 183rv?) and Jan Geers on f. 184v, including some dates. Also with an inscription on f. 184v with a request to pray for Meeus Peter Reyersz., who died 1461.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Antonis Otten</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem Gerrit Haken</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Jan Geers </cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Otten, Antonis
+former owner
+Haken, Willem Gerrit
+former owner
+Geers, Jan
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/66705</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314984</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 312, pp. 425-430
+Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997),
+nr. 526.
+Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008),
+part VI, pp. 214-216.
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>425-430</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Stooker &amp; Verbeij</cmdp:shortTitle>
+                     <cmdp:pageRange>nr. 526</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Sherwood-Smith &amp; Stoop 2003-2008</cmdp:shortTitle>
+                     <cmdp:pageRange>214-216</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

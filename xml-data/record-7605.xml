@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778173923">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://7605</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 E 6</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 E 6 KL</cmdp:title>
+            <cmdp:creator>E. Joppe, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/7060f754-0d03-ca20-16e6-8b809f11e30b</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 E 6 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>21</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Some leaves have been torn out, Contains (besides many prayers) the Hours of the Trinity, Hours of the Cross (long version), Hours of the name of Christ (incomplete), short Hours on the suffering of St. Mary and Hours of the Eleven Thousand Virgins</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, made in the late 15th century in the Eastern part of the Northern Netherlands, is a book with religious texts and prayers in Dutch. It contains prayers, the Hours of the Trinity, Hours of the Cross (long version), Hours of the name of Christ (incomplete), short Hours on the suffering of St. Mary and Hours of the Eleven Thousand Virgins. The manuscript features decorated and pen-flourished initials in red, blue, green and yellow.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 101 E 6</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>282v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Gebedenboek</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Book of prayers</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Mechtild van Hackeborn</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/78750420</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Pseudo-Bonaventura</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/289681963</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Thomas a Kempis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59077661</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>fol. 001r-012v: [Calender]. - fol. 013r-023v: [Long prayers for the Holy Trinity, first page missing], inc.: "...Heer hiet geuen die benedixctie Die heilige drieuoldichet moet oer gewerdigen...". - fol. 024r-028v: Een schoen gebet totter glorioser heiliger drieuoldichet [and other prayers], inc: "O almechtige hemelsche vader glorificiert ende gebenedijt geert ende gelauet...". - fol. 029r-037v [Long prayers for the Holy Name of Christ, first page missing, and other prayers], inc.: "...heren Indi heer heb ic gehaept niet en moet ic gheschent warden...". - fol. 038r-055v: [prayers for the Resurrection of Christ], inc.: "O heer die voer ons heues betaelt den ewigen vader die schoelt...". - fol. 055v-057v: Suuerlicke grueten totter verriesenisse ons heren from Mechtild van Hackeborn [and other prayers], inc.: "Ick laue ende anbede groetmakende glorificier...". - fol. 058r-097v: [Prayers for the Passion of the Holy Virgin Mary from pseudo-Bonaventura, first page missing, and other prayers, e.g. Short prayers of the Passion of the Holy Virgin Mary from Pope Clemens], inc.: "...die inden graue leget den laet ons anbeden...". - fol. 098r-126v: Hier begijnt die seuen psalm vanden heiligen sacrament [and other prayers], inc.: "Heer ic en bijns niet werdich dattu in gaets onder mijn dack...". - fol. 127r-147r: [Prayers of the Holy Anna, first page missing, and other prayers], inc.: "...ende dat droeege lant heuet hi geneesticht comt ende laet ons hem anbeden...". - fol. 147r-150v: Hier begijnnen seuen gruetken der heiliger moder Sante anna mit vij pater noster [and other prayers], inc.: "Got gruet v edel rose egelentiers bloemken vol biistu der genaden...". - fol. 151r-172r: Hier begijnt alre heiligen getijde Die metten [and other prayers], inc.: "Alle gaets heiligen bidt voer onser alre salicheit...". - fol. 167r-172r: [Short prayers for the Eleven thousand Virgins, first page missing, and other prayers], inc.: "...hoichtijdelicken dans O ghi vrolicke nachtegalen...". - fol. 172r-175v: Dese gebede heuet gemact vrbanus die pauwes ende heuet daer groete genade toe gegeuen [Short prayers on the Passion and other prayers], inc.: "O du schoen got licht onser duesternisse Zuete here ihesu christi...". - fol. 176r-183v: [De Gulden Litanie op het Lijden van Christus, first page missing, and other prayers], inc.: "...den throen der heiliger dieuoldicheit is geulaeten...". - fol. 184r-208v: Hier begijnnen die xv pater noster vanden lijden ons heren [and other prayers], inc.: "In allen steden der heerlicheit ihesu christe...". - fol. 209r-216v: Hier begijnnen die lxxij pater noster totter doernene croenen men sal se des sonnen daeges lesen lest tien pater noster [and other prayers], inc.: "O here ihesu christi Ontfanct dese tien pater noster doer die noet die du leddes...". - fol. 217r-233v: [De negen kouden, first page missing, and other prayers], inc.: "...toernicheit ydel glorie ende quaet vermoeden...". - fol. 234r-267v: Hier begijnnen die seuen bende. Den iersten bant des sonendach [and other prayers, e.g. the Middle Dutch translation of Oratio ad patrem legenda infra missam from Thomas a Kempis on fol. 259r-262v], inc.: "O sprijngende born der auerschoenre claerheit...". - fol. 268r-282v: [Gebeden op de Passie, first page missing], inc.: "... taefelen mit vrolicker stemen der blijtschaeppen...".</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Binding fragments: one flyleaf in the front and two in the back, the last served as a pastedown, judging from remnants of glue. They are three bifolia (transverse) from the same manuscript, with text on both sides: a Latin text with references to Bible books.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>III+282+IV</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Leaves have been cut out: between fol. 12-13; fol. 28-29; fol. 126-127; fol. 175-176; 216-217; fol. 267-268. Between 143 and 144, half a leaf has been torn out.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>mixed</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>282</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>140 mm</cmdp:height>
+                           <cmdp:width>109 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>90 mm</cmdp:height>
+                           <cmdp:width>63 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 20 lines, littera hybrida</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Blue initials with red, green and yellow penwork, rubrication, red penwork.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary, but much restored</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>16th-century brown leather binding, blind tooled. Restored. remains of two copper clasps. On the back (upper right) and eyelet for a chain.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1600</cmdp:notAfter>
+                     <cmdp:date>16th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+North-eastern Netherlands, end of the 15th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Eastern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2863378</cmdp:placeUri>
+                     <cmdp:origDate>1490-1500</cmdp:origDate>
+                     <cmdp:notBefore>1490</cmdp:notBefore>
+                     <cmdp:notAfter>1500</cmdp:notAfter>
+                     <cmdp:note>Localisation based on the Calendar: the saints Dentilinus, Eleven Thousand Virgins, Severinus, Cunibertus (instead of Lebuinus), Panthaleon and Cecilia are written in red. This points at a use in the Diocese of Cologne. S. Cecilia was only celebrated as a special feast in Cologne and Deventer. The red colouring of S. Franciscus, could point at an origin in a convent belonging to the Third Order of St. Francis.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Date and way of acquisition unknown</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Date and way of acquisition unknown.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/7060f754-0d03-ca20-16e6-8b809f11e30b/media/79819835-1a4f-8bb5-4d7e-682f6d6bbae9</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314619</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer. 1761, p. 67 of 68 (“Boek met Gebeden. / Dito boek / Dito boek" of "Gebedeboek”). - P.C. Molhuysen en W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. 1832, no. 1771. - J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 21. - Ongepubliceerde documentatie Bonny Rademaker-Helfferich, Athenaeumbibliotheek.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777636804">2026-05-01</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://953</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 F 14</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 F 14</cmdp:title>
+            <cmdp:creator>E. Joppe, M. Teeuwen, I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_F_14/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 F 14</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Hours in Latin, prayers in Dutch (ff. 46v-130v)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This richly decorated manuscript is a Latin Book of hours (ff.9r-46r) and Dutch prayer book (ff. 46v-130v). A calendar is found on ff. 3r-8v, decorated with scenes from daily life matching the months of the year in the margins. It was written in the first quarter of the 16th century in the Southern Netherlands/Flanders.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 F 14</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>003r</cmdp:locusFrom>
+                     <cmdp:locusTo>008v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Calendar</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Note>
+                        <cmdp:note>Hours of the Virgin: use of Rome
+Litany: St Rumbold, patron saint of Mechelen, mentioned among the Martyrs</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>009r</cmdp:locusFrom>
+                     <cmdp:locusTo>046r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Book of hours, use of Rome</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Short Hours of the Cross, Hours of the Virgin and Penitential Psalms and Litany</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>046v</cmdp:locusFrom>
+                     <cmdp:locusTo>130v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Prayer book (Dutch)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>I (2) + III (8) + IV + 1 (17) + 3 IV (41) + IV 1 (48) + 3 IV (72) + III (78) + 5 IV (118) + II (122) + IV (130) + II (134)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>133</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>177 mm</cmdp:height>
+                           <cmdp:width>127 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>102 mm</cmdp:height>
+                           <cmdp:width>66 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 20 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>miniatures, historiated and decorated initials, border decoration, marginal illustrations</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>1 full-page miniature (110x65 mm); 21 miniatures (85/35x55/35 mm); 55 small miniatures (20x20 mm); 6 historiated initials (35x35 mm); 15 illustrations in the margin; decorated initials with border decoration in southern Netherlands style (‘strewn border’). Before fol.36r (Hours of the Virgin) leaf with full-page miniature missing.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>historiated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>other</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>17th century red velvet binding, with clasp with coat of arms.
+</cmdp:bindingDescription>
+                     <cmdp:notBefore>1600</cmdp:notBefore>
+                     <cmdp:notAfter>1699</cmdp:notAfter>
+                     <cmdp:date>post-medieval, 17th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Southern Netherlands
+Southern Netherlands, first quarter of the 16th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Southern Netherlands, Flanders</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q6581823</cmdp:placeUri>
+                     <cmdp:origDate>first quarter of the 16th century</cmdp:origDate>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1525</cmdp:notAfter>
+                     <cmdp:note>RKD research (Byvanck dataset) dates the manuscript to c. 1500, MMDC to the first quarter of the 16th century. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Rattaller and Van Thienen families at Atrecht, Mechelen and several places in the Northern Netherlands (1555-1617)</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Family notes (1555-1654) by George Rataller (1528-1581), Counselor of the Court of Artois at Arras, later living at Mechelen and Utrecht, married to Margaretha van Loo; by legacy to their daughter Elysabeth Rataller (1580-1620), married to Andries van Thienen (1555-1638), Noordwijk; by legacy to Jacob van Thienen of Grootebroek, married to Geertruid van Duvenvoorde (1555-1617).</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>George Rataller </cmdp:persName>
+                     <cmdp:personUri>https://viaf.org/en/viaf/61680519</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Elysabeth Rataller</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Jacob van Thienen of Grootebroek</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague in 1823 at the auction at Thierry, Mensing and Scheurleer, The Hague (collection I. van Eikenduin). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>I. van Eikenduin</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/316130</cmdp:onlineResource>
+                  <cmdp:note>A.M. W. As-Vijvers, ‘De bloeiende middeleeuwen. De opkomst van de strooiranden in de Zuid-Nederlandse boekverluchting van de vijftiende eeuw’, in: IJpelaar &amp; Chavannes-Mazel 2016, p. 246, fig. 20 A.W. Byvanck, Les principaux manuscrits à peintures conservés dans les collections publiques du Royaume des Pays-Bas, Paris 1931, p. 55 P. Landesmann, Die Darstellung “Der zwölfjärige Jesus unter den Schriftgelehrten” im Wandel der Zeiten. Leiden/Boston 2010 (Biblical Interpretation Series: 101), pp. 48, 140, fig. 56 S. van Bergen, ‘Naamgeving van bloemen en planten in de marges van laatmiddeleeuwse handschriften’, in: IJpelaar &amp; Chavannes-Mazel 2016, p. 231 A.M. W. As-Vijvers, ‘Bloemen van betekenis. De interpretatie van de randversiering in Zuid-Nederlandse handschriften rond 1500’, in: IJpelaar &amp; Chavannes-Mazel 2016, pp. 254-255, 257, figs. 7, 13</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484976">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1428696748</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 317
+Nijmegen, Radboud University copy
+[Sermons :
+summer part] /
+(Hs 317)
+Sermoen voor Kerstmis
+Sermoenen (zomerstuk)
+Sermones
+Sermon for Christmas
+(ff. 1r-220v) Sermons (summer part) (Middle Dutch translation) / Bernard of Clairvaux. --- (ff. 220v-225r) Sermon for Christmas / Saint Augustine. -- Empty: ff. 49rv, 225v.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 317</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/52508/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 317</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript, part paper and part parchment, contains the summer part of the sermons by Bernard of Clairvaux and the sermon for Christmas by Saint Augustine, in a Dutch translation from Latin. The dialect and the style of the penwork are typical for the eastern Netherlands, and the manuscript can be dated in the last quarter of the fifteenth century. The manuscript features pen-flourished and decorated initials and penwork in red and black. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; translated from Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>Dutch, translated from Latin. </cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-220v) Sermons (summer part) (Middle Dutch translation) / Bernard of Clairvaux. --- (ff. 220v-225r) Sermon for Christmas / Saint Augustine. -- Empty: ff. 49rv, 225v.
+[Sermons :
+summer part] /
+Bernard of Clairvaux
+Sermon for Christmas
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>220v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 317
+Nijmegen, Radboud University copy
+[Sermons :
+summer part] /
+(Hs 317)
+Sermoen voor Kerstmis
+Sermoenen (zomerstuk)
+Sermones
+Sermon for Christmas
+(ff. 1r-220v) Sermons (summer part) (Middle Dutch translation) / Bernard of Clairvaux. --- (ff. 220v-225r) Sermon for Christmas / Saint Augustine. -- Empty: ff. 49rv, 225v.
+</cmdp:verhuisdoos_title>
+                        <cmdp:altTitle xml:lang="en">Sermons (summer part) in Middle Dutch translation</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Bernard,
+of Clairvaux, Saint,
+1090 or 1091-1153,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJB4bDHPkTQWywJpkvqqQq
+Augustine,
+of Hippo, Saint,
+354-430,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJmDhMY9wQ8PqWFFxJfDv3
+Walter, A. H.,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PCjJyf9cjPRH3qC7TMFGQHK
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Bernard of Clairvaux </cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59875293</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+decorated initials.
+aat
+saints.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Sermons
+fast
+Christian saints
+fast
+manuscripts (documents)
+aat
+sermons.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Sermons
+fast
+Sermons.
+lcgft
+Sermons.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Empty: f. 49rv.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>220v</cmdp:locusFrom>
+                     <cmdp:locusTo>225r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Sermon for Christmas, translated from Middle Dutch</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Augustine of Hippo</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/66806872</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Empty: f. 225v.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Loosely inserted piece of paper with a few notes on the manuscript.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper and parchment
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment. The rest is made out of paper.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (225 leaves) :
+200 x 135 mm
+writing area variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>225</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (225 leaves) :
+200 x 135 mm
+writing area variable
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>200 mm</cmdp:height>
+                           <cmdp:width>135 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>varies</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>varies</cmdp:height>
+                           <cmdp:width>varies</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida and littera textualis (three hands)
+Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+Augustine,
+of Hippo, Saint,
+354-430,
+author.
+Walter, A. H.,
+former owner.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Three different hands in the manuscript.</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished and decorated initials, penwork ;
+Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript is decorated with pen-flourished and decorated initials and penwork in various colour combinations (blue, red, green, black). </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>An 18th-century binding: half red roan over paste-paper boards, with sprinkled paper sides. The spine labels read "101" and "St BERNARDUS / Sermoenen / M.S.". The book block has red sprinkled edges, and remnants of fore-edges markers.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1799</cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1500
+[Northern Netherlands] :
+[eastern provinces],
+[last quarter of the 15th century]
+Inner and outer leaves of quires 1-19 made of parchment. Quires 20-23 are completely written on parchment.
+HsLocalisation = The dialect and the style of the penwork are typical for the eastern Netherlands.
+HsDate = Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.
+HsBinding = 18th-century binding, half red roan over paste-paper boards, sprinkled paper sides, spine labels reading "101" and "St BERNARDUS / Sermoenen / M.S.", red sprinkled edges, remnants of fore-edges markers.
+HsDecoration = pen-flourished and decorated initials, penwork.
+HsLanguage = Dutch; translated from Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 317, pp. 462-466.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, pp. 218-221.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsCondition = Lower or outside margins of leaves 6, 11, 21, 95, 150 and 165 are trimmed, without loss of text.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Eastern provinces of the Northern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2863378</cmdp:placeUri>
+                     <cmdp:origDate>last quarter of the fifteenth century</cmdp:origDate>
+                     <cmdp:notBefore>1475</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>The dialect and the style of the penwork are typical for the eastern Netherlands, so the manuscript is likely made in that region. Huisman dates the manuscript in the second half of the 15th century, but Sherman &amp; Stoop date the manuscript in the last quarter of the 15th century, which we chose to accept.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>A.H. Walter (Amsterdam); Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Library label of Wittem on the front paste-down with the shelfmark (Hs. 17) written in ink.
+Paper with the name "A.H. Walter" mounted on the front paste-down. Also some owner's inscription on the front paste-down, reading "fnk.-Trab." and "A 108".
+Loosely inserted piece of paper with a few notes on the manuscript.
+Inscription with pencil in the right upper corner of the back paste-down, reading: "m. ne.".
+Augustine,
+of Hippo, Saint,
+354-430,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJmDhMY9wQ8PqWFFxJfDv3
+Walter, A. H.,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PCjJyf9cjPRH3qC7TMFGQHK
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Library label of Wittem on the front paste-down with the shelfmark (Hs. 17) written in ink. </cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Augustine,
+of Hippo, Saint,
+354-430,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJmDhMY9wQ8PqWFFxJfDv3
+Walter, A. H.,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PCjJyf9cjPRH3qC7TMFGQHK
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Paper with the name "A.H. Walter" mounted on the front paste-down. Also some owner's inscription on the front paste-down, reading "fnk.-Trab." and "A 108". </cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>A.H. Walter</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Loosely inserted piece of paper with a few notes on the manuscript.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Inscription with pencil in the right upper corner of the back paste-down, reading: "m. ne.".</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Augustine,
+of Hippo, Saint,
+354-430,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJmDhMY9wQ8PqWFFxJfDv3
+Walter, A. H.,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PCjJyf9cjPRH3qC7TMFGQHK
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/52508 </cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314987</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 317, pp. 462-466
+Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008),
+part VI, pp. 218-221
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>462-466</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Sherwood-Smith &amp; Stoop 2003-2008</cmdp:shortTitle>
+                     <cmdp:pageRange>218-221</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

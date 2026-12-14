@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776412579">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1446414492</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 31
+Nijmegen, Radboud University copy
+[Gradual]
+(IV 31)
+Graduale
+Graduale
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 31</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/76828/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 31</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Incomplete manuscript, consisting of remnants of a single gradual that was rebound at some point and divided across two volumes. In this manuscript, ff. 1-60 contain the winter part of the proper of time, which were originally part of the first volume. Ff. 61-108, from the summer part of the proper of saints and from the common, were formerly part of the second volume. Both sections were later bound together again. The present gradual is the only one in the Soeterbeeck collection.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is an incomplete paper manuscript, consisting of remnants of a Gradual that was rebound at some point and divided into two volumes: ff. 1-60, the winter part of the proper of time, and ff. 61-108, the summer part of the proper of saints and from the common. Both sections were later bound together again. The present gradual is the only one in the Soeterbeeck collection. The style of the decoration matches that of the monastery of the Brethren of the Common Life in 's-Hertogenbosch. The manuscript is dated ca. 1531-1533, based on watermark research. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>[Gradual]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>060v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 31
+Nijmegen, Radboud University copy
+[Gradual]
+(IV 31)
+Graduale
+Graduale
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Graduale: winter part</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_author>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Graduals (Chants)
+fast
+Graduals (Liturgical books)
+fast
+manuscripts (documents)
+aat
+graduals.
+aat
+Manuscripts
+fast
+Graduals (Chants)
+fast
+Graduals (Service books)
+lcgft
+Graduels (Livres de chant liturgique)
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#graduals">graduals</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>This first text is the winter part of the gradual. It was at one point bound separately. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>071r</cmdp:locusFrom>
+                     <cmdp:locusTo>108v</cmdp:locusTo>
+                     <cmdp:Title>
+                        <cmdp:title>Graduale: summer part</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#graduals">graduals</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>This second text is the (incomplete) summer part of the Proper of Saints and from the Common. It was at one point bound separately.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Revisions and additions in the hand that we attribute to sister Anna Hovelmans, and in those of others.</cmdp:additions>
+                  <cmdp:accMat>Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards. </cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (108 leaves) :
+265 x 185 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>108</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (108 leaves) :
+265 x 185 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>265 mm</cmdp:height>
+                           <cmdp:width>185 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis
+HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                     <cmdp:note>square notation on 4 lines </cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initial, ink-drawn initials, cadel letters ;
+HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>One pen-flourished, decorated initial in red with purple penwork; red and blue decorated initials; red initials; black initials. The style of decoration matches that of the Brethren of Common Life in 's-Hertogenbosch.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A later loose binding: brown calf over paste-paper boards, which are blind-tooled, and traces of former fastenings.</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1531 - 1533
+[S.l.] ('s-Hertogenbosch, Brethren of the Common Life?),
+[ca. 1531-1533]
+HsLocalisation =  Based on the style of the illumination, the illumination of the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = The manuscript is dated ca. 1531-1533 based on the watermarks.
+HsBinding = Later loose binding, brown calf over paste-paper boards, blind-tooled boards, traces of former fastenings.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initial, ink-drawn initials, cadel letters. The style of decoration of the only pen-flourished initial in the manuscript resembles the penwork of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 429.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 72-73.
+HsAccompanying Material = Loose leaf with the final lines of the hymn Sacris solemniis, from O res mirabilis onwards.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans and in those of others.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>'s-Hertogenbosch; Brethren of the Common Life?</cmdp:origPlace>
+                     <cmdp:origDate>ca. 1531-1533</cmdp:origDate>
+                     <cmdp:notBefore>1521</cmdp:notBefore>
+                     <cmdp:notAfter>1543</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the illumination, the manuscript could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+The manuscript is dated ca. 1531-1533 based on the watermarks.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/76828</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 429
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 72-73
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>429</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>72-73</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

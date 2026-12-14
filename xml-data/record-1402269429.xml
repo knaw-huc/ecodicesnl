@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1775838783">2026-04-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1402269429</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 89
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 89)
+Gebedenboek
+(ff. 1r-8r) Fifteen Pater Noster on the Suffering of Christ. -- (ff. 8r-11v) Prayer by Pope Gregory to the five wounds of Christ. -- (ff. 11v-16v) Prayer by Saint Francis of Assisi. -- (ff. 17r-56v) The Life of Christ in 100 issues (incomplete). -- (ff. 57r-81v) Litany. -- (ff. 81v-98r) Hours of the Passion. -- (ff. 98r-108r) Hours of the Passion (lacuna in text between ff. 106 and 107). -- (ff. 108r-117r) Indulgence prayer. -- (ff. 117v-121v) Nine Sorrows of Christ. -- (ff. 121v-129v) Three prayers. -- (ff. 129v-142v) Mass prayers. -- (ff. 143r-156r) Rosary of Mary. -- (ff. 156r-159v) Seven Joys of the Virgin. -- (ff. 159v-162r) Seven Joys of the Virgin. -- (ff. 162r-164v) Seven Ave Maria. -- (ff. 164v-170v) Eight Ave Maria. -- (ff. 170v-173v) Prayer to Mary at the Cross. -- (ff. 174r-188v) Prayer on behalf of the Ten Joys of the Virgin. -- (ff. 188v-196r) Practice of some Magnificat. -- (ff. 196r-258r) Prayers to the Virgin. -- (ff. 258r-262r) Prayer on the Presentation of Mary. -- (ff. 262r-264v) Prayer on the Birth of Mary. -- (ff. 264r-268r) Prayer by Mechthild of Hackeborn. -- (ff. 268r-276r) Prayer to Saint Barbara. -- (ff. 276r-278r) Prayer to the three Mary's. -- (ff. 278r-297v) Prayers to saints.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 89</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/92255/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 89</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This small paper book was probably made in the Northern Netherlands, in the first quarter of the fifteenth century. It is a Dutch book of prayers. The book block was heavily damaged by moisture, so it was restored and rebound in 1980. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-8r) Fifteen Pater Noster on the Suffering of Christ. -- (ff. 8r-11v) Prayer by Pope Gregory to the five wounds of Christ. -- (ff. 11v-16v) Prayer by Saint Francis of Assisi. -- (ff. 17r-56v) The Life of Christ in 100 issues (incomplete). -- (ff. 57r-81v) Litany. -- (ff. 81v-98r) Hours of the Passion. -- (ff. 98r-108r) Hours of the Passion (lacuna in text between ff. 106 and 107). -- (ff. 108r-117r) Indulgence prayer. -- (ff. 117v-121v) Nine Sorrows of Christ. -- (ff. 121v-129v) Three prayers. -- (ff. 129v-142v) Mass prayers. -- (ff. 143r-156r) Rosary of Mary. -- (ff. 156r-159v) Seven Joys of the Virgin. -- (ff. 159v-162r) Seven Joys of the Virgin. -- (ff. 162r-164v) Seven Ave Maria. -- (ff. 164v-170v) Eight Ave Maria. -- (ff. 170v-173v) Prayer to Mary at the Cross. -- (ff. 174r-188v) Prayer on behalf of the Ten Joys of the Virgin. -- (ff. 188v-196r) Practice of some Magnificat. -- (ff. 196r-258r) Prayers to the Virgin. -- (ff. 258r-262r) Prayer on the Presentation of Mary. -- (ff. 262r-264v) Prayer on the Birth of Mary. -- (ff. 264r-268r) Prayer by Mechthild of Hackeborn. -- (ff. 268r-276r) Prayer to Saint Barbara. -- (ff. 276r-278r) Prayer to the three Mary's. -- (ff. 278r-297v) Prayers to saints.
+[Book of prayer]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>297v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 89
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 89)
+Gebedenboek
+(ff. 1r-8r) Fifteen Pater Noster on the Suffering of Christ. -- (ff. 8r-11v) Prayer by Pope Gregory to the five wounds of Christ. -- (ff. 11v-16v) Prayer by Saint Francis of Assisi. -- (ff. 17r-56v) The Life of Christ in 100 issues (incomplete). -- (ff. 57r-81v) Litany. -- (ff. 81v-98r) Hours of the Passion. -- (ff. 98r-108r) Hours of the Passion (lacuna in text between ff. 106 and 107). -- (ff. 108r-117r) Indulgence prayer. -- (ff. 117v-121v) Nine Sorrows of Christ. -- (ff. 121v-129v) Three prayers. -- (ff. 129v-142v) Mass prayers. -- (ff. 143r-156r) Rosary of Mary. -- (ff. 156r-159v) Seven Joys of the Virgin. -- (ff. 159v-162r) Seven Joys of the Virgin. -- (ff. 162r-164v) Seven Ave Maria. -- (ff. 164v-170v) Eight Ave Maria. -- (ff. 170v-173v) Prayer to Mary at the Cross. -- (ff. 174r-188v) Prayer on behalf of the Ten Joys of the Virgin. -- (ff. 188v-196r) Practice of some Magnificat. -- (ff. 196r-258r) Prayers to the Virgin. -- (ff. 258r-262r) Prayer on the Presentation of Mary. -- (ff. 262r-264v) Prayer on the Birth of Mary. -- (ff. 264r-268r) Prayer by Mechthild of Hackeborn. -- (ff. 268r-276r) Prayer to Saint Barbara. -- (ff. 276r-278r) Prayer to the three Mary's. -- (ff. 278r-297v) Prayers to saints.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Gebedenboek</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Book of prayer</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Francis,
+of Assisi, Saint,
+1182-1226,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJt8kddpMRyh8Xw9HfryVC
+Mechthild,
+of Hackeborn,
+1241 or 1242-1299?
+attributed name.
+Werners,
+Pastor,
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Gregory I</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100184667</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note> (ff. 8r-11v) Prayer by Pope Gregory to the five wounds of Christ.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Franciscus of Assisi</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/87832561</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>(ff. 11v-16v) Prayer by Saint Francis of Assisi.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Mechtild of Hackeborn</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/78750420</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>(ff. 264r-268r) Prayer by Mechthild of Hackeborn.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>private devotion.
+aat
+Prayer books
+fast
+Manuscripts, Medieval
+fast
+manuscripts (documents)
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(ff. 1r-8r) Fifteen Pater Noster on the Suffering of Christ. -- (ff. 8r-11v) Prayer by Pope Gregory to the five wounds of Christ. -- (ff. 11v-16v) Prayer by Saint Francis of Assisi. -- (ff. 17r-56v) The Life of Christ in 100 issues (incomplete). -- (ff. 57r-81v) Litany. -- (ff. 81v-98r) Hours of the Passion. -- (ff. 98r-108r) Hours of the Passion (lacuna in text between ff. 106 and 107). -- (ff. 108r-117r) Indulgence prayer. -- (ff. 117v-121v) Nine Sorrows of Christ. -- (ff. 121v-129v) Three prayers. -- (ff. 129v-142v) Mass prayers. -- (ff. 143r-156r) Rosary of Mary. -- (ff. 156r-159v) Seven Joys of the Virgin. -- (ff. 159v-162r) Seven Joys of the Virgin. -- (ff. 162r-164v) Seven Ave Maria. -- (ff. 164v-170v) Eight Ave Maria. -- (ff. 170v-173v) Prayer to Mary at the Cross. -- (ff. 174r-188v) Prayer on behalf of the Ten Joys of the Virgin. -- (ff. 188v-196r) Practice of some Magnificat. -- (ff. 196r-258r) Prayers to the Virgin. -- (ff. 258r-262r) Prayer on the Presentation of Mary. -- (ff. 262r-264v) Prayer on the Birth of Mary. -- (ff. 264r-268r) Prayer by Mechthild of Hackeborn. -- (ff. 268r-276r) Prayer to Saint Barbara. -- (ff. 276r-278r) Prayer to the three Mary's. -- (ff. 278r-297v) Prayers to saints.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Some leaves are heavily damaged by moisture. The whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: letter P with flower; only a few pieces of this watermark are left.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (295 leaves) :
+97 x 68 mm
+writing area: 16 lines on 65 x 50 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>295</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (295 leaves) :
+97 x 68 mm
+writing area: 16 lines on 65 x 50 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>97 mm</cmdp:height>
+                           <cmdp:width>68 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>16</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>65 mm</cmdp:height>
+                           <cmdp:width>50 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida (one or several hands)
+HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+Francis,
+of Assisi, Saint,
+1182-1226,
+attributed name.
+Mechthild,
+of Hackeborn,
+1241 or 1242-1299?
+attributed name.
+Werners,
+Pastor,
+former owner
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>One or several hands. It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists. </cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials (very simple) ;
+HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has very simple ink-drawn initials in red; rubrics. </cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A new binding by the firm Schrijen, Sittard, dated 1980. A modern brown calf with remnants of the contemporary binding mounted over it.</cmdp:bindingDescription>
+                     <cmdp:date>1980</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1400 - 1425
+[Northern Netherlands],
+[first quarter of the 15th century]
+HsLocalisation = The manuscript, written in Middle Dutch, must have been produced in the Northern Netherlands.
+HsScribe = It is not clear whether the manuscript was written by one copyist, who wrote very irregularly, or by several copyists.
+HsBinding = Binding by the firm Schrijen, Sittard, dated 1980, modern brown calf with remnants of the contemporary binding mounted over it.
+HsWatermark = letter P with flower; only a few pieces of this watermark are left.
+HsDecoration = ink-drawn initials (very simple).
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 89, pp. 45-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta..
+HsCondition = Some leaves are partly gone, as the book block was heavily damaged by moisture. Therefore, the whole book was restored in 1980 by the firm Schrijen by leafcasting the damaged leaves, sewing the book block again and rebinding the book.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Northern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q27996474</cmdp:placeUri>
+                     <cmdp:origDate>first quarter of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1424</cmdp:notAfter>
+                     <cmdp:note>The manuscript, written in Middle Dutch, must have been made in the Northern Netherlands.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Pastor Werners, Kampen (-1965). Purchase by Radboud University from pastor Werners (Kampen) in 1965.
+Francis,
+of Assisi, Saint,
+1182-1226,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJt8kddpMRyh8Xw9HfryVC
+Mechthild,
+of Hackeborn,
+1241 or 1242-1299?
+attributed name.
+Werners,
+Pastor,
+former owner
+Schrijen Boekbinders &amp; Restaurateurs
+binder
+restorationist
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Francis,
+of Assisi, Saint,
+1182-1226,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJt8kddpMRyh8Xw9HfryVC
+Mechthild,
+of Hackeborn,
+1241 or 1242-1299?
+attributed name.
+Werners,
+Pastor,
+former owner
+Schrijen Boekbinders &amp; Restaurateurs
+binder
+restorationist
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Pastor Werners, Kampen,
+Purchase,
+1965.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from pastor Werners (Kampen) in 1965.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Francis,
+of Assisi, Saint,
+1182-1226,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJt8kddpMRyh8Xw9HfryVC
+Mechthild,
+of Hackeborn,
+1241 or 1242-1299?
+attributed name.
+Werners,
+Pastor,
+former owner
+Schrijen Boekbinders &amp; Restaurateurs
+binder
+restorationist
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/92255</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 89, pp. 45-54
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta. This manuscript is digitized by the mobile scanning team of eCodicesNL, with thanks to Janou Munnik and Annelynn Koenders.
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>45-54</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

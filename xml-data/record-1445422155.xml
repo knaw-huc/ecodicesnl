@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776407129">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1445422155</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 16
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript :
+nocturnal breviary (winter part) and antiphonary (winter part)]
+(IV 16)
+Antifonarium: winterdeel
+Brevier: winterdeel
+Antiphonarium hiemale
+Breviarium hiemale
+Nocturnal breviary: winter part
+Antiphonary: winter part
+Part 1: (ff. 1-147) Nocturnal breviary (winter part), including: (ff. 1r-98r) Proper of time. -- (f. 99v) Blessings. -- (ff. 101r-130r) Proper of saints. -- (ff. 131r-146v) Common of saints. -- Empty: ff. 98v-99r, 100rv, 130v.
+Part 2: (ff. 148-291) Antiphonary (winter part), including: (ff. 148r-259v) Proper of time. -- (ff. 259v-291r) Proper of saints.
+Antiphonary (Catholic Church)
+fast
+Breviary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 16</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/74521/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 16</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Composite liturgical manuscript, consisting of two production units, written the same scribe, containing the winter part of a nocturnal breviary and the winter part of an antiphonary.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is a composite manuscript consisting of two parts (ff. 1-147; ff. 148-291) with liturgical texts in Latin and some rubrics in Dutch. Both parts of the manuscript are written by the same scribe. The first part contains the winter part of a nocturnal breviary, and the second part the winter part of an antiphonary. The manuscript is possibly made in the Mariënhage monastery in Woensel-Eindhoven, based on the style of the penwork and the stamp of the Mystic Lamb on the front board. It can be dated ca. 1477-1480, based on watermark research.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+lat
+dut
+Latin; partly with Dutch rubrics.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                     <cmdp:note>The texts are in Latin, but there are some rubrics in Dutch. </cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Part 1: (ff. 1-147) Nocturnal breviary (winter part), including: (ff. 1r-98r) Proper of time. -- (f. 99v) Blessings. -- (ff. 101r-130r) Proper of saints. -- (ff. 131r-146v) Common of saints. -- Empty: ff. 98v-99r, 100rv, 130v.
+Part 2: (ff. 148-291) Antiphonary (winter part), including: (ff. 148r-259v) Proper of time. -- (ff. 259v-291r) Proper of saints.
+[Composite liturgical manuscript :
+nocturnal breviary (winter part) and antiphonary (winter part)]
+Nocturnal breviary: winter part
+Antiphonary: winter part
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>147v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 16
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript :
+nocturnal breviary (winter part) and antiphonary (winter part)]
+(IV 16)
+Antifonarium: winterdeel
+Brevier: winterdeel
+Antiphonarium hiemale
+Breviarium hiemale
+Nocturnal breviary: winter part
+Antiphonary: winter part
+Part 1: (ff. 1-147) Nocturnal breviary (winter part), including: (ff. 1r-98r) Proper of time. -- (f. 99v) Blessings. -- (ff. 101r-130r) Proper of saints. -- (ff. 131r-146v) Common of saints. -- Empty: ff. 98v-99r, 100rv, 130v.
+Part 2: (ff. 148-291) Antiphonary (winter part), including: (ff. 148r-259v) Proper of time. -- (ff. 259v-291r) Proper of saints.
+Antiphonary (Catholic Church)
+fast
+Breviary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Nocturnal breviary (winter part)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Antiphonaries
+fast
+Antiphonaries
+fast
+Breviaries
+fast
+Breviaries
+fast
+manuscripts (documents)
+aat
+antiphonaries.
+aat
+breviaries.
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+Manuscripts
+fast
+Antiphonaries (Service books)
+fast
+Breviaries
+fast
+Antiphonaries (Service books)
+lcgft
+Antiphonaires.
+rvmgf
+Bréviaires.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#breviaries">breviaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Part 1: (ff. 1-147) Nocturnal breviary (winter part), including: (ff. 1r-98r) Proper of time. -- (f. 99v) Blessings. -- (ff. 101r-130r) Proper of saints. -- (ff. 131r-146v) Common of saints. -- Empty: ff. 98v-99r, 100rv, 130v.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>148r</cmdp:locusFrom>
+                     <cmdp:locusTo>291v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Antiphonary (winter part)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 2: (ff. 148-291) Antiphonary (winter part), including: (ff. 148r-259v) Proper of time. -- (ff. 259v-291r) Proper of saints.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Handwritten 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]"</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 16, ff. 1-147</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper and parchment
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (3 unnumbered leaves, 291 leaves) :
+210 x 141 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>147</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (3 unnumbered leaves, 291 leaves) :
+210 x 141 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>210 mm</cmdp:height>
+                           <cmdp:width>141 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida
+HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Both parts are written by the same scribe. </cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials (very simple) ;
+HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Two decorated and pen-flourished initials: a red decorated initial with purple penwork (f. 001r) and a blue and red decorated initial with purple penwork (f. 101r); red initials; rubrics. The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 16, ff. 148-291</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Between f. 146 and f. 147 a folium, probably blank, was torn out.  After f. 291 also four folia, probably blank, were torn out.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>143</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>210 mm</cmdp:height>
+                           <cmdp:width>141 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:handNote>Both parts are written by the same scribe.</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                     <cmdp:note>Hufnagel notation on a staff of 4 lines</cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>One blue and red decorated initial with purple penwork (f. 148r); black and red decorated initials with black penwork; rubrics. The deocration is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A contemporary binding: brown calf over wooden boards, with a blind-tooled fillet frame with small stamps on both boards. The binding has two brass fastenings (lacking the clamps), and there are (remnants of) fore-edge markers.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1467</cmdp:notBefore>
+                     <cmdp:notAfter>1490</cmdp:notAfter>
+                     <cmdp:date>ca. 1477-1480</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1477 - 1480
+[S.l.] (Woensel-Eindhoven, Marïenhage monastery?),
+[ca. 1477-1480]
+HsLocalisation = Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the binding of IV 4 and IV 22, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1477-1480 based upon the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame with small stamps on both boards, two brass fastenings (lacking the clamps), (remnants of) fore-edge markers.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork is in the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven (see Kienhorst 2005) and similar to the penwork in IV 4 and IV 22.
+HsLanguage = Latin; partly with Dutch rubrics.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 425.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 62-63.
+HsAccompanying Material = Manuscript 17th-century letter with the text: "overleden ons [...] suster Ann(e) [...] Onse Lieven (H)eer]".
+HsCondition = Between f. 146 and f. 147 a folium, probably blank, was torn out. After f. 291 also four folia, probably blank, were torn out.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1477-1480</cmdp:origDate>
+                     <cmdp:notBefore>1467</cmdp:notBefore>
+                     <cmdp:notAfter>1490</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the bindings of IV 4 and IV 22, also part of the Soeterbeeck Collection, the manuscript could possibly have been made in the Augustinian monastery Marïenhage in Woensel-Eindhoven. The manuscript is dated ca. 1477-1480 based upon the watermarks.</cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1477-1480</cmdp:origDate>
+                     <cmdp:notBefore>1467</cmdp:notBefore>
+                     <cmdp:notAfter>1490</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork and the stamp of the Mystic Lamb on the front board, which also appears on the bindings of IV 4 and IV 22, also part of the Soeterbeeck Collection, the manuscript could possibly have been made in the Augustinian monastery Marïenhage in Woensel-Eindhoven. The manuscript is dated ca. 1477-1480 based upon the watermarks.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Owner's inscription of the Soeterbeeck monastery on the first front flyleaf: "Convents te Soeterbeeck".
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Owner's inscription of the Soeterbeeck monastery on the first front flyleaf: "Convents te Soeterbeeck".</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q17439330</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/74521</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 425
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 62-63
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>425</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>62-63</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

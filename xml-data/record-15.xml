@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778589974">2026-05-12</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://15</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:title>Leeuwarden, Tresoar, PBF hs R 9</cmdp:title>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_hs_R_9/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF hs R 9</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper manuscript, made between 1552-1554 (according to watermark research), is part of the Richthofen collection of law books in Frisia. The book is written in a regional dialect of Dutch (Middelnedersaksisch, region Ommelanden). It contains the regional law of Ommelanden, translated from Frisian.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>A regional dialect of Dutch: Middelnedersaksisch, region Ommelanden. Translated from Frisian.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>197v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Oud-Friese landrechten</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Regional law and legislative charters of the region Ommelanden</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#law-regulations">law &amp; regulations</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Inhoudsopgave (fol. 001r-007v); Landrecht van Oldampt (fol. 001r-022r); Ommelander Landrecht (fol. 023r-037r); Ommelander Landrecht (fol 038r-049r); Zeventien Keuren (fol. 050r-059r); Epiloog op de Zeventien Keuren (fol. 059r-060r); 
+Vierentwintig Landrechten (fol. 061r-071r); Erfrecht van Fivelgo en Hunsingo (fol. 072r-081r); Fivelgoër Keuren (fol. 081r-088r); Keuren van Fivelgo en Hunsingo (fol. 088r-095r);  Keuren van Fivelgo en Oldambt (fol. 095r-102v); Vredewolder Erfrecht (fol. 103r-107r); Vredewolder Keuren (fol. 107r-113r); Nieuwe Vredewolder Keuren (fol. 113r-116r); Langewolder Keuren (fol. 117r-125r); Nieuwe Langewolder Keuren (fol. 125r-135r); Sint Augustinus, c.a. (fol. 135r-143r); Langewolder Erfrecht (fol. 144r-152r); Willekeuren van de Opstalsboom (fol. 153r-159r); Rechten ende Willekeuren (fol. 159r-194r); Zeendrecht van Hunsingo en Fivelgo (fol. 194r-195v); Zeendrecht van Fivelgo (fol. 196r-197v).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>1II(1-4), 2III-2(5-[8]), 3-18VI([9-10]1-187), 19VI-1(188-197)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>Based on recent watermark research, it can be dated to 1552-1554</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>197</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>258 mm</cmdp:height>
+                           <cmdp:width>204 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24-27</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>220 mm</cmdp:height>
+                           <cmdp:width>121 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:handNote>Single hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Post medieval binding, dated to the second half of the 18th century, half calf and carton.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1750</cmdp:notBefore>
+                     <cmdp:notAfter>1800</cmdp:notAfter>
+                     <cmdp:date>second half of the 18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Ommelanden, Groningen</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q752</cmdp:placeUri>
+                     <cmdp:origDate>1552-1554</cmdp:origDate>
+                     <cmdp:notBefore>1552</cmdp:notBefore>
+                     <cmdp:notAfter>1554</cmdp:notAfter>
+                     <cmdp:note>Based on watermark research</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>The description of the provenance in the Tresoar documentation lists the following names of former owners: 
+Petrus Wierdsma (1729-1811); inherited by Pieter Wierdsma (1776-1846) &amp; Jentje Dominicus Wierdsma (1781-1833); ca 1841 used by Montanus de Haan Hettema (1796-1873); inherited by Johanna Wichers (1778-1856); inherited by Elisabeth Wierdsma (1811-1898); in 1858 acquired by Karl Otto Johannes Theresius Freiherr von Richthofen (1811-1888); inherited by Karl Friedrich von Richthofen (1842-1916); inherited by Margarethe von Richthofen von Webern (1861-1933)</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Petrus Wierdsma</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q13137438</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Pieter Wierdsma</cmdp:persName>
+                     <cmdp:personUri>https://viaf.org/viaf/291540482</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Johanna Wichers</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Elisabeth Wierdsma</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Karl Friedrich von Richthofen</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q1733670</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Karl von Richthofen</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q78150</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Margarete von Richthofen</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q95196250</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>http://collections.tresoar.nl/digital/collection/TRLdb/id/6692</cmdp:onlineResource>
+                  <cmdp:note>- Conditierapport Handschriften Richthofencollectie, 2021 | https://doi.org/10.5281/zenodo.7773781
+- De Richthofenkolleksje : Codicologische en inhoudelijke beschrijvingen van de tien handschriften, 2023 | https://doi.org/10.5281/zenodo.7764244
+- Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, Jacob van Sluis (Leeuwarden 2007, gecorrigeerde versie, 2017), pagina 406-407.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

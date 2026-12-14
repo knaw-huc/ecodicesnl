@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1770718319">2026-02-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1394</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 B 5</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 B 5 KL</cmdp:title>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/ba1eac57-0b19-008f-6d4e-3b3b1534b0ee</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 B 5 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>31</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Ten poems by Cornelius Aurelius, with an introductory letter to Jacobus Faber F; The manuscript ends with book X F; This text was printed in 1506 under the title Panegyricon de admiranda Mariae serenitate et humilitate, and this manuscript was possibly copied after the printed work (the manuscript contains the introduction by Cornelius Aurelius)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript from the late 15th or early 16th century was bound together with printed works. It was a book in honour of the Virgin Mary. It contains Cornelius Aurelius Panegyricon de admiranda Mariae serenitate et humilitate; ten poems by Cornelius Aurelius, with an introductory letter to Jacobus Faber. The manuscript was possibly copied after the printed work (the manuscript contains the introduction by Cornelius Aurelius).</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 101 B 5</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>005r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Letter to Jacobus Faber</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Cornelius Aurelius?</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/56666862</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>Attributed by Bedaux</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>006r</cmdp:locusFrom>
+                     <cmdp:locusTo>008v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Preface to Mariados</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Cornelius Aurelius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/56666862</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>008v</cmdp:locusFrom>
+                     <cmdp:locusTo>112r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Mariados</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Cornelius Aurelius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/39733609</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification/>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>112</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>200 mm</cmdp:height>
+                           <cmdp:width>130 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>22</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>147 mm</cmdp:height>
+                           <cmdp:width>77 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, c. 21 lines, littera cursiva</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Blue initial with red penwerk on f. 6r. On f. 8v red and blue initials (2-4 lines high), red titles and rubrics. Penwork can be identified as made in the IJssel region, possibly Heer Florenshuis.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:from>006r</cmdp:from>
+                           <cmdp:to>006r</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:from>008v</cmdp:from>
+                           <cmdp:to>008v</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>16th- or 17th-century binding, back restored</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>The binding is from the early 17th century, brown calf-leather on wooden boards, spine restored with leather of a lighter colour. The boards are blind tooled. Two copper clamps, one damaged. It is a so-called 'Revius binding', after the librarian Jacobus Revius, who ordered the book to be bound. This manuscript is Nr 12 in a composite work with printed materials.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1601</cmdp:notBefore>
+                     <cmdp:notAfter>1625</cmdp:notAfter>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Northern Netherlands
+Northern Netherlands, c. 1490-1510</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Northern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q27996474</cmdp:placeUri>
+                     <cmdp:origDate>c. 1490-1510</cmdp:origDate>
+                     <cmdp:notBefore>1490</cmdp:notBefore>
+                     <cmdp:notAfter>1510</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Possibly this composite work (or parts thereof) can be traced to have been owned by the Heer Florenshuis in Deventer. This has been argued on the basis of the penwork.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q26296883</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/ba1eac57-0b19-008f-6d4e-3b3b1534b0ee/media/c330a607-3044-aa9c-ee16-2f320e66f24e</cmdp:onlineResource>
+                  <cmdp:note>P.C. Molhuysen en W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. 1832, no. 1318. - J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 31. - Karin Tilmans, Aurelius en de Divisiekroniek van 1517. Historiografie en humanisme in Holland in de tijd van Erasmus. Hilversum 1988, p. 198. - J.C. Bedaux, Die Marias von Cornelius Aurelius. Einleitung, Textausgabe und Anmerkungen. Leuven 2006.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

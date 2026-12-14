@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1770720841">2026-02-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://7607</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 E 7</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 E 7 KL</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bc63fc8-3487-11e6-8fa2-1387b11ccd03</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 E 7 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Eenlike sprake eens regeleers / Gerlach Peters - De anima (book IV) / Marquard of Lindau - Two sermons on the eucharist - Vanden gheesteliken opclimminghen / Gerard Zerbolt van Zutphen - Sermons / Jordanus of Quedlinburg - Letter to Willem Vryman van Delft, Carthusian at the monastery Nieuwlicht near Utrecht / Jan van Schoonhoven - Second book of Collationes / Dirc van Herxen - Treatise on the Seraph with six wings - Treatise or meditation on equanimity e; The manuscript also contains Dicta and excerpts of Jan van Ruusbroec's Die gheestelike brulocht, which are written underneath the main text on ff. 222-233 2; ff. 218-221 have been left empty</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This is a paper manuscript, made around 1440, with a collection of religious texts in Dutch. It contains: Eenlike sprake eens regeleers by Gerlach Peters; Dutch translation of De anima (book IV) by Marquard of Lindau; Two sermons on the eucharist; Vanden gheesteliken opclimminghen by Gerard Zerbolt van Zutphen; Sermons by Jordanus of Quedlinburg; a letter to Willem Vryman van Delft from Jan van Schoonhoven; Second book of Collationes by Dirc van Herxen; Treatise on the Seraph with six wings; Treatise or meditation on equanimity. The manuscript also contains Dicta and excerpts of Jan van Ruusbroec's Die gheestelike brulocht (written underneath the main text on ff. 222-233). Ff. 218-221 have been left empty. The manuscript was owned by the Canonesses Regular of SS. Mary and Agnes, Diepenveen, and perhaps also produced there.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>076r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Devotieboek</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Book of Devotion, with prayers, sermons and religious texts</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Marquard von Lindau</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/15561753</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Gerlach Peters</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/61650886</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Gerard Zerbolt van Zutphen</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/14885181</cmdp:uri>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jordan von Quedlinburg</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/84971788</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Willem Jordaens</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/120697977</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jacobus de Voragine</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100198644</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Dirk van Herxen</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/120697977</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jan van Ruusbroec</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/19689348</cmdp:uri>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jacob van Maerlant</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/56624842</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:authorQualification>Traditional attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-literature">religious literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>fol. IIIv: [Table of contents in two hands]. - fol. 001r-076r: Hier beghint een eenlike sprake eens regeleers die hem daghelics vergadert van menichuoldichet des herten [...] [Dutch translation of Soliloquium (ignitum cum deo) of Gerlach Peters], inc: "In den gheest der oetmoedicheit in enen berouwighen ghemoede...". With a letter from Gerlach Peters to his sister Lubbe on fol. 069v-076r, inc.: "Enen rechten inwendighen menschen en mach ghien tijt te cort siin...". - fol. 076v-082r: Een sermoen van dat heilghen sacramente [Dutch translation of De anima, boek 4 of Marquard van Lindau], inc.: "Dit is dat broet dat vanden hemel ghecomen is...". - fol. 082r-083v: [Two sermons on the eucharist], fol. 82r: Een sermoen vanden seluen, inc.: "Mijn vleysch is waerlike een spise ende mijn bloot is waerlike een dranc..." and fol. 83r: Noch vanden seluen, inc.: "Denke hoe diepe hoe hoeghe hoe ynderlic du ummermeer...". - fol. 084r-092v: Hoe dat die mensce vander ghehuechnisse der waldaden gods begauet wert mit ynnicheit ende ontfonct tot beweghelichet [Geestelijke opklimmingen, Dutch translation of De spiritualibus ascensionibus, cap. 25-27 of Gerard Zerbolt van Zutphen], inc.: "Mer opdat u te meerre betruwen hebste te behapen...". - fol. 093r-197v: Op den iersten sonnendach in der aduent sermone [Dutch translation of Opus postillarum et sermonum de tempore of Jordanus van Quedlinburg. Some sermons are wrongly attributed to Jordanus van Quedlinburg; they are in fact from Willem Jordaens and Jacobus de Voragine], inc.: "Een groet scaer etc. Het en is niet sonder sake dat die...". - fol. 198r-207v: Hoe guet ende vroulic het is te lesente dencken ihesum christum ende den ghecruust [Dutch translation of Epistola seu tractatus de passione domini, letter from Johannes van Schoonhoven to Willem Vryman van Delft, Carthusian monk in the monastery Nieuwlicht at Utrecht, cap. 1-7 / Jan van Schoonhoven], inc.: "Alre liefste also du sieste dattu natuerlic...". - fol. 208r-217v: S. Bernaert in enen sermoen vander aduent ons heren [Tweede Collatieboek of Dirk van Herxen], inc.: "Mer ghi broeders welken als den clevnen god openbaert...". - fol. 222r-225r: [Treatise on the Seraphim with six wings], inc.: "Johannes die godlike minnare die wart teenenmale gheopenbaert...". - fol. 225v-232v: Vanden argumenten ofte onschult ihegen die ghelatenheit ende hoe wi ons gode ouergheuen sullen met oetmoedighen ghebede dat vertiende capittel, inc.: "Waer du moghes ende connes so ontvliestu ende scuwes aerbeit te lidene...". Contains also Dicta and excerpts from Die gheestelike brulocht of Jan van Ruusbroec, written under the main text in a different hand on fol. 222r-233v, inc.: "Die versclaerde mensche sal gode merken in sijnre glorien...".</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Binding fragments: parchment pastedowns, and a loose leaf, with text on both sides: a Latin liturgical (?) text in littera textualis. In the back a loose leaf consisting of two parts: fragment with a Latin text in littera textualis and a fragment with Jacob van Maerlant's Rhyme Bible (in littera textualis).</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>III+233+IIII</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:foliation>ff. 218-221 have been left empty</cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>mixed</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>233</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>145 mm</cmdp:height>
+                           <cmdp:width>106 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20-32</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>113 mm</cmdp:height>
+                           <cmdp:width>81 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column (ff. 150-188 lined for two columns), c. 23-29, c. 32 and c. 20 lines, littera hybrida, littera textualis and littera cursiva</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Multiple hands (at least 8), littera hybrida, littera textualis and littera cursiva</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Decorated initials, rubrications</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>15th-century brown leather binding on wood, partly damaged (wood visible). Leather on the spine damaged. Blind tooled. Copper clasp. On the backside (upper right) holes for an eyelet.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1500</cmdp:notAfter>
+                     <cmdp:date>15th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region, Netherlands, first half of the 15th century, c. 1440</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJssel region, Diepenveen?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2905573</cmdp:placeUri>
+                     <cmdp:origDate>First half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1401</cmdp:notBefore>
+                     <cmdp:notAfter>1450</cmdp:notAfter>
+                     <cmdp:note>Note on fol. IIr: "Dit boec hoert int cloester to dyepenveen"</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to a note on the first flyleaf, the ms. was owned by the Canonesses Regular of SS. Mary and Agnes, Diepenveen, and perhaps it was also produced there. Ff. 1-10 perhaps copied by Griete des Vrien (Stooker and Verbeij 1997, see also Deventer, Athenaeumbibliotheek: 10 T 3).</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2905573</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:persName>Griete des Vrien</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/249167803391017771862</cmdp:personUri>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bc63fc8-3487-11e6-8fa2-1387b11ccd03/media/e69a1603-96c9-5781-dcde-6c9982a86f8d</cmdp:onlineResource>
+                  <cmdp:note>P.C. Molhuysen en W.B.J. van Eyk, Catalogus Publicae Daventriensis, I, Daventriae 1832, no. 1739. - J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 49. - Ongepubliceerde documentatie Bonny Rademaker-Helfferich, Athenaeumbibliotheek. - K. Stooker &amp; Th. Verbeij, Collecties op orde. Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden, 2 dln. Leuven 1997, no. 379. - Lydia Wierda en Ina Kok, Middeleeuwse handschriften uit het klooster Diepenveen. Catalogus. Deventer 2000, p. 14, no. 6. - Suzan Folkerts en Garrelt Verhoeven red., Deventer Boekenstad. Twaalf eeuwen boekcultuur aan de IJssel. Zutphen 2018, p. 32-34.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

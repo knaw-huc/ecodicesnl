@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776418838">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1450353761</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 48
+Nijmegen, Radboud University copy
+[Book of hours]
+(IV 48)
+Getijdenboek
+Part 1: (ff. 1r-58v) Book of hours, with: (ff. 1r-51v) Little Office of the Virgin (use of Windesheim). -- (ff. 52r-58v) Seven penitential psalms.
+Part 2: (ff. 59v-74v) 19th-century addition: several liturgical texts and instructions, De aandagt of reijs van de H. moeder Godts van Lorretten (instructions for a virtual pilgrimage to Loreto) and Dutch translations of liturgical texts for feasts of Augustine.
+Book of hours (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 48</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/77888/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 48</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Incomplete book of hours in Latin, with sixteen later added folia from a 19th-century hand with several liturgical texts and instructions (similar to those at the end of IV 47), followed by De aandagt of reijs van de H. moeder Godts van Lorretten (instructions for a virtual pilgrimage to Loreto) and Dutch translations of liturgical texts for feasts of Augustine (identical to those in IV 58).
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is an incomplete book of hours in Latin (ff. 1-58), with sixteen later added folia from a nineteenth-century hand with several liturgical texts and instructions (ff. 59-74). These additions are similar to another manuscript in the Soeterbeeck Collection, IV 47. The manuscript features decorated and pen-flourished initials in red, brown and green in a style which is characteristic for the Augustinian monastery Mariënhage in Woensel-Eindhoven. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin; additions in Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                     <cmdp:note>The first part of the manuscript is in Latin, the second part, with the 19th-century additions, is almost all in Dutch. </cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Part 1: (ff. 1r-58v) Book of hours, with: (ff. 1r-51v) Little Office of the Virgin (use of Windesheim). -- (ff. 52r-58v) Seven penitential psalms.
+Part 2: (ff. 59v-74v) 19th-century addition: several liturgical texts and instructions, De aandagt of reijs van de H. moeder Godts van Lorretten (instructions for a virtual pilgrimage to Loreto) and Dutch translations of liturgical texts for feasts of Augustine.
+[Book of hours]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>058v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 48
+Nijmegen, Radboud University copy
+[Book of hours]
+(IV 48)
+Getijdenboek
+Part 1: (ff. 1r-58v) Book of hours, with: (ff. 1r-51v) Little Office of the Virgin (use of Windesheim). -- (ff. 52r-58v) Seven penitential psalms.
+Part 2: (ff. 59v-74v) 19th-century addition: several liturgical texts and instructions, De aandagt of reijs van de H. moeder Godts van Lorretten (instructions for a virtual pilgrimage to Loreto) and Dutch translations of liturgical texts for feasts of Augustine.
+Book of hours (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Book of hours</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Getijdenboek</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Books of hours
+fast
+manuscripts (documents)
+aat
+books of hours.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Part 1: (ff. 1r-58v) Book of hours, with: (ff. 1r-51v) Little Office of the Virgin (use of Windesheim). -- (ff. 52r-58v) Seven penitential psalms.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>059v</cmdp:locusFrom>
+                     <cmdp:locusTo>074v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Several liturgical texts and instructions, De aandagt of reijs van de H. moeder Godts van Lorretten and Dutch translations of liturgical texts for feasts of Augustine.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>(ff. 59v-74v) 19th-century addition: several liturgical texts and instructions, De aandagt of reijs van de H. moeder Godts van Lorretten (instructions for a virtual pilgrimage to Loreto) and Dutch translations of liturgical texts for feasts of Augustine.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Revisions and additions in the text in various hands.</cmdp:additions>
+                  <cmdp:accMat>Addition of 16 folia in a 19th-century hand (ff. 59-74). At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Stains from touching can be seen</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (75 leaves) :
+155 x 80 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>58</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (75 leaves) :
+155 x 80 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>155 mm</cmdp:height>
+                           <cmdp:width>80 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>17</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida (two hands)
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials (very simple) ;
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red initials with pen-flourishes in red and brown ink; red initials; rubrics and rubrication. The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", has been matched with the style of the Augustinian monastery Mariënhage in Woensel-Eindhoven.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A later binding: brown calf over paste-paper boards, reinforced at the board edges with straps of leather. The binding has been painted black. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1501 - 1600
+[S.l.] (Woensel-Eindhoven, Marïenhage monastery?),
+[16th century]
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsBinding = Later binding, brown calf over paste-paper boards, reinforced at the board edges with straps of leather, completely painted black.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple). The penwork, especially for the initials on f. 1r and f. 52r with "lobed leaves", could possibly suggest the Augustinian monastery Mariënhage in Woensel-Eindhoven as place of manufacture.
+HsLanguage = Latin; additions in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 433.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 78-79.
+HsAccompanying Material = At least two strips of a 19th-century (?) document (a letter?) reused to connect ff. 21-22 and 27-28. At least six strips from volume 2 of M. de la Quintinye's Instruction pour les jardins fruitiers et potagers ... (1692) from quire B1 and B4 reused to connect at least ff. 24-25, 25-26, 31-32, 32-33 and 53-54. Strip from and unidentified early printed book in Dutch reused to connect ff. 50-51.
+HsMarginalia = Besides the addition of sixteen folia in a 19th-century hand, there are also revisions and additions in the text in various hands.
+HsCondition = Page torn out at the end.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>16th century</cmdp:origDate>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1599</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork, the manuscript could have been made in the Augustinian monastery Marïenhage in Woensel-Eindhoven.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Klooster Mariënhage (Eindhoven, Netherlands),
+illuminator.
+https://id.oclc.org/worldcat/entity/E39QH7Jmqqv8DqmrK4hdmmW6Wt
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/77888</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 433
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 78-79
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>433</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>78-79</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

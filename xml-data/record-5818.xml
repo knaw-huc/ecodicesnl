@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778173887">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://5818</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 E 5</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 E 5 KL</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/f9d53a11-6080-a770-93f0-df8aa53f6308</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 E 5 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>20</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript, made in the first quarter of the 16th century in the IJssel region (possibly Deventer, monastery of Diepenveen) in the Netherlands, contains a Gospel harmony on the Passion in Latin and Dutch, to be read in the refectory in the weeks before and during Eastern and during Pentecost. This text is followed by prayers. St. Augustine of Hippo and St. Agnes are mentioned as patrons, which points to a production for (and probably in) Diepenveen. The manuscript features decorated and pen-flourished initials in red and blue.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 101 E 5</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>049v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Latin texts for Last Supper, Passion, Resurrection from the harmonised gospels</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>049v</cmdp:locusFrom>
+                     <cmdp:locusTo>255v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Prayers, litanies and indulgences in Latin and Dutch
+</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>255+I</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>255</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>145 mm</cmdp:height>
+                           <cmdp:width>104 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>15-22</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>95-100 mm</cmdp:height>
+                           <cmdp:width>65-70 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 15-22 lines, littera hybrida</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>One hand, littera hybrida</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red and blue lombard capitals, decorated ascenders on top lines, blue and red pen-flourished initials with green and yellow, rubrication.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Binding from the end of the 15th or early 16th century, calf leather, blind tooled. Origin: Heer Florenshuis.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1525</cmdp:notAfter>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), first quarter of the 16th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJssel region, Deventer?, Diepenveen?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q13917</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2905573</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q26296883</cmdp:placeUri>
+                     <cmdp:origDate>First quarter of the 16th century</cmdp:origDate>
+                     <cmdp:notBefore>1500</cmdp:notBefore>
+                     <cmdp:notAfter>1525</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to unpublished documentation in the Athenaeumbibliotheek the manuscript was copied by a man ("arm sunder" (a "poor sinner")) for one or more women ("sundersche", "peccatrix", "ancilla"). Binding probably from the Brethren of the Common Life of SS. Mary, Gregory &amp; Jerome (Meester Florenshuis/Fraterhuis), Deventer.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q26296883</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Date and way of acquisition unknown, but the ms. is mentioned in the catalogue of 1761</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Date and way of acquisition unknown, but the ms. is mentioned in the catalogue of 1761</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/f9d53a11-6080-a770-93f0-df8aa53f6308/media/247873c7-06ec-6fc6-f80e-332d57f65fea</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314618</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Daventriensis confectus a J. de Rhoer. 1761, p. 67 of 68 (?) ("Boek over de Passie, aflaat etc." of "Het Avondmaal en leven onzes Heeren Jesu"). - P.C. Molhuysen en W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. Daventriae 1832, no. 1772. - J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 20. - Ongepubliceerde documentatie Bonny Rademaker-Helfferich, Athenaeumbibliotheek. - J.A.F. Kronenburg, Maria's heerlijkheid in de Nederlanden. Geschiedkundige schets van de vereering der H. Maagd in ons vaderland, van de eerste tijden tot op onze dagen, 6 dln. Amsterdam 1903-1914, dl. 3, p. 357 en dl. 4 p. 370. - Pater Maximilianus, O.F.M., 'Middelnederlandse vertalingen van liturgische gebeden tot Franciscus', OGE, 33 (1959), p. 337-376, daar 345 en 353, idem (vervolg en slot), OGE, 34 (1960), p. 155-185, daar 175-176. - Scriptorium, 15 (1961), Bulletin Codicologique, no. 837. - Luke Tucker, 'Sitting with Christ in the Cenacle. A Gospel Harmony in a Female Community of the Devotio Moderna', Ons Geestelijk Erf 92:1 (2022), p. 151-168.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

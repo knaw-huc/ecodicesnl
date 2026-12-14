@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777635071">2026-05-01</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://11413</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 3</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 3</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_B_3/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 3</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Fragment: canon II (end)-canon VI</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This is a fragment consisting of one bifolium (two leaves) with decorated canon tables: canon II (end)-canon VI. It was made in the middle of the 9th century in Tours, France.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 B 3</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>002v</cmdp:locusTo>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Canon tables</cmdp:verhuisdoos_title>
+                        <cmdp:title>Canon tables</cmdp:title>
+                     </cmdp:Title>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>2</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>283mm</cmdp:height>
+                           <cmdp:width>207mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>30</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Carolingian minuscule</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 30 lines, littera carolina</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>decorated canontables</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>decorated canontables</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>(decorated) canon tables</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>no binding</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Touraine
+Tours, middle of the 9th century (c. 843-851)
+Touraine
+0840-0860 $ [mid 9th century (c. 843-851)]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Tours, France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q142</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q288</cmdp:placeUri>
+                     <cmdp:origDate>mid-9th century</cmdp:origDate>
+                     <cmdp:notBefore>843</cmdp:notBefore>
+                     <cmdp:notAfter>851</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired at an unknown date by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague, possibly from the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired at an unknown date by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague, possibly from the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired at an unknown date by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague, possibly from the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Johan Meerman</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q3173480</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315311</cmdp:onlineResource>
+                  <cmdp:note>Bonifatius Fischer, Lateinische Bibelhandschriften im frühen Mittelalter. Freiburg im Breisgau 1985, p. 268
+Karl Köhler, Wirtschaft, Verfassung und Verwaltung im Karolingerreich. Stuttgart 1930, I, p. 288, no. 44, pls. 113 d, f;
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, p. 28
+A.W. Byvanck, Les principaux manuscrits à peintures conservés dans les collections publiques du Royaume des Pays-Bas, Paris 1931, pp. 50-51;
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 41;
+Carl Nordenfalk, Die spätantiken Kanontafeln: kunstgeschichtliche Studien über die eurebianische Evangelien-Konkordanz in den vier ersten Jahrhundrten ihrer Geschichte. Göteborg 1938</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

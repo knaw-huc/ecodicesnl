@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1791324576">2026-10-06</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://9</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:title>Leeuwarden, Tresoar, PBF hs R 10</cmdp:title>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_hs_R_10/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF hs R 10</cmdp:shelfmark>
+               <cmdp:formerShelfmark>Richthofenkolleksje, R 10 N</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>A paper manuscript from the 'Collection Richthofen', dated to ca 1600 and made in Ostfriesland (Eastern Frisia). The content is mainly Eastern Frisian regional law translated from Frisian into Middle Dutch (regional dialect Middelnedersaksisch). This is the youngest manuscript from the Collection Richthofen.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>Frisian regional law translated from Frisian into Middle Dutch (regional dialect Middelnedersaksisch)</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001</cmdp:locusFrom>
+                     <cmdp:locusTo>078</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Dat Olde Landtrechtt der Freyen Freesen</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">The old regional law of the free Frisians, translated from Frisian into Dutch</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#law-regulations">law &amp; regulations</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>pagesCount</cmdp:type>
+                           <cmdp:measure>78</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>309 mm</cmdp:height>
+                           <cmdp:width>208 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>c. 234 mm</cmdp:height>
+                           <cmdp:width>c. 141 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Other</cmdp:script>
+                        <cmdp:handNote>cursive hand, around 1600</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>post-medieval binding</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Eastern Frisia, c. 1600</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Eastern Frisia</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q4492881</cmdp:placeUri>
+                     <cmdp:origDate>c. 1600</cmdp:origDate>
+                     <cmdp:notBefore>1585</cmdp:notBefore>
+                     <cmdp:notAfter>1615</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Reference to the Dukes and Lords of Eastern Frisia on the title page: 'Gravenn und Heeren tho Oistfrieslantt'. </cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q4492881</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:persName>Petrus Wierdsma</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q13137438</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>The book was in possession of Petrus Wierdsma in 1858, when Karl von Richthofen bought it for his collection. In 1922 it was bought by the Province of Frisia, and put into the care of the Provincial Library, which later became Tresoar.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://viaf.org/viaf/291540482</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:persName>Karl von Richthofen</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q78150</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>http://collections.tresoar.nl/digital/collection/TRLdb/id/6250</cmdp:onlineResource>
+                  <cmdp:note>- Conditierapport Handschriften Richthofencollectie, 2021 | https://doi.org/10.5281/zenodo.7773781
+- De Richthofenkolleksje : Codicologische en inhoudelijke beschrijvingen van de tien handschriften, 2023 | https://doi.org/10.5281/zenodo.7764244
+- Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, Jacob van Sluis (Leeuwarden 2007, gecorrigeerde versie, 2017), pagina 406-407.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

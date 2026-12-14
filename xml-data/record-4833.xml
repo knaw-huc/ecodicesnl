@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778174995">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://4833</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 A 21</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 A 21</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_A_21/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 A 21</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Summary of Jean Brandon's Chronodromus, with continuation up to 1463</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This richly decorated manuscript, written in cursive Bourguignonne script, was produced in the Southern Netherlands around 1450–1460. It contains the Compendium historiae universalis by Aegidius of Roya. Although the manuscript is dedicated to David of Burgundy (see the miniature on fol. 1), the coat of arms and emblems (f. 1r) and motto (f. 291r) indicate that it was in fact made for his half-brother, Antoine of Burgundy.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 A 21</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>296v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Compendium historiae universalis / Aegidius of Roya</cmdp:verhuisdoos_title>
+                        <cmdp:title>Compendium historiae universalis</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!06749112X!Aegidius a Roya</cmdp:verhuisdoos_author>
+                        <cmdp:author>Aegidius a Roya</cmdp:author>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:note>The name of the author is written in the dedication miniature on fol. 1r</cmdp:note>
+                     </cmdp:Author>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>II (4) + 36 IV (IIC IIIIXX, VIII) + II (IIC. IIIIXX, XII)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>296</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>362mm</cmdp:height>
+                           <cmdp:width>256mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>35</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>232mm</cmdp:height>
+                           <cmdp:width>159mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva Type Bourguignonne</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 35 lines, littera cursiva (Bourguignonne)</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>miniatures, marginal illustrations, decorated and pen-flourished initials, border decoration</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>3 two-column miniatures; 10 column miniatures; 1 illustration in the margin; decorated initials with border decoration; penwork initials with pen-flourishes throughout</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding. 17th century vellum, blind-tooled </cmdp:bindingDescription>
+                     <cmdp:notBefore>1600</cmdp:notBefore>
+                     <cmdp:notAfter>1699</cmdp:notAfter>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Southern Netherlands
+Southern Netherlands, c. 1450-1460
+Southern Netherlands
+1450-1460 $ [ca. 1450-1460]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Southern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q6581823</cmdp:placeUri>
+                     <cmdp:origDate>c. 1450-1460</cmdp:origDate>
+                     <cmdp:notBefore>1440</cmdp:notBefore>
+                     <cmdp:notAfter>1470</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Dedicated to David of Burgundy (miniature on f. 1), but according to the coat of arms and motto, made for his half-brother Antoine of Burgundy</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Dedicated to David of Burgundy (see the miniature on fol. 1), but the coat of arms and emblems (f. 1r) and motto (f. 291r) indicate that it was made for his half-brother, Antoine of Burgundy.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q434406</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Johan Meerman</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q3173480</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315309</cmdp:onlineResource>
+                  <cmdp:note>C. van den Bergen-Pantens, 'Héraldique et bibliophilie: le cas d'Antoine, Grand Bâtard de Bourgogne (1421-1504)', in: A. Raman, E. Manning (ed.), Miscellanea Martin Wittek. Album de codicologie et de paléographie offert à Martin Wittek. Louvain/Paris 1993, pp. 324, 352-353 no. XL
+S.Vanderputten, ‘Wetenschap en cultureel kapitaal in de Duinenabdij aan het einde van de vijftiende eeuw. Een onderzoek naar de handschriften van Aegidius de Roya’s Compendium historiae universalis’, Handelingen van het Genootschap voor Geschiedenis te Brugge 140 (2003), pp. 55-56, 63
+B. Bousmanne and T. Delcourt (eds.), Miniatures flamandes 1404-1482. Exhibition catalogue Brussels, Koninklijke Bibliotheek van België / Parijs, Bibliothèque nationale de France. Paris/Bruxelles 2011; [also published in Dutch:] Vlaamse miniaturen 1404-1482. Leuven/[Zwolle] 2011, p. 311, 320
+L. Busine and L. Vandamme, Le vaste monde à livres ouverts. Manuscrits médiévaux en dialogue avec l’art contemporain. Exhibition catalogue Bruges, Grootseminarie. Tielt 2002; [also published in Dutch:] Besloten wereld, open boeken. Middeleeuwse handschriften in dialoog met actuele kunst, p. 166 no. 53, fig
+A.W. Byvanck, 'Aanteekeningen over handschriften met miniaturen. V. Vlaamsche miniaturen in Nederland', Oudheidkundig jaarboek. Bulletin van den Nederlandschen Oudheidkundigen Bond, derde serie 6 (1926), pp. 177-196, pp. 186-187
+A.W. Byvanck, Les principaux manuscrits à peintures conservés dans les collections publiques du Royaume des Pays-Bas, Paris 1931, pp. 53-54</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

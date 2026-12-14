@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777634743">2026-05-01</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://3347</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 D 42</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 D 42</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_D_42/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 D 42</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Dutch translation by Johannes Scutken, glossed</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript contains a Dutch translation of the Pauline Epistles by Johannes Scutken, with commentary ("glose"). It was made c. 1460 in the Netherlands. It features pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1ned/3lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:note>Localisation based on the dialect</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 D 42</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>165v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Pauline epistles</cmdp:verhuisdoos_title>
+                        <cmdp:title>St. Pauwels brieven</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">Pauline epistles (in Dutch translation)</cmdp:altTitle>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q265283</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Paul the Apostle</cmdp:author>
+                        <cmdp:uri>https://viaf.org/en/viaf/100178828</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translator>Johan Scutken (translator and commentator)</cmdp:translator>
+                        <cmdp:uri>http://viaf.org/viaf/290686696</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#biblical-commentary">biblical commentary</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The commentary is marked with a red 'glo[sa]' or 'gl[osa]' and red underlining. Fol. 2r-3v contain an index of the letters.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>I (II) + I (III) + 19 IV (152) + V (162)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>165</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>177 mm</cmdp:height>
+                           <cmdp:width>131 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>28</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>128 mm</cmdp:height>
+                           <cmdp:width>82 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 28 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Blue initials with red penwork and a red initial with brown penwork (f. 004r, 036v, 145r); red and blue initials; red running titles and folio numbers; rubrics; red paraphs and rubricated initials.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Holland
+Netherlands, Holland, c. 1460
+Holland
+1460 $ [ca. 1460]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Holland</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q701</cmdp:placeUri>
+                     <cmdp:origDate>c. 1460</cmdp:origDate>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1800 by W.H.J. Baron Van Westreenen at a sale at B. Scherleer, The Hague (collection A. Vosmaer). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1800 by W.H.J. Baron Van Westreenen at a sale at B. Scheurleer, The Hague (collection A. Vosmaer). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired in 1800 by W.H.J. Baron Van Westreenen at a sale at B. Scherleer, The Hague (collection A. Vosmaer). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>W.H.J. Baron Van Westreenen</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>A. Vosmaer</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>B. Scheurleer</cmdp:persName>
+                     <cmdp:personType>Auctioneer</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/314397</cmdp:onlineResource>
+                  <cmdp:note>J.A.A.M. Biemans, 'Torso van een handelaar of een verzamelaar? Overwegingen en vragen naar aanleiding van een bijzondere verzameling middeleeuwse handschriften omstreeks 1764', in: A.R.A. Croiset van Uchelen, J. van Goinga (ed.), Van pen tot laser: 31 opstellen over boek en schrift aangeboden aan Ernst Braches bij zijn afscheid als hoogleraar aan de Universiteit van Amsterdam in oktober van het jaar 1995. Amsterdam 1996, pp. 10-27;
+J.A.A.M. Biemans, Middelnederlandse Bijbelhandschriften. Leiden 1984, no. 208;
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 66;
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, p. 126 (with bibliography)</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

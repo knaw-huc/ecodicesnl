@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1794481480">2026-11-12</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1378205670</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 308
+Nijmegen, Radboud University copy
+[Onse Lieve Vrouwen souter]
+(Hs 308)
+Onser vrouwen souter
+(ff. 5r-116r) Onse Lieve Vrouwen souter. -- (ff. 116v-126r) Litany of the Holy Virgin. -- (ff. 126r-133v) Prayer to Mary. Empty: 134rv. First two leaves contain genealogical notes.
+Book of hours (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 308</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/69947/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 308</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This parchment manuscript, written in the second half of the 15th century, contains Dutch religious texts concerning St. Mary. Based on the decoration style, the manuscript was made in the diocese of Liège, specifically in Brabant. The manuscript is decorated with pen-flourished and decorated initials with border decorations. Owner inscriptions show that the manuscript belonged, among others, to the Van Rossem family.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 5r-116r) Onse Lieve Vrouwen souter. -- (ff. 116v-126r) Litany of the Holy Virgin. -- (ff. 126r-133v) Prayer to Mary. Empty: 134rv. First two leaves contain genealogical notes.
+[Onse Lieve Vrouwen souter]
+Onser vrouwen souter
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>005r</cmdp:locusFrom>
+                     <cmdp:locusTo>116r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 308
+Nijmegen, Radboud University copy
+[Onse Lieve Vrouwen souter]
+(Hs 308)
+Onser vrouwen souter
+(ff. 5r-116r) Onse Lieve Vrouwen souter. -- (ff. 116v-126r) Litany of the Holy Virgin. -- (ff. 126r-133v) Prayer to Mary. Empty: 134rv. First two leaves contain genealogical notes.
+Book of hours (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Onse Lieve Vrouwen souter </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Gimbrère, Lucie,
+Zr,
+restorationist
+Rossem, Mechelt van
+Zr
+former owner
+Rossem, Marten van
+former owner
+Rossem, Hanna van
+former owner
+Hemert, Janick van
+former owner
+Reeler en Vander Leck, Cristijn van
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>Illustration marginale.
+decorated initials.
+aat
+monasteries (institutions)
+aat
+marginal illustrations.
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Penwork (Decoration)
+fast
+Initials
+fast
+Illumination of books and manuscripts, Medieval
+fast
+Borders, Ornamental (Decorative arts)
+fast
+Monastic libraries
+fast
+Prayer books
+fast
+manuscripts (documents)
+aat
+illuminated manuscripts.
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#psalters">psalters</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>First two leaves contain genealogical notes.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>116v</cmdp:locusFrom>
+                     <cmdp:locusTo>126r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Litany of the Holy Virgin</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#litanies">litanies</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>126r</cmdp:locusFrom>
+                     <cmdp:locusTo>133v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Prayer to Mary</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Empty: 134rv</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>The first two endpapers contain notes on the Van Rossem family and inscriptions of Marten and Hanna van Rossem. The back paste-down also contains various inscriptions.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Some penwork initials are somewhat faded.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>parchment
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume ([2 unnumbered leaves], 5-134 leaves) :
+155 x 105 mm
+writing area: 14 lines on 84 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>129</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume ([2 unnumbered leaves], 5-134 leaves) :
+155 x 105 mm
+writing area: 14 lines on 84 x 63 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>155 mm</cmdp:height>
+                           <cmdp:width>105 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>14</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>84 mm</cmdp:height>
+                           <cmdp:width>63 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis
+HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+Gimbrère, Lucie,
+Zr,
+restorationist
+Rossem, Mechelt van
+Zr
+former owner
+Rossem, Marten van
+former owner
+Rossem, Hanna van
+former owner
+Hemert, Janick van
+former owner
+Reeler en Vander Leck, Cristijn van
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished, decorated and ink-drawn initials, border decoration ;
+HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Painted initials with blue, gold, green, purple, orange, yellow and white, with border decoration (ff. 005r, 008r, 026v, 035r, 045v, 056v, 065v, 078r, 087v, 096r, 099v, 103r 111v, 126v); blue and red initials with purple penwork; red and blue lombard initials; rubrication. Based on the decoration style, the manuscript is probably made in the diocese of Liège, or more specifically, in Brabant. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A contemporary binding: brown calf over wooden boards, blind-stamped. In the middle, a panel stamp depicting Christ, the world and the devil is present. Two brass fastenings close the binding. The binding is repaired in 1987 by Zr. Lucie Gimbrère. </cmdp:bindingDescription>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:date>second half of the 15th century</cmdp:date>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère</cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Conservator</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1500
+[Diocese of Liège?],
+[second half of the 15th century]
+HsLocalisation = Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-stamped with panel stamp showing Christ, the world and the devil, two brass fastenings. Binding repaired in 1987 by Zr Lucie Gimbrère.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 308, pp. 383-387.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration =  pen-flourished, decorated and ink-drawn initials, border decoration.
+HsCondition = Some penwork initials are a little faded.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Diocese of Liège/ Brabant?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q871606</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q3051218</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>Based on the decoration, the manuscript is located in Brabant/the diocese of Liège.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Mechelt van Rossem; Marten van Rossem; Janick van Hemert; Hanna van Rossem (widow Van Dort); Cristijn van Reeler en Vander Leck; Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+The first two endpapers contain notes on the Van Rossem family and the inscriptions of Marten and Hanna van Rossem.
+On the back paste-down an inscription by Zr Mechtelt van Rossem: "Suster mechtelt van rossem hoert Dit boeck toe die vint die brengt hoer weder". Also with another inscription underneath, but only "[suste]r mechtelt" is readable nowadays.
+Also with another inscription on the back paste-down: "Item dit boeck heeft toe gehoert ioffer cristijn van reeler en vander leck bidt voer die ziel te poeroyen" (Poederoijen, Bommelerwaard).
+On the verso of the last endpaper: "Item ghijsbert".
+Library label of Wittem stored separately (Hs. 8).
+Gimbrère, Lucie,
+Zr,
+restorationist
+Rossem, Mechelt van
+Zr
+former owner
+Rossem, Marten van
+former owner
+Rossem, Hanna van
+former owner
+Hemert, Janick van
+former owner
+Reeler en Vander Leck, Cristijn van
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>The first two endpapers contain notes on the Van Rossem family and the inscriptions of Marten and Hanna van Rossem.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr,
+restorationist
+Rossem, Mechelt van
+Zr
+former owner
+Rossem, Marten van
+former owner
+Rossem, Hanna van
+former owner
+Hemert, Janick van
+former owner
+Reeler en Vander Leck, Cristijn van
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Hanna van Rossem</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>On the verso of the last endpaper: "Item ghijsbert".
+
+
+</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>On the back paste-down an inscription by Zr. Mechtelt van Rossem: "Suster mechtelt van rossem hoert Dit boeck toe die vint die brengt hoer weder". Also with another inscription underneath, but only ""[suste]r mechtelt"" is readable nowadays.
+</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Zr. Mechtelt van Rossem</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Another inscription on the back paste-down: ""Item dit boeck heeft toe gehoert ioffer cristijn van reeler en vander leck bidt voer die ziel te poeroyen"" (Poederoijen, Bommelerwaard).</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Cristijn van Reeler en Vander Lek</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Library label of Wittem stored separately (Hs. 8).</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr,
+restorationist
+Rossem, Mechelt van
+Zr
+former owner
+Rossem, Marten van
+former owner
+Rossem, Hanna van
+former owner
+Hemert, Janick van
+former owner
+Reeler en Vander Leck, Cristijn van
+former owner
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/69947</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314980</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 308, pp. 383-387
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>383-387</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

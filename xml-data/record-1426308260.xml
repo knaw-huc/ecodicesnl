@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778175711">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1426308260</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 234
+Nijmegen, Radboud University copy
+[Liber precum]
+(Hs 234)
+(ff. 1r-2v) Short prayers. -- (ff. 2v-7v) Horae beatae Mariae virginis (without lessons). -- (ff. 8r-9r) Prayers to Mary. -- (ff. 9r-12r) Prayers to Christ. -- (ff. 12r-13r) Five Sorrows of Mary. -- (ff. 13r-14r) Prayer of Saint Gregory. -- (f. 14v) Prayer. -- (f. 15v) Prayer. -- (ff. 15v-16r) Prayer to the side wound of Christ. -- (ff. 16r-16v) Three prayers.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 234</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/49376/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 234</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript was made in the last quarter of the fifteenth century in France. It contains the Liber precum; various prayers on Mary, Christ and St. Gregory, all but one in Latin. The first text is in French. The manuscript features decorated initials and three miniatures: the Mass of Saint Gregory is depicted on f. 13v, the Arma Christi on f. 15v, and the Side Wound of Christ on f. 16r.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+lat
+fre
+Latin; one prayer in French.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>French</cmdp:otherLang>
+                     <cmdp:note>One prayer is in French, the rest in Latin.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-2v) Short prayers. -- (ff. 2v-7v) Horae beatae Mariae virginis (without lessons). -- (ff. 8r-9r) Prayers to Mary. -- (ff. 9r-12r) Prayers to Christ. -- (ff. 12r-13r) Five Sorrows of Mary. -- (ff. 13r-14r) Prayer of Saint Gregory. -- (f. 14v) Prayer. -- (f. 15v) Prayer. -- (ff. 15v-16r) Prayer to the side wound of Christ. -- (ff. 16r-16v) Three prayers.
+[Liber precum]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>016v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 234
+Nijmegen, Radboud University copy
+[Liber precum]
+(Hs 234)
+(ff. 1r-2v) Short prayers. -- (ff. 2v-7v) Horae beatae Mariae virginis (without lessons). -- (ff. 8r-9r) Prayers to Mary. -- (ff. 9r-12r) Prayers to Christ. -- (ff. 12r-13r) Five Sorrows of Mary. -- (ff. 13r-14r) Prayer of Saint Gregory. -- (f. 14v) Prayer. -- (f. 15v) Prayer. -- (ff. 15v-16r) Prayer to the side wound of Christ. -- (ff. 16r-16v) Three prayers.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Liber precum</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>private devotion.
+aat
+miniature painting
+aat
+decorated initials.
+aat
+Manuscripts, Medieval
+fast
+Illumination of books and manuscripts, Medieval
+fast
+Initials
+fast
+Miniature painting
+fast
+Prayer books
+fast
+manuscripts (documents)
+aat
+illuminated manuscripts.
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(ff. 1r-2v) Short prayers. -- (ff. 2v-7v) Horae beatae Mariae virginis (without lessons). -- (ff. 8r-9r) Prayers to Mary. -- (ff. 9r-12r) Prayers to Christ. -- (ff. 12r-13r) Five Sorrows of Mary. -- (ff. 13r-14r) Prayer of Saint Gregory. -- (f. 14v) Prayer. -- (f. 15v) Prayer. -- (ff. 15v-16r) Prayer to the side wound of Christ. -- (ff. 16r-16v) Three prayers.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Paper is very soiled and discoloured with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (16 leaves) :
+135 x 100 mm
+writing area: 25 lines on 100 x 58 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>16</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (16 leaves) :
+135 x 100 mm
+writing area: 25 lines on 100 x 58 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>135 mm</cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>25</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>100 mm</cmdp:height>
+                           <cmdp:width>58 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva Type Bourguignonne</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera cursiva (in the style of lettre bâtarde or bourguignonne)
+HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Littera cursiva (in the style of lettre bâtarde or bourguignonne).</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>decorated initials, 3 miniatures ;
+HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has painted decorated initials: blue initials on a red field with gold decorations. Three miniatures, which depict: the Mass of Saint Gregory (f. 13v), the Arma Christi (f. 15v), and the Side Wound of Christ (f. 16r). Red and blue initials, line fillers.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>013v</cmdp:locus>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>015v</cmdp:locus>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>016r</cmdp:locus>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A 20th-century binding: half green calf with paste-paper boards covered with marbled paper. The corner pieces are vellum.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1900</cmdp:notBefore>
+                     <cmdp:notAfter>1999</cmdp:notAfter>
+                     <cmdp:date>20th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1475 - 1500
+[France],
+[last quarter of the 15th century]
+HsLocalisation = The manuscript is located in France based on the script and the occurrence of a prayer in French.
+HsBinding = 20th-century binding, half green calf, paste-paper boards covered with marbled paper, vellum corner pieces.
+HsDecoration = decorated initials, 3 miniatures. The 3 miniatures show: Mass of Saint Gregory (f. 13v); Arma Christi (f. 15v); Side Wound of Christ (f. 16r). The miniatures are executed crudely.
+HsLanguage = Latin; one prayer in French.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 234, pp. 221-227.
+HsCondition = Paper is very soiled and discolored with minor damage, repaired in a few places with pieces of paper. f. 13r and f. 15r are covered with gauze.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q142</cmdp:placeUri>
+                     <cmdp:origDate>last quarter of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1475</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:note>The manuscript is located in France based on the script and the occurrence of a prayer in French.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Willem Johannes Arnoldus Arntz (-1962). Gift by W.J.A. Arntz (Nijmegen, 1911-1995) to Radboud University, likely in 1962.
+In the lower outside corner of the inside of the front board a small label with the present shelfmark.
+Bookplate of W.J.A. Arntz on the front pastedown, with in pencil the present shelfmark. In the left upper corner there is a mounted small piece of paper, likely from an auction catalogue, reading "Manuscript". Some numbers are written in pencil on the back pastedown, which are possibly auction numbers.
+Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Bookplate of W.J.A. Arntz on the front pastedown, with in pencil the present shelfmark. In the left upper corner there is a mounted small piece of paper, likely from an auction catalogue, reading "Manuscript". Some numbers are written in pencil on the back pastedown, which are possibly auction numbers.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>In the lower outside corner of the inside of the front board a small label with the present shelfmark.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Willem Johannes Arnoldus Arntz (Nijmegen, 1911-1995),
+Gift,
+1962.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Gift by W.J.A. Arntz (Nijmegen, 1911-1995) to Radboud University, likely in 1962. </cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/49376</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314964</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 234, pp. 221-227.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>221-227</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

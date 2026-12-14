@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1779971169">2026-05-28</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://8688</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 22</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 22</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_B_22/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 22</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Isagoge in Tegni Galeni / Johannitius - Liber pulsuum / Philaretus - Liber urinarum / Theophilus - Aphorismi and Prognostica / Hippocrates</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>his medical handbook in Latin was produced in 1339 in Stralsund, in northeastern Germany, according to a note on fol. 119r. It contains Constantinus Africanus’s Latin translations of Hippocrates’ Aphorismi and Prognostica, together with a commentary on these texts by Galen. These are preceded by several shorter works: a commentary on Galen’s Tegni (Ars parva) by Johannitius; the Liber pulsuum by Philaretus; and the Liber urinarum by Theophilus. The manuscript features historiated and decorated initials and border decoration in red, blue, and gold.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1onb</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>004v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Isagoge in Tegni Galeni</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Johannitius</cmdp:author>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#commentaries">commentaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Commentary on Galen's Tegni (or Ars parva)</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>009r</cmdp:locusFrom>
+                     <cmdp:locusTo>119r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Aphorismi and Prognostica, and a commentary on these texts by Galen</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Galenus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/44299175</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Hippocrates </cmdp:author>
+                        <cmdp:uri>https://www.wikidata.org/entity/Q5264</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translator>Constantinus Africanus </cmdp:translator>
+                        <cmdp:uri>https://www.wikidata.org/entity/Q468641</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Translation from Greek into Latin by Constantinus Africanus of Hippocrates' Aphorismi and Prognostica and a commentary on these texts by Galen</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>005v</cmdp:locusFrom>
+                     <cmdp:locusTo>008v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Liber urinarum</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Theophilus Protospatharius</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/311283374</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>004v</cmdp:locusFrom>
+                     <cmdp:locusTo>005v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Liber pulsuum</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Philaretus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/262260005</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>119</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>323 mm</cmdp:height>
+                           <cmdp:width>247 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>45</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>218 mm</cmdp:height>
+                           <cmdp:width>173 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 45 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>According to a note on f.119r, written by pharmacist Johannes Richenbergh from Stralsund (second hand, ff. 9-119)</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:Person>
+                        <cmdp:name>Johannes Richenbergh </cmdp:name>
+                        <cmdp:personType>Scribe</cmdp:personType>
+                     </cmdp:Person>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>historiated and decorated initials, border decoration, pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>8 historiated initials; decorated initials with border decoration (ff. 2r, 4v, 17r, 25r, 54r, etc.);
+pen-flourished initials</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>historiated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding, 19th-century brown leather, re-using parts of the 16th-century leather, blind-tooled, on covers</cmdp:bindingDescription>
+                     <cmdp:notBefore>1800</cmdp:notBefore>
+                     <cmdp:notAfter>1899</cmdp:notAfter>
+                     <cmdp:date>Post-medieval, 19th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>northwestern German regions
+Germany, northwestern regions
+northwestern German regions
+1339</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Germany, northwestern regions</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q183</cmdp:placeUri>
+                     <cmdp:origDate>1339</cmdp:origDate>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to a note on f.119r, written by pharmacist Johannes Richenbergh from Stralsund (second hand, ff. 9-119)</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>pharmacist Johannes Richenbergh from Stralsund</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:acquisition>Presented in 1595 by Caspar Ludovici, parish priest at Hanau, Silezien, to Balthasar ab Herden. H.G. Ebnerus and J.C. Ebnerus (18th cent.). G.F.B. Klosz of Frankfurt am Mainz. (bookplate). Van Westreenen van Tielland purchased the manuscript in 1838 at an auction at Longman and Comp., London (August 6, lot 196, collection Burkhard Klosz). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q911673</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Johannes@Richenbergh$scr$</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Burkhard Klosz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315324</cmdp:onlineResource>
+                  <cmdp:note>R. Ekkart, Verluchte handschriften uit eigen bezit, 1300-1550. Exhibition catalogue Rijksmuseum Meermanno-Westreenianum. 's-Gravenhage 1979, no. 41
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, pp. 51-25
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 319
+J.P. Gumbert, Manuscrits datés conserves dans les Pays-Bas. Catalogue paléographique des manuscrits en écriture latine portent des indications de date. T. 2 : Les manuscripts d'origine néerlandaise (XIVe-XVIe siècle) et supplement du tome permier. 2 vols., Leiden/New York etc. 1988, no. 121, pl. 290</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

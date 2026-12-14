@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778487269">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://8455</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 23</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 23 </cmdp:title>
+            <cmdp:creator>C. Burgio, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_B_23/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 23</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript, made in 1372 in Paris, is a beautifully illustrated copy of the Bible Historiale Complétée by Petrus Comestor. It contains a translation from Latin into French by Guiard des Moulins of Petrus Comestor's Historia Scholastica, Prologues by both the translator and the author, and a list of biblebooks. According to the colophon on f. 580r, the manuscript was written by Raoul d'Orléans. Commissioned by Jehan Vaudetar, who offered it to King Charles V (see miniature on f. 002r). Louis I, duke of Anjou, borrowed the manuscript from Charles V and passed the manuscript on to his brother Jean, duke of Berry. The book features miniatures, historiated and decorated initials, marginal illustrations, border decoration, and pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>French</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>580v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Bible Historiale Complétée</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Petrus Comestor</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/40175167</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>580r</cmdp:locusFrom>
+                        <cmdp:locusTo>580r</cmdp:locusTo>
+                        <cmdp:colText xml:lang="en">According to the colophon on f. 580r, written by Raoul d'Orléans</cmdp:colText>
+                     </cmdp:Colophon>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation> I (2) + 21 IV (170) + I (172) + II (176) + 7 IV (232) + I (234) + 9 IV (306) + III (312) + II (316) + 4 IV (348) + IV-1 (355) + 13 IV (460) + III-1 (465) + 14 IV (577) + II-1 (580)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>580</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>292 mm</cmdp:height>
+                           <cmdp:width>215 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>49</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>216 mm</cmdp:height>
+                           <cmdp:width>145 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 49 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>miniatures, historiated and decorated initials, marginal illustrations, border decoration, pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>1 full-page miniature; 11 two-column miniatures ; 247 column miniatures; 12 historiated initials; 4 illustrations in the margin; decorated initials with border decoration; penwork initials with pen-flourishes throughout. The decoration has been attributed to Jean de Bondol and "Meester van de Bijbel van Jean de Sy" (RKD)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>miniatures</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>historiated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:Person>
+                        <cmdp:name>Jean Bondol</cmdp:name>
+                        <cmdp:uri>https://rkd.nl/artists/254654</cmdp:uri>
+                        <cmdp:personType>Illuminator</cmdp:personType>
+                        <cmdp:personStatus>Attributed</cmdp:personStatus>
+                     </cmdp:Person>
+                     <cmdp:Person>
+                        <cmdp:name>Meester van de bijbel van Jean de Sy</cmdp:name>
+                        <cmdp:uri>https://rkd.nl/artists/506405</cmdp:uri>
+                        <cmdp:personType>Illuminator</cmdp:personType>
+                     </cmdp:Person>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>18th century, (applied before 1769), moroccon binding, gilt lilies and pots-à-fleurs on the spine, gilt on edges </cmdp:bindingDescription>
+                     <cmdp:notBefore>1700</cmdp:notBefore>
+                     <cmdp:notAfter>1769 </cmdp:notAfter>
+                     <cmdp:date>18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Northern France, central (Île-de-France)
+Paris, 1372
+Northern France, central (Île-de-France)
+1372</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Île-de-France, Paris?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q13917</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q90</cmdp:placeUri>
+                     <cmdp:origDate>1372</cmdp:origDate>
+                     <cmdp:notBefore>1370</cmdp:notBefore>
+                     <cmdp:notAfter>1375</cmdp:notAfter>
+                     <cmdp:note>Date based on the colophon (f. 580r): the manuscript was written by Raoul d'Orléans. Commissioned by Jehan Vaudetar, who offered it to King Charles V (see miniature on f. 002r).</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to the colophon on f. 580r, written by Raoul d'Orléans. Commissioned by Jehan Vaudetar, who offered it to King Charles V (see miniature on f. 2r). Borrowed from Charles V by his brother Louis I, duke of Anjou, who passed the manuscript to his brother Jean, duke of Berry. After John's death it was returned to the royal library, at that moment owned by Charles VI. After the English occupation of Paris in 1422 bought by John of Lancaster, duke of Bedford</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Borrowed from Charles V by his brother Louis I, duke of Anjou, who passed the manuscript to his brother Jean, duke of Berry. After John's death it was returned to the royal library, at that moment owned by Charles VI. After the English occupation of Paris in 1422 bought by John of Lancaster, duke of Bedford</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Charles V</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q167782</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Louis I, duke of Anjou</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q348961</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Jean duc de Berry</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q346761</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Charles VI</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q160349</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>John of Lancaster, duke of Bedford</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q348441</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from the collection of J. Meerman (d. 1815), although not at the Meerman-auction of 1824. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from the collection of J. Meerman (d. 1815), although not at the Meerman-auction of 1824. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague from the collection of J. Meerman (d. 1815), although not at the Meerman-auction of 1824. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>J. Meerman</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q3173480</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315325</cmdp:onlineResource>
+                  <cmdp:note>A.W. Byvanck, Les principaux manuscrits à peintures conservés dans les collections publiques du Royaume des Pays-Bas. Paris 1931, p. 52;
+A.W. Byvanck, 'Aanteekeningen over handschriften met miniaturen. V. Vlaamsche miniaturen in Nederland', Oudheidkundig jaarboek. Bulletin van den Nederlandschen Oudheidkundigen Bond, derde serie 6 (1926), pp. 177-196, p. 181;
+E. König, 'The history of art and the history of the book at the time of the transition from manuscript to print', in: L. Hellinga and J. Goldfinch (ed.), Bibliography and the study of 15th-century civilisation. Papers presented at a colloquium at the British Library, 26-28 September 1984. London 1987, pp. 154-184, pp. 154-157;
+A. Legner (ed.), Die Parler und der schöne Stil 1350-1400. Europäische Kunst under den Luxemburgern. Exhibition catalogue Schnütgen-Museum; Kunsthalle; Museen der Stadt. 5 vols., Köln 1978-1980, I, pp. 68-69, 2 figs.; III, p. 210, fig. on p. 223;
+Erwin Panofsky, Early Netherlandish painting: its origins and character. 2 vols., Cambridge (Mass.) 1953; 4th printing, 1966, pp. 35-38, passim, figs. 20, 21, 23;
+J.P. Gumbert, Manuscrits datés conserves dans les Pays-Bas. Catalogue paléographique des manuscrits en écriture latine portent des indications de date. T. 2 : Les manuscripts d'origine néerlandaise (XIVe-XVIe siècle) et supplement du tome permier. 2 vols., Leiden/New York etc. 1988, p. 271
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 35;
+P.M. de Winter, 'The ""Grandes Heures"" of Philip the Bold, Duke of Burgundy: the copyist Jean L'Avenant and his patrons at the French court', Speculum 57 (1982), pp. 786-842, pp. 794, 811-812 nt. 77, fig. 28;
+F. Avril, Manuscrits normands, XI-XIIème siècles. Exhibition catalogue Musée des Beaux Arts. Rouen 1975, p. 110, colour fig. 36;
+C. Sterling, La peinture médiévale à Paris, 1300-1500. Paris 1987-1990, I, pp. 187-192, passim, fig. 107, colour fig. 108
+Les fastes du Gothique. Le siècle de Charles V. Exhibition catalogue Galeries nationales du Grand Palais. Paris 1981, no. 285, fig;
+R. Ekkart, Verluchte handschriften uit eigen bezit, 1300-1550. Exhibition catalogue Rijksmuseum Meermanno-Westreenianum. 's-Gravenhage 1979, no. 15, fig. on p. 52
+A.W. Byvanck, Les principaux manuscrits à peintures de la Bibliothèque Royale des Pays-Bas et du Musée Meermanno-Westreenianum à la Haye, Paris 1924, no. 38, pls. XLVIII-LI
+L'Europe gothique, XIIe-XIVe siècles. Exhibition catalogue Musée du Louvre, Pavillon de Flore. Paris 1968, no. 168, colour pl. V;
+M. Meiss, French painting in the time of Jean de Berry: the late Fourteenth Century and the patronage of the Duke. 2 vols., London 1967, pp. 6, 21, passim, figs. 378, 382, 386
+G.I. Lieftinck, Manuscrits datés conservés dans les Pays-Bas. Catalogue paléographique des manuscrits en écriture latine portent des indications de date. Les manuscrits d'origine étrangère. 2 vols., Amsterdam 1964, no. 122, pl. 235;
+R.H. Rouse and M.A. Rouse, Manuscripts and their makers: commercial book producers in medieval Paris 1200-1500. London 2000, I, pp. 276-277; II, pp. 64, 121, 211
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, pp. 52-54 (with bibliography);
+A. Korteweg (2004), Splendour, gravity &amp; emotion [...], no. 42, figs. 76, 77.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776440193">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1456590393</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 82
+Nijmegen, Radboud University copy
+[Noted ferial psalter, expanded with numerous texts (incomplete)]
+(IV 82)
+Noted hymnal
+Part 1 (ff. 1-10): (ff. 2r-3r) Blessings at Matins. -- (ff. 3r-5r) Chapters and collects from Prime to Compline, and Lauds, of the Little Office of the Virgin. -- (ff. 5r-8r) Collects for the Vigil of the Dead, with Dutch rubrics. -- (ff. 10rv) Incipits of psalms at Matins and Lauds for the common of saints and the propers of time and saints (incomplete).
+Part 2 (ff. 11-92): (ff. 11r-87r) Noted ferial psalter (incomplete). -- (ff. 87r-92r) Incipits of the Seven Penitential Psalms and the Litany of Saints.
+Part 3 (ff. 93-171): (ff. 93r-157r) Noted hymnal. -- (ff. 157v-160v) Hymn Crux fidelis. -- (ff. 160v-164r) Chants and texts upon the death and for the burial of a sister. -- (ff. 164v-169r) Noted antiphons for Compline. -- (f. 170r) Indulgence prayer, with Dutch rubric.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 82</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/82879/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 82</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Incomplete noted ferial psalter, expanded with numerous texts, including a noted hymnal. The manuscript can be divided into three production units.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It contains an incomplete notated ferial psalter, expanded with numerous other texts, including a notated hymnal. The texts are all in Latin, but there are also some rubrics in Dutch. The manuscript consists of three codicological units. Based on the penwork in part 2 and 3, the manuscript is possibly made in the Augustinian monastery Mariënhage in Woensel-Eindhoven. The manuscript is dated ca. 1489-1495, based on watermarks. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+lat
+dut
+Latin; some rubrics in Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                     <cmdp:note>The texts are in Latin, but some rubrics are in Dutch.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Part 1 (ff. 1-10): (ff. 2r-3r) Blessings at Matins. -- (ff. 3r-5r) Chapters and collects from Prime to Compline, and Lauds, of the Little Office of the Virgin. -- (ff. 5r-8r) Collects for the Vigil of the Dead, with Dutch rubrics. -- (ff. 10rv) Incipits of psalms at Matins and Lauds for the common of saints and the propers of time and saints (incomplete).
+Part 2 (ff. 11-92): (ff. 11r-87r) Noted ferial psalter (incomplete). -- (ff. 87r-92r) Incipits of the Seven Penitential Psalms and the Litany of Saints.
+Part 3 (ff. 93-171): (ff. 93r-157r) Noted hymnal. -- (ff. 157v-160v) Hymn Crux fidelis. -- (ff. 160v-164r) Chants and texts upon the death and for the burial of a sister. -- (ff. 164v-169r) Noted antiphons for Compline. -- (f. 170r) Indulgence prayer, with Dutch rubric.
+[Noted ferial psalter, expanded with numerous texts (incomplete)]
+Noted hymnal
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>002r</cmdp:locusFrom>
+                     <cmdp:locusTo>003r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 82
+Nijmegen, Radboud University copy
+[Noted ferial psalter, expanded with numerous texts (incomplete)]
+(IV 82)
+Noted hymnal
+Part 1 (ff. 1-10): (ff. 2r-3r) Blessings at Matins. -- (ff. 3r-5r) Chapters and collects from Prime to Compline, and Lauds, of the Little Office of the Virgin. -- (ff. 5r-8r) Collects for the Vigil of the Dead, with Dutch rubrics. -- (ff. 10rv) Incipits of psalms at Matins and Lauds for the common of saints and the propers of time and saints (incomplete).
+Part 2 (ff. 11-92): (ff. 11r-87r) Noted ferial psalter (incomplete). -- (ff. 87r-92r) Incipits of the Seven Penitential Psalms and the Litany of Saints.
+Part 3 (ff. 93-171): (ff. 93r-157r) Noted hymnal. -- (ff. 157v-160v) Hymn Crux fidelis. -- (ff. 160v-164r) Chants and texts upon the death and for the burial of a sister. -- (ff. 164v-169r) Noted antiphons for Compline. -- (f. 170r) Indulgence prayer, with Dutch rubric.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Blessings at Matins</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Cappeval, Johanna
+1596-1660
+annotator
+Strijp, Gertrudis Peters van
+1564-1652
+associated name
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Funeral rites and ceremonies
+fast
+Hymns
+fast
+Psalters
+fast
+Antiphons (Music)
+fast
+manuscripts (documents)
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+psalms.
+aat
+psalters (books)
+aat
+hymns.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Hymns
+fast
+Hymnals
+fast
+Psalters
+fast
+Antiphons (Music)
+fast
+(OCoLC) fst01920005
+Psalters.
+lcgft
+Psautiers.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>003r</cmdp:locusFrom>
+                     <cmdp:locusTo>005r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Chapters and collects from Prime to Compline, and Lauds, of the Little Office of the Virgin. </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>005r</cmdp:locusFrom>
+                     <cmdp:locusTo>008r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Collects for the Vigil of the Dead, with Dutch rubrics.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>010r</cmdp:locusFrom>
+                     <cmdp:locusTo>010v</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Incipits of psalms at Matins and Lauds for the common of saints and the propers of time and saints (incomplete). </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#psalters">psalters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>011r</cmdp:locusFrom>
+                     <cmdp:locusTo>087r</cmdp:locusTo>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Noted ferial psalter (incomplete).</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#psalters">psalters</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>087r</cmdp:locusFrom>
+                     <cmdp:locusTo>092r</cmdp:locusTo>
+                     <cmdp:itemOrder>6</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Incipits of the Seven Penitential Psalms and the Litany of Saints.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#psalters">psalters</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#litanies">litanies</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>093r</cmdp:locusFrom>
+                     <cmdp:locusTo>157r</cmdp:locusTo>
+                     <cmdp:itemOrder>7</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Noted hymnal</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hymns">hymns</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>157v</cmdp:locusFrom>
+                     <cmdp:locusTo>160v</cmdp:locusTo>
+                     <cmdp:itemOrder>8</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Hymn Crux fidelis</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hymns">hymns</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>160v</cmdp:locusFrom>
+                     <cmdp:locusTo>164r</cmdp:locusTo>
+                     <cmdp:itemOrder>9</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Chants and texts upon the death and for the burial of a sister.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>164v</cmdp:locusFrom>
+                     <cmdp:locusTo>169r</cmdp:locusTo>
+                     <cmdp:itemOrder>10</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Noted antiphons for Compline.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>170r</cmdp:locusFrom>
+                     <cmdp:locusTo>170r</cmdp:locusTo>
+                     <cmdp:Title>
+                        <cmdp:title>Indulgence prayer, with a Dutch rubric.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>After this last text, twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.</cmdp:additions>
+                  <cmdp:accMat>A silver pin is used to fasten a leave that was cut in half to the manuscript.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 82, ff. 1-10</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (183 leaves) :
+198 x 140 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>10</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (183 leaves) :
+198 x 140 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>140 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>16</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis and littera hybrida
+Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+Cappeval, Johanna
+1596-1660
+annotator
+Strijp, Gertrudis Peters van
+1564-1652
+associated name
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials, cadel letters ;
+Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>red and blue initials; rubrics</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 82, ff. 11-92</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>81</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>140 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>22</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Red and blue decorated initials with pen-flourishes in red, green and yellow; red and blue intials; rubrics</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 82, ff. 93-171</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>78</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>140 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>26</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Decorated initials in blue with red, green and yellow penwork; red and blue intials; rubrics. The style of the penwork matches that of the Augustinian monastery Mariënhage in Woensel-Eindhoven.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The original binding of this manuscript is gone. It is stored loosely between two paste-paper board, that are held together with cloth ties. The closing ties are of the same material. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1489 - 1495
+[S.l.] (Woensel-Eindhoven, Marïenhage monastery?),
+[ca. 1489-1495]
+Twelve loose folia at the back have their own modern pencil foliation: 33-41, 42a-44a.
+HsLocalisation = Based on the style of the penwork, the manuscript could possibly be located in the Augustinian monastery Marïenhage in Woensel-Eindhoven.
+HsDate = The manuscript is dated ca. 1489-1495 based on the watermarks.
+HsBinding = Original binding gone, then loosely stored two paste-paper boards held together with cloth ties, including cloth closing ties.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole antiphonary.
+HsDecoration = pen-flourished initials, ink-drawn initials, cadel letters.
+HsLanguage = Latin; some rubrics in Dutch.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 443.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 108-109.
+HsMarginalia = Addition on f. 9v by a hand contemporary to the scribes. Additions on ff. 1rv, into the lower margin of f. 2r, on ff. 8v-9r, on f. 170v and on the rectos of ff. 33-41 (loose folia at the back) in various 18th- or 19th-century hands.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1489-1495</cmdp:origDate>
+                     <cmdp:notBefore>1479</cmdp:notBefore>
+                     <cmdp:notAfter>1505</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork in the second and third part, the manuscript is possibly made in the Augustinian monastery Mariënhage in Woensel-Eindhoven. The manuscript is dated at ca. 1489-1495, based on watermark research. </cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1489-1495</cmdp:origDate>
+                     <cmdp:notBefore>1479</cmdp:notBefore>
+                     <cmdp:notAfter>1505</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork in the second and third part, the manuscript is possibly made in the Augustinian monastery Mariënhage in Woensel-Eindhoven. The manuscript is dated at ca. 1489-1495, based on watermark research. </cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>Klooster Mariënhage (Woensel-Eindhoven)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2799614</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1489-1495</cmdp:origDate>
+                     <cmdp:notBefore>1479</cmdp:notBefore>
+                     <cmdp:notAfter>1505</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the penwork in the second and third part, the manuscript is possibly made in the Augustinian monastery Mariënhage in Woensel-Eindhoven. The manuscript is dated at ca. 1489-1495, based on watermark research. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Chapter 2 for ferial Vespers on all days of the week except Saturday, written by sister Johanna Cappeval, written on the verso of a death notice of sister Gertrudis Peters van Strijp, which had been cut in half and is now attached to f. 45v by means of a silver pin.
+Cappeval, Johanna
+1596-1660
+annotator
+Strijp, Gertrudis Peters van
+1564-1652
+associated name
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Chapter 2 for ferial Vespers on all days of the week except Saturday, written by sister Johanna Cappeval, written on the verso of a death notice of sister Gertrudis Peters van Strijp, which had been cut in half and is now attached to f. 45v by means of a silver pin.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Strijp, Gertrudis Peters van
+1564-1652
+associated name
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Strijp, Gertrudis Peters van
+1564-1652
+associated name
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/82879</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 443
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 108-109
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>443</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>108-109</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

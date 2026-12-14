@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778494338">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1374584080</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 72
+Nijmegen, Radboud University copy
+De imitatione Christi :
+libri I, II, IV /
+(Hs 72)
+De navolging van Christus
+The imitation of Christ
+Imitatio Christi
+(ff. 1r-36v) De Imitatione Christi, libri I, II, IV (according to the numbering of the parts in the manuscript) / Thomas à Kempis.
+Imitatio Christi
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 72</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/60673/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 72</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper manuscript contains book I, II, and IV of De imitatione Christi by Thomas à Kempis in Latin. The manuscript can be dated in the second and third quarter of the fifteenth century. It is not known where the manuscript is made, but probably in Germany or Austria. Puyol and Delaissé suggest that the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic). </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-36v) De Imitatione Christi, libri I, II, IV (according to the numbering of the parts in the manuscript) / Thomas à Kempis.
+De imitatione Christi :
+libri I, II, IV /
+Thomas à Kempis
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>036v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 72
+Nijmegen, Radboud University copy
+De imitatione Christi :
+libri I, II, IV /
+(Hs 72)
+De navolging van Christus
+The imitation of Christ
+Imitatio Christi
+(ff. 1r-36v) De Imitatione Christi, libri I, II, IV (according to the numbering of the parts in the manuscript) / Thomas à Kempis.
+Imitatio Christi
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>De Imitatione Christi, libri I, II, IV</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">The imitation of Christ</cmdp:altTitle>
+                        <cmdp:title_uri>https://data.biblissima.fr/entity/Q284595</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Thomas,
+à Kempis,
+1380-1471,
+author.
+https://id.oclc.org/worldcat/entity/E39PBJm4WMy3DjDTBCDRDVmjmd
+Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Bernard of Clairvaux</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59875293</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:note>The text is falsely attributed to Bernardus of Clairvaux on f. 001r</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Thomas a Kempis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59077661</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>Manuscripts.
+Mysticism.
+Manuscrits.
+Mysticisme.
+manuscripts (documents)
+aat
+mysticism.
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Mysticism
+fast
+Devotio moderna
+fast
+Spirituality
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#mysticism">mysticism</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>libri I, II, IV (according to the numbering of the parts in the manuscript).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has a watermark: a circle, filled with lines.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (36 leaves) :
+290 x 210 mm
+writing area: two columns of 40-48 lines on 214 x 146 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>36</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (36 leaves) :
+290 x 210 mm
+writing area: two columns of 40-48 lines on 214 x 146 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>290 mm</cmdp:height>
+                           <cmdp:width>210 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>40-48</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>214 mm</cmdp:height>
+                           <cmdp:width>146 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera cursiva and littera hybrida
+HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials, cadel letters ;
+HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has ink-drawn initials and cadel letters.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>cadel letters</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>Modern (20th-century?) binding: brown cloth over cardboard, spine lettered in gilt reading ""Imitatio Christi, libri III"".</cmdp:bindingDescription>
+                     <cmdp:notBefore>1900</cmdp:notBefore>
+                     <cmdp:notAfter>1999</cmdp:notAfter>
+                     <cmdp:date>20th century?</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1425 - 1475
+[Germany-Austria?],
+[second and third quarter of the 15th century]
+HsLocalisation = According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).
+HsBinding = Modern (20th-century?) binding, brown cloth over cardboard, spine lettered in gilt reading "Imitatio Christi, libri III".
+HsWatermark = circle filled with lines.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 72, pp. 35-38.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials, cadel letters.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Germany; Austria?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q183</cmdp:placeUri>
+                     <cmdp:origDate>second and third quarter of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1425</cmdp:notBefore>
+                     <cmdp:notAfter>1474</cmdp:notAfter>
+                     <cmdp:note>Localization unclear. According to Puyol and Delaissé, mentioning this manuscript, the manuscript originates from a Benedictine monastery in Braunau, Bohemia (Czech Republic).</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Baron Laffond (?); Wilhelmus Johannes Arnoldus Arntz (-1963). Gift by W.J.A. Arnzt (Nijmegen, 1911-1995) to Radboud University in 1963.
+Inscription on the front paste-down, reading "Gesch. W. Arntz. 4-2-63".
+Apparently the manuscript was part of the collection of baron Laffond, then "chez un amateur bruxellois" (Delaissé 96), before the manuscript was purchased by W.J.A. Arntz.
+Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Inscription on the front paste-down, reading "Gesch. W. Arntz. 4-2-63"</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Apparently the manuscript was part of the collection of baron Laffond, then "chez un amateur bruxellois" (Delaissé 96), before the manuscript was purchased by W.J.A. Arntz.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Wilhelmus Johannes Arnoldus Arntz
+Gift,
+4 February 1963.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Gift by W.J.A. Arnzt (Nijmegen, 1911-1995) to Radboud University in 1963.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Arntz, Wilhelmus Johannes Arnoldus,
+1911-1995
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Wilhelmus Johannes Arnoldus Arntz</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/60673</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 72, pp. 35-38
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>35-38</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

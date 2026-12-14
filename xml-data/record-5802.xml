@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778174332">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://5802</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 10 W 1</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 10 W 1 KL</cmdp:title>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bc79422-3487-11e6-9286-eb120d634286</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>10 W 1 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Die vier utersten / Gerard van Vliederhoven - pericopes - Meditation on the Passion of Christ - Een nut boek van te werken mitten handen - Vita of St. Eusebius -; Also contains an excerpt (in Dutch) of Hugh of St. Victor's commentary on the Rule of St. Augustine of Hippo (Expositio in regulam sancti Augustini) on ff. 1-3</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This is a devotional manuscript, made in the Netherlands (IJssel region, Diepenveen?) in the middle or third quarter of the 15th century. It contains De vier utersten (The four extremes) by Gerard van Vliederhoven; pericopes; Meditation on the Passion of Christ; Een nut boek van te werken mitten handen (A useful book for working with the hands); Vita of St. Eusebius; an excerpt (in Dutch translation) of Hugh of St. Victor's commentary on the Rule of St. Augustine. The book features two red and blue initials with elegant red and purple penwork (f. 3r).</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 10 W 1</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>003v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Items from the Expositio in regulam sancti Augustini </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Contains an excerpt (in Dutch) of Hugh of St. Victor's commentary on the Rule of St. Augustine of Hippo (Expositio in regulam sancti Augustini). incipit: "[H]ugo van sunte victoer seghet inden boeke dat hij op sunte augustijns regule ghemaect heuet...".</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>002v</cmdp:locusFrom>
+                     <cmdp:locusTo>051r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Die vier utersten</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Contains a Dutch translation of Gerard van Vliederhoven's Cordiale de quattuor novissimis. The text is preceded by a table of contents on fol. 2v</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>051r</cmdp:locusFrom>
+                     <cmdp:locusTo>079v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Pericopes for Lent</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translator>Johannes Scutken</cmdp:translator>
+                        <cmdp:uri>http://viaf.org/viaf/290686696</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Contains pericopes for Lent from the Northern Netherlandish translation of the New Testament by Johannes Scutken</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>080r</cmdp:locusFrom>
+                     <cmdp:locusTo>092r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Meditation on the Passion of Christ (Hoe men des auendes dencken mit groten medeliden die passie ons heren ihesu cristi)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-literature">devotional literature</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>092v</cmdp:locusFrom>
+                     <cmdp:locusTo>104v</cmdp:locusTo>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Een nut boek van te werken mitten handen</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translator>Hendrik Mande </cmdp:translator>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#instructional-materials">instructional materials</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Adaption by Hendrik Mande of Ruusbroec's Van den gheesteliken tabernakel (MMDC)</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>105r</cmdp:locusFrom>
+                     <cmdp:locusTo>111r</cmdp:locusTo>
+                     <cmdp:itemOrder>6</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Life of St. Eusebius (Vanden eersamen Eusebio discipel Sunte Jheronimi)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hagiographies">hagiographies</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Dutch translation of Jerome's Vita Eusebii</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>II+111+I</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>111</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>192 mm</cmdp:height>
+                           <cmdp:width>130 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>21-28</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>126 mm</cmdp:height>
+                           <cmdp:width>95 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 21-28 lines each, littera textualis</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>5 hands</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Blue and red initials with red and blue pen-flourishes</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary, restored</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Restored but original fifteenth- or sixteenth-century leather binding over wooden boards, decorated with fillets. Two copper clasps with the hooks missing. On the back board, two chain fittings (one of copper, one of iron) are attached, enabling the book to be fastened to a lectern chain.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1599</cmdp:notAfter>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), c. 1450 or third quarter 15th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Convent of regular canonesses of St Mary and St Agnes, Diepenveen?, IJsselregion</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q14517047</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1450-1475</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1475</cmdp:notAfter>
+                     <cmdp:note>The first flyleaf has a mark of ownership of the Canonesses Regular of SS. Mary and Agnes, Diepenveen, and the manuscript was probably also produced there.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bc79422-3487-11e6-9286-eb120d634286/media/ea065edb-2b69-bd85-c4c4-3ecded20eb82?mode=detail</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314632</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 65 ("De vier utersten. Zommige Evangelien hoe men de passie overdenken zal van Eusebio"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Publicae Daventriensis, I, Daventriae 1832, no. 1722; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 60; Monasticon Batavum 2, p. 54; J. Deschamps, ‘De verspreiding van Johan Scutkens vertaling van het Nieuwe Testament en de Oudtestamentische perikopen’, in: M. J. M. de Haan et al. (ed.), In Navolging: Opstellen voor C. C. de Bruin. Leiden 1975, p. 159-179, at 167; unpublished documentation at Athenaeumbibliotheek, a.o. a description by Thom Mertens; J.A.A.M. Biemans, Middelnederlandse bijbelhandschriften / Codices manuscripti sacrae scripturae Neerlandicae. Verzameling van Middelnederlandse bijbelteksten: Catalogus / Corpus sacrae scripturae Neerlandicae Medii Aevi: Catalogus. Leiden 1984, no. 234; K. Stooker &amp; Th. Verbeij, Collecties op orde. Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden, 2 vols. Leuven 1997, no. 383; Lydia Wierda and Ina Kok, Middeleeuwse handschriften uit het klooster Diepenveen. Catalogus. Deventer 2000, p. 13, no. 5.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

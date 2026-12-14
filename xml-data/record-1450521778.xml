@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776422248">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1450521778</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 77
+Nijmegen, Radboud University copy
+[Vesperal]
+(IV 77)
+Vesperale
+Part 1 (ff. 1-12): (ff. 1r-11v) Calendar. -- Empty: ff. 12rv.
+Part 2 (ff. 13-53): (ff. 13r-27r) Noted ferial psalter for Vespers and Compline. -- (ff. 47r-49r) Asperges me and Vidi aquam for Mass. -- (ff. 49rv) Noted antiphons for a sister's investment and profession. -- (ff. 50r-52r) A list of versicles. -- (ff. 52v-53r) Noted antiphon Ave sanctissima Maria.
+Part 3 (ff. 54-111): (ff. 54r-111v) Collectary for Vespers.
+Part 4 (ff. 112-184): (ff. 112r-146r) Noted hymnal for Vespers and Compline. -- (ff. 146r-175v) Processional, expanded with various chants and two Litanies of the Saints. -- (ff. 176r-178r) Rituals for a sister's investment and profession. -- (ff. 178r-184v) Antiphons for Vespers of the Vigil of the Dead and additional unfinished chants and texts, among which a Benedicamus tonary. -- Empty: ff. 185r-186v.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 77</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/80452/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 77</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Liturgical composite manuscript, containing a vesperal, consisting of four production units written by the same scribe: a calendar; a noted ferial psalter for Vespers and Compline, expanded with some other prayers and antiphons; a collectary for Vespers; and a noted hymnal for Vespers and Compline and a processional, and some other texts.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is a paper manuscript with liturgical material (Vesperal), consisting of four codicological units (1: ff. 1-12; 2: ff. 13-53; 3: ff. 54-111; 4: ff. 112-184). The four parts are written by the same scribe. The style of the illumination matches that of the Brethren of the Common Life in 's-Hertogenbosch. The manuscript can be dated at ca. 1522-1523, based on watermarks. The date 1527 is written within an initial, but the watermark research suggests that the manuscript was made a few years earlier. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Part 1 (ff. 1-12): (ff. 1r-11v) Calendar. -- Empty: ff. 12rv.
+Part 2 (ff. 13-53): (ff. 13r-27r) Noted ferial psalter for Vespers and Compline. -- (ff. 47r-49r) Asperges me and Vidi aquam for Mass. -- (ff. 49rv) Noted antiphons for a sister's investment and profession. -- (ff. 50r-52r) A list of versicles. -- (ff. 52v-53r) Noted antiphon Ave sanctissima Maria.
+Part 3 (ff. 54-111): (ff. 54r-111v) Collectary for Vespers.
+Part 4 (ff. 112-184): (ff. 112r-146r) Noted hymnal for Vespers and Compline. -- (ff. 146r-175v) Processional, expanded with various chants and two Litanies of the Saints. -- (ff. 176r-178r) Rituals for a sister's investment and profession. -- (ff. 178r-184v) Antiphons for Vespers of the Vigil of the Dead and additional unfinished chants and texts, among which a Benedicamus tonary. -- Empty: ff. 185r-186v.
+[Vesperal]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>011v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 77
+Nijmegen, Radboud University copy
+[Vesperal]
+(IV 77)
+Vesperale
+Part 1 (ff. 1-12): (ff. 1r-11v) Calendar. -- Empty: ff. 12rv.
+Part 2 (ff. 13-53): (ff. 13r-27r) Noted ferial psalter for Vespers and Compline. -- (ff. 47r-49r) Asperges me and Vidi aquam for Mass. -- (ff. 49rv) Noted antiphons for a sister's investment and profession. -- (ff. 50r-52r) A list of versicles. -- (ff. 52v-53r) Noted antiphon Ave sanctissima Maria.
+Part 3 (ff. 54-111): (ff. 54r-111v) Collectary for Vespers.
+Part 4 (ff. 112-184): (ff. 112r-146r) Noted hymnal for Vespers and Compline. -- (ff. 146r-175v) Processional, expanded with various chants and two Litanies of the Saints. -- (ff. 176r-178r) Rituals for a sister's investment and profession. -- (ff. 178r-184v) Antiphons for Vespers of the Vigil of the Dead and additional unfinished chants and texts, among which a Benedicamus tonary. -- Empty: ff. 185r-186v.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Calendar</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Cappeval, Johanna
+1596-1660
+annotator
+Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Psalters
+fast
+Vespers (Music)
+fast
+Hymns
+fast
+Processionals (Liturgical Books)
+(OCoLC)fst 01078060
+fast
+Rites and ceremonies
+fast
+manuscripts (documents)
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+psalms.
+aat
+psalters (books)
+aat
+hymns.
+aat
+processionals.
+aat
+Processionals (Service books)
+fast
+Hymns
+fast
+Hymnals
+fast
+Manuscripts
+fast
+Vespers (Music)
+fast
+Psalters
+fast
+Psalters.
+lcgft
+Processionals (Service books)
+lcgft
+Psautiers.
+rvmgf
+Processionnaux.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#calendar">calendar</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Part 1 (ff. 1-12): (ff. 1r-11v) Calendar. -- Empty: ff. 12rv.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>013r</cmdp:locusFrom>
+                     <cmdp:locusTo>053r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>A noted ferial psalter for Vespers and Compline, expanded with some other prayers and antiphons.</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 2 (ff. 13-53): (ff. 13r-27r) Noted ferial psalter for Vespers and Compline. -- (ff. 47r-49r) Asperges me and Vidi aquam for Mass. -- (ff. 49rv) Noted antiphons for a sister's investment and profession. -- (ff. 50r-52r) A list of versicles. -- (ff. 52v-53r) Noted antiphon Ave sanctissima Maria. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>054r</cmdp:locusFrom>
+                     <cmdp:locusTo>111v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Collectary for Vespers</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 3 (ff. 54-111): (ff. 54r-111v) Collectary for Vespers.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>112r</cmdp:locusFrom>
+                     <cmdp:locusTo>186v</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>A noted hymnal for Vespers and Compline and a processional, and some other texts.
+</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hymns">hymns</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Part 4 (ff. 112-184): (ff. 112r-146r) Noted hymnal for Vespers and Compline. -- (ff. 146r-175v) Processional, expanded with various chants and two Litanies of the Saints. -- (ff. 176r-178r) Rituals for a sister's investment and profession. -- (ff. 178r-184v) Antiphons for Vespers of the Vigil of the Dead and additional unfinished chants and texts, among which a Benedicamus tonary. -- Empty: ff. 185r-186v</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 77, ff. 1-12</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (186 leaves) :
+170 x 121 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>12</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (186 leaves) :
+170 x 121 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>170 mm</cmdp:height>
+                           <cmdp:width>121 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis (1 hand)
+HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+Cappeval, Johanna
+1596-1660
+annotator
+Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>The whole manuscript is written by the same scribe. </cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters ;
+HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Pen-flourished initials in blue and red; red and blue initials; red names and rubrics </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 77, ff. 13-53</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>40</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>170 mm</cmdp:height>
+                           <cmdp:width>121 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Pen-flourished initials in blue and red; blue and red initials; black decorated initials. The style of the decoration matches with that of the Brethren of the Common Life in 's-Hertogenbosch.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 77, ff. 54-111</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>57</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>170 mm</cmdp:height>
+                           <cmdp:width>121 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Pen-flourished and decorated initials in blue and red and in red and purple; red and blue initials; rubrics</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 77, ff. 112-184</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>72</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>170 mm</cmdp:height>
+                           <cmdp:width>121 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20 (on a page without music notation)</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Pen-flourished initials in blue and red; red and blue initials; rubrics. The style of the decoration matches that of the Brethren of the Common Life in 's-Hertogenbosch.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>cadel letters</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A later binding: vellum over paste-paper boards. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1522 - 1527
+[S.l.] ('s-Hertogenbosch, Brethren of the Common Life?),
+[ca. 1522-1527]
+HsLocalisation = Based on the style of the illumination, the illumination of the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.
+HsBinding = Later binding, vellum over paste-paper boards.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = pen-flourished initials, ink-drawn initials (very simple), pen-flourished cadel letters. The style of illumination points to the Brethren of the Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 96-97.
+HsMarginalia = Revisions by Sister Johanna Cappeval on f. 90r: two corrections to the collect for the feast of St. Anne (26 July). Addition on f. 183v by the hand that we attribute to Sister Anna Hovelmans: a versicle and collect against the plague. Also some other additions: f. 53v covered with a piece of paper with handwritten (in a humanistic hand) collects for the feasts of St. Catherine (25 November) and St. Barbara (4 December); piece of paper on f. 184v with noted antiphon Ave preclara matrona pasted in across the original text. Notes on ff. 13r-16r, identifying the psalm tones.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>'s-Hertogenbosch, Brethren of the Common Life?</cmdp:origPlace>
+                     <cmdp:origDate>1522-1527</cmdp:origDate>
+                     <cmdp:notBefore>1512</cmdp:notBefore>
+                     <cmdp:notAfter>1527</cmdp:notAfter>
+                     <cmdp:note>Based on the style of the illumination, the manuscript could be located at the Brethren of the Common Life in 's-Hertogenbosch. The year "1527" as date is written in an initial. Based on the watermarks, the manuscript is dated 1522-1523.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Cappeval, Johanna
+1596-1660
+annotator
+Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/80452</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 441
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 96-97
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>441</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>96-97</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

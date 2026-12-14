@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776956039">2026-04-23</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://6489</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 111 E 3</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 111 E 3 KL</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/932626a6-e489-df0e-cb29-ba69cdb487af</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>111 E 3 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This is a paper manuscript made in 1418 in Deventer, Netherlands, with the medical text (in Latin) Lilium medicinae by Bernard de Gordon. The book was given to the Heer Florenshuis in Deventer by a Magister Bernardus, who has been identified as Bernardus Spra, city doctor in Deventer from 1412-1427, died in 1449.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 111 E 3</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>214v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Lilium medicinae</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/w/Item:Q283760</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Bernard de Gordon</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/226497544</cmdp:uri>
+                        <cmdp:uri>https://data.biblissima.fr/w/Item:Q283760</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification/>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#medicine">medicine</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>213r</cmdp:locusFrom>
+                        <cmdp:locusTo>213r</cmdp:locusTo>
+                        <cmdp:colText xml:lang="en">Explicit lilium medicin[… truncated] a magistro Bernardo [… truncated] nio deo gracias Complet[… truncated] domini mccccxviij xxv mo[… truncated]</cmdp:colText>
+                     </cmdp:Colophon>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Binding fragments in the front and back of the book: parchment leaves with liturgical chant in square notation on four lines.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>III+214+I, twee perkamenten schutbladen </cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>214</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>295 mm</cmdp:height>
+                           <cmdp:width>210 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>41-46</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>230 mm</cmdp:height>
+                           <cmdp:width>150 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 41-46 lines each, littera cursiva</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>cursiva libraria, 1 hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Red initials, Lombard capitals </cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Medieval, contemporary binding. Fifteenth-century brown calfskin binding from the Heer Florenshuis, decorated with lozenge-shaped fillets in blind tooling. Two copper clasps, with the catch plates missing.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:date>15th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+Deventer, 1418</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Deventer, IJssel region (Zwolle-Zutphen)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q26296883</cmdp:placeUri>
+                     <cmdp:origDate>1418-1438</cmdp:origDate>
+                     <cmdp:notBefore>1418</cmdp:notBefore>
+                     <cmdp:notAfter>1438</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to a note on the flyleaf, the manuscript was owned by the Brethren of the Common Life of SS. Mary, Gregory and Jerome (Meester Florenshuis/Fraterhuis), Deventer and bequeathed to them by 'master Bernardus the physician', who has been identified by Gumbert as doctor Bernardus Spra (see CMD-NL 2, p. 267)</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:persName>Bernardus Spra</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/932626a6-e489-df0e-cb29-ba69cdb487af</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 60 ("Bernardi liber Medicinalis"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Publicae Daventriensis, I, Daventriae 1832, no. 1787; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 108; J.C. van Slee, ‘Geschiedenis der Athenaeum-bibliotheek te Deventer’, in: Tijdschrift voor boek- en bibliotheekwezen, 5 (1907), p. 145-170, at 150; M.E. Kronenberg, 'De bibliotheek van het Heer-Florenshuis te Deventer', in: Nederlands Archief voor Kerkgeschiedenis, Nieuwe Serie, 9 (1912), p. 150-164 and 252-300, at 256; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek; A.C.F. Koch, 'De collecties van de Athenaeumbibliotheek in historisch perspectief', in: J.C. Bedaux e.a., Stads- of Athenaeumbibliotheek Deventer 1560-1985. Deventer, 1985, p. 30-95, at 35; G.I. Lieftinck, Manuscrits datés conservés dans les Pays-Bas. I: Les manuscrits d'origine étrangère (816-c.1550). Leiden 1964 = CMD-NL 1, no. 29, pl. 165; J.P. Gumbert, Manuscrits datés conservés dans les Pays-Bas. II: Les manuscrits d'origine néerlandaise (XIVe-XVIe siècles) et supplément au tome premier. Leiden 1988 = CMD-NL 2, p. 267; Anton G. Weiler, Volgens de norm van de vroege kerk. De geschiedenis van de huizen van de broeders van het Gemene leven in Nederland. Nijmegen 1997, p. 202</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

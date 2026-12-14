@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778173835">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://9706</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 11 J 3</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 11 J 3 KL</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I. van Renswoude </cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/4002a3a3-6185-469f-0e2b-cc9bda59b4c9</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>11 J 3 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>2</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Incomplete, In this ms., the text of Aegidius of Paris often takes the form of a marginal gloss. The ms. also contains glosses that were added later</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, written in the first half or around the middle of the 13th century, contains a copy of the Aurora, a Latin verse commentary on the Bible by Petrus Riga (d.1209). In the margin glosses have been added that have been recognized as the text of Aegidius of Paris. The manuscript also contains glosses that were added later. It features pen-flourished initials in red and blue.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 11 J 3</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>187v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Aurora</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Petrus Riga</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/286485285</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Aegidius of Paris</cmdp:author>
+                        <cmdp:uri>https://viaf.org/en/viaf/37271864</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>text/glosses in the margin</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#commentaries">commentaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Aurora is a commentary on the Bible in verse, with allegorical interpretation. The redaction of Aegidius of Paris is added in the shape of marginal glosses. This copy contains the books Genesis, Exodus, Leviticus, Numeri, Deuteronomium, Joshua, Judges, I-IV Kings (I-II Samuel and I-II Kings), Thobit, Esther, Judith, Daniel, Maccabees, Evangelica Historia (Gospels), Recapitulationes (a summary of the Old Testament), Acta Apostolorum (Acts), Cantica Canticorum (Song of Songs), Job. It is incomplete. The text of Aegidius of Paris (who completed the incomplete text of Petrus Riga after his death in 1209) often takes the form of a marginal gloss. The manuscript also contains glosses that were added later. inc.: "Prologus illius qui hunc librum correxit que suppleciones de suo apposuit..."</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Later glosses and several notes: on fol. 1r: "[P]oetae" and "[G]uistiani"; on fol. 187r: "Iste liber pertinet f[onleesbaar]" and probatio pennae; on fol. 187v: "Petrus Iosselin" and probatio pennae.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:collation>II+187</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>187</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>c. 215 mm</cmdp:height>
+                           <cmdp:width>c. 130 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>50</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>155-170 mm</cmdp:height>
+                           <cmdp:width>60 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, c. 50 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Pen-flourished initials with blue and red penwork, border decoration</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval pigskin binding with stamped decoration and two copper clasps, one of which lacks its catch plate.</cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval </cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Northern France
+Northern France, first half or mid 13th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Northern France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q14201393</cmdp:placeUri>
+                     <cmdp:origDate>first half or mid 13th century</cmdp:origDate>
+                     <cmdp:notBefore>1200</cmdp:notBefore>
+                     <cmdp:notAfter>1260</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:note>Petrus Josselin, whose name is noted at the back, may have been a former owner.</cmdp:note>
+                  <cmdp:PersName>
+                     <cmdp:persName>Petrus Josselin</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Date and way of acquisition unknown, but the ms. is mentioned in the catalogue of 1761</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Date and way of acquisition unknown, but the manuscript is mentioned in the catalogue of 1761.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/4002a3a3-6185-469f-0e2b-cc9bda59b4c9/media/3ff0ad10-d05c-8058-66ee-3afcfa4e6296</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314617</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 62 ("P de Riga Aurora"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I, Daventriae 1832, no. 1708; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 2; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek; H.C.M. van der Krabben, La bible de Macé de la Charité, Leiden 1964 (Dissertation Leiden), stelling 6</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

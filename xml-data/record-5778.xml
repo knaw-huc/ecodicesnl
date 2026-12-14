@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776940587">2026-04-23</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://5778</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 683 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 683 hs</cmdp:title>
+            <cmdp:creator>E. Joppe, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_683_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 683 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Gospel harmony. The text is based on the gospel translation by Johannes Scutken. It starts about halfway and is followed by a Lament of Mary, texts on the Ten Commandments, and some other short treatises</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This small devotional manuscript was produced in the mid-fifteenth century in the north-eastern Netherlands (Salland, Twente, Guelders, or Cleves). It is incomplete and now comprises a Gospel harmony, a Life of Christ, and sermons on the Ten Commandments in Middle Dutch. The Gospel harmony is based on the translation by Johannes Scutken and is followed by a Lament of Mary, further texts on the Ten Commandments, and several shorter devotional treatises and sermons. The manuscript is decorated with pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 683 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>159v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Gospel harmony, Lament of Mary, Life of Christ and Sermons on the Ten Commandments</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hagiographies">hagiographies</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The first half of the Life of Christ is missing. The gospel harmony is based on a translation of the New Testament by Johannes Scutken. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Incomplete: beginning and end of the manuscript are missing. Some water damage.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>159</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>390 mm</cmdp:height>
+                           <cmdp:width>287 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>c. 265 mm</cmdp:height>
+                           <cmdp:width>c. 178 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 20 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Penwork initials with pen-flourishes (ff. 14v, 23v, 30v, 51r, 63v, etc.)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding, 20th-century half leather (1984)</cmdp:bindingDescription>
+                     <cmdp:date>post-medieval, 20th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Northern Netherlands
+North-eastern Netherlands, 15th century</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Northern Netherlands, Eastern part</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q27996474</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1425-1475</cmdp:origDate>
+                     <cmdp:notBefore>1425</cmdp:notBefore>
+                     <cmdp:notAfter>1475</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Presented by T.R. Dijkstra (1820-1862)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Presented by T.R. Dijkstra (1820-1862).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Presented by T.R. Dijkstra (1820-1862)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Tiede Roelof Dijkstra</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q19230452</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315802</cmdp:onlineResource>
+                  <cmdp:note>Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, 92-93; Cat. Verwijs 1881, p. 1882; J.M.M. Hermans, K. van der Hoek and L.S. Wierda, Gebeden- en getijdenboeken en andere devote handschriften in de Provinciale Bibliotheek van Friesland. Exhibition catalogue Provinciale Bibliotheek van Friesland. Leeuwarden 1987, no. 2; J.A.A.M. Biemans, Middelnederlandse Bijbelhandschriften. Leiden 1984, no. 214; Illuminated manuscripts in Dutch collections: preliminary precursor. 3 vols., The Hague 1989-1993, vol. 1 (1989), p. 36</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

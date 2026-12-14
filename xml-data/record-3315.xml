@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778174632">2026-05-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://3315</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 10 W 7</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 10 W 7 KL</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bc747e2-3487-11e6-91df-871ab076f12e</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>10 W 7 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Spieghel der volcomenheit / Hendrik Herp - Reden der Unterweisung / Master Eckhart U; ff. 4-5r contain a table of contents</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This paper manuscript from the 15th century (c. 1465-1485) contains religious and mystic texts: Spieghel der volcomenheit (Mirror of Perfection) by Hendrik Herp; and a Dutch translation of the German text Reden der Unterweisung (Discourses on Instruction) by Master Eckhart. These texts are preceded by a table of contents on ff. 4r-5r. The manuscript features pen-flourished initials. Based on their style the manuscript's making has been placed in the IJssel region (Zwolle-Zutphen), Netherlands.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 10 W 7</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>004r</cmdp:locusFrom>
+                     <cmdp:locusTo>005r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Table of contents</cmdp:title>
+                     </cmdp:Title>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>005v</cmdp:locusFrom>
+                     <cmdp:locusTo>134v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Spiegel der Volcomenheit</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Hendrik Herp</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/64255011</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#instructional-materials">instructional materials</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>135r</cmdp:locusFrom>
+                     <cmdp:locusTo>159v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Reden der Unterweisung (in Dutch translation) </cmdp:title>
+                        <cmdp:altTitle>Erfurter Reden</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Meister Eckhart </cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/88809752</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>In Dutch translation</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#instructional-materials">instructional materials</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>A Dutch translation/adaptation of Meister Eckhart's Reden der Unterweisung. Chs. 2 and 8 are missing, some chapters are abridged or conflated, and a new chapter 18 ("Van geduldiger gelatenheid") has been added.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Contains binding fragments: 10th (?) and 13th century, liturgical.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>162 folia, 3 of which are flyleaves at the front and 3 at the back. </cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>162</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>216 </cmdp:height>
+                           <cmdp:width>144</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24-33</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>146</cmdp:height>
+                           <cmdp:width>92</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, c. 29 and 24-33 lines, littera hybrida</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>2 hands</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initial</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Pen-flourished initial at the opening of the first text and an openwork initial at the opening of the second text. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>006</cmdp:locus>
+                           <cmdp:from>006</cmdp:from>
+                           <cmdp:to>006</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>other</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>136r</cmdp:locus>
+                           <cmdp:from>136r</cmdp:from>
+                           <cmdp:to>136r</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Fifteenth-century brown calfskin binding over wooden boards. The front and back boards bear the same pattern of fillet lines and rosettes. Triple fillet lines form a rectangle, within which a similarly executed lozenge pattern. Each lozenge or compartment filled with a rosette (six-petalled floral motif; cf. M. E. Kronenberg, Catalogus van de incunabelen in de Athenaeum-bibliotheek te Deventer, Deventer 1917, pp. xvi–xix, esp. p. xviii, pl. I, no. d). In the smallest triangular spaces and on the outside of the rectangle near the corners are very small fleurs-de-lys. On the front board, the title “Spigel der volkomenheit” written in a contemporary hand. Two copper clasps; the leather catch plates have been cut off; no chased decoration. On the back board, a chain fitting present at the lower right, missing at the upper right. Spine intact with four raised bands; very fine decoration of small diagonal notches stacked above one another along the bands. Between the first and second bands from the top, a yellow label no. 1728 (with three yellowed labels concealed beneath it); at the bottom, label no. 10 W 7.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:date>15th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), c. 1465-1485</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJssel region</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1465-1485</cmdp:origDate>
+                     <cmdp:notBefore>1465</cmdp:notBefore>
+                     <cmdp:notAfter>1485</cmdp:notAfter>
+                     <cmdp:note>Place of origin based on decoration. Dating based on paper watermarks and, indirectly, also on an ownership note: Jonfer van Steenbergen, identified as Fenne van Steenbergen, became a widow in 1486.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to a note on f. 2r, the ms. was donated to the Canonesses Regular of SS. Mary and Agnes, Diepenveen, by 'Jonfer' van Steenberge, widow of Jan van S[teenberge]</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2905573</cmdp:provenanceUri>
+                  <cmdp:note>Note on flyleaf at the front, fol. 2: "Dit boeck heft gegeven jonfer van Steenbergen, seligen Johans van S[teenbergens] weduwe". Another hand added: "den susteren toe Dyepenveen ende behoert in die liberie int gemeen". Note on fol. 135r (visible with UV-light): "Dit boeck hoert toe Steven dye boess". - Note on flyleaf at the back, fol. 162v: "Adriana Deelen".</cmdp:note>
+                  <cmdp:PersName>
+                     <cmdp:persName>Joncfrouw Van Steenberge</cmdp:persName>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Jan van Steenberge</cmdp:persName>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>Adriana Deelen </cmdp:persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the closure of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bc747e2-3487-11e6-91df-871ab076f12e/media/afb5b93e-cc05-c0bb-5eac-8a4ae8a81cb4</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314761</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 66 ("Spiegel der volkomenheid"); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Publicae Daventriensis, I. Daventriae 1832, no. 1728; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 57; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek; J.C. van Slee, 'Geschiedenis der Athenaeum-bibliotheek te Deventer' in: Tijdschrift voor boek- en bibliotheekwezen, 5:3 (1907), p. 145-170, at 154; J. Quint, Meister Eckhart, Die deutschen und lateinischen Werke. Stuttgart 1963, book V, p. 139-140; R.A. Ubbink, De receptie van Meister Eckhart in de Nederlanden gedurende de middeleeuwen: een studie op basis van middelnederlandse handschriften. [Amsterdam] 1978, p. 165-167; K. Stooker &amp; Th. Verbeij, Collecties op orde. Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden, 2 vols. Leuven 1997, no. 382; Lydia Wierda and Ina Kok, Middeleeuwse handschriften uit het klooster Diepenveen. Catalogus. Deventer 2000, p. 26, no. 12; Suzan Folkerts, 'People, Passion, and Prayer. Religious Connectivity in the Hanseatic City of Deventer’, in: Suzan Folkerts (red.), Religious Connectivity in Urban Communities. Reading, Worshipping, and Connecting through the Continuum of Sacred and Secular (1400-1550).Turnhout 2021, 262-276, at 270; Cora Zwart, Religious Book Owners and Their Networks. Lay Religious Practices and Social Connectivity in the Urbanized Low Countries (c.1370-c.1550). [Groningen] 2024 (Proefschrift Rijksuniversiteit Groningen), p. 137-138, 289, 359.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

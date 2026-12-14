@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1774610530">2026-03-27</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1349599884</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 79
+Nijmegen, Radboud University copy
+[City rights Deventer, loan rights Valckenburg, land and dike rights Salland, dike rights Mastenbroek and land rights of Gelre and Drenthe]
+(Hs 79)
+Stadsrecht Deventer, leenrecht Valckenburg, land- en dijkrecht Salland, dijkrecht Mastenbroek en landrechten van Gelre en Drenthe
+(ff. 1r-72r) City rights of Deventer. -- (ff. 72r-110r) Loan rights of Valckenburg. -- (ff. 111r-154v) Land rights of Salland. -- (f. 155r) Register on the land rights of Salland. -- (ff. 156r-185v) Dike rights of Salland. -- (ff. 187r-206v) Dike rights of Mastenbroek. -- (ff. 206v-207v) Register on the dike rights of Mastenbroek. -- (ff. 208r-244v) Land rights of Drenthe. -- (ff. 246r-291r) Land rights of Gelre. -- (ff. 291v-292r) Register on the land rights of Drenthe. -- (ff. 292v-293r) Register on the land rights of Gelre. Empty: ff. 1v, 110v, 111v, 155v, 156v, 186rv, 208v, 245rv, 293v (pen proofs).
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 79</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/55630/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 79</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper manuscript contains city and land rights of multiple cities and regions in the Netherlands: City rights Deventer, loan rights Valckenburg, land and dike rights Salland, dike rights Mastenbroek and land rights of Gelre and Drenthe. The manuscript is made in Overijssel, based on the contents of the manuscript and an added entry on f. 154v. The date 1586 is mentioned in the inscription on f. 1r. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; a few texts in Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:otherLang>Latin</cmdp:otherLang>
+                     <cmdp:note>Dutch; a few texts in Latin.</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-72r) City rights of Deventer. -- (ff. 72r-110r) Loan rights of Valckenburg. -- (ff. 111r-154v) Land rights of Salland. -- (f. 155r) Register on the land rights of Salland. -- (ff. 156r-185v) Dike rights of Salland. -- (ff. 187r-206v) Dike rights of Mastenbroek. -- (ff. 206v-207v) Register on the dike rights of Mastenbroek. -- (ff. 208r-244v) Land rights of Drenthe. -- (ff. 246r-291r) Land rights of Gelre. -- (ff. 291v-292r) Register on the land rights of Drenthe. -- (ff. 292v-293r) Register on the land rights of Gelre. Empty: ff. 1v, 110v, 111v, 155v, 156v, 186rv, 208v, 245rv, 293v (pen proofs).
+[City rights Deventer, loan rights Valckenburg, land and dike rights Salland, dike rights Mastenbroek and land rights of Gelre and Drenthe]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>072r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 79
+Nijmegen, Radboud University copy
+[City rights Deventer, loan rights Valckenburg, land and dike rights Salland, dike rights Mastenbroek and land rights of Gelre and Drenthe]
+(Hs 79)
+Stadsrecht Deventer, leenrecht Valckenburg, land- en dijkrecht Salland, dijkrecht Mastenbroek en landrechten van Gelre en Drenthe
+(ff. 1r-72r) City rights of Deventer. -- (ff. 72r-110r) Loan rights of Valckenburg. -- (ff. 111r-154v) Land rights of Salland. -- (f. 155r) Register on the land rights of Salland. -- (ff. 156r-185v) Dike rights of Salland. -- (ff. 187r-206v) Dike rights of Mastenbroek. -- (ff. 206v-207v) Register on the dike rights of Mastenbroek. -- (ff. 208r-244v) Land rights of Drenthe. -- (ff. 246r-291r) Land rights of Gelre. -- (ff. 291v-292r) Register on the land rights of Drenthe. -- (ff. 292v-293r) Register on the land rights of Gelre. Empty: ff. 1v, 110v, 111v, 155v, 156v, 186rv, 208v, 245rv, 293v (pen proofs).
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>City rights of Deventer</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Smeta, Reina Jacobi,
+active approximately 1590
+annotator
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>laws (legal concept)
+aat
+rights (legal concept)
+aat
+Manuscripts, Medieval
+fast
+Civil rights
+fast
+Law
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Legal instruments
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Added entry on f. 154v, dated 15 July 1590 and located in Zwolle: "Gescreven wth het reiseboeck der stad Campen. Bij mij Reine Jacobi Smeta (?) Campensem.".
+HsDate = 1586, based on the inscription on f. 1r.
+HsBinding = Late 17th-century binding, half red roan, marbled paper of paste-paper boards, spine label reading "187", blue sprinkled edges. Watermark in the paste-downs dated ca. 1680 (cf. Churchill nr. 316).
+HsWatermark = cross on eagle's breast (cf. Briquet 1357-1377).
+HsLanguage = Dutch; a few texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 79, pp. 38-41.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>072r</cmdp:locusFrom>
+                     <cmdp:locusTo>110r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Loan rights of Valckenburg</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>111r</cmdp:locusFrom>
+                     <cmdp:locusTo>154v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Land rights of Salland</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>154v</cmdp:locusFrom>
+                        <cmdp:locusTo>154v</cmdp:locusTo>
+                        <cmdp:colText>"Gescreven wth het reiseboeck der stad Campen. Bij mij Reine Jacobi Smeta (?) Campensem."</cmdp:colText>
+                        <cmdp:Person>
+                           <cmdp:name>Reina Jacobi Smeta</cmdp:name>
+                           <cmdp:personType>Scribe</cmdp:personType>
+                           <cmdp:personStatus>Named in manuscript</cmdp:personStatus>
+                        </cmdp:Person>
+                     </cmdp:Colophon>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>155r</cmdp:locusFrom>
+                     <cmdp:locusTo>155r</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Register on the land rights of Salland</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>156r</cmdp:locusFrom>
+                     <cmdp:locusTo>185v</cmdp:locusTo>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Dike rights of Salland</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>187r</cmdp:locusFrom>
+                     <cmdp:locusTo>206v</cmdp:locusTo>
+                     <cmdp:itemOrder>6</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Dike rights of Mastenbroek</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>206v</cmdp:locusFrom>
+                     <cmdp:locusTo>207v</cmdp:locusTo>
+                     <cmdp:itemOrder>7</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Register on the dike rights of Mastenbroek</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>208r</cmdp:locusFrom>
+                     <cmdp:locusTo>244v</cmdp:locusTo>
+                     <cmdp:itemOrder>8</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Land rights of Drenthe</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>246r</cmdp:locusFrom>
+                     <cmdp:locusTo>291r</cmdp:locusTo>
+                     <cmdp:itemOrder>9</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Land rights of Gelre</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>292v</cmdp:locusFrom>
+                     <cmdp:locusTo>293r</cmdp:locusTo>
+                     <cmdp:itemOrder>10</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Register on the land rights of Drenthe</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#landrecht">landrecht</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>A loose leaf with notes between ff. 166/167 and between ff. 244/245.</cmdp:accMat>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has a watermark: cross on eagle's breast (cf. Briquet 1357-1377). </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>293</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>287 mm</cmdp:height>
+                           <cmdp:width>192 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, mostly written in a 16th-century gothic cursiva, additions in another hand, Latin parts in humanistic cursiva
+HsLocalisation = Added entry on f. 154v, dated 15 July 1590 and located in Zwolle: "Gescreven wth het reiseboeck der stad Campen. Bij mij Reine Jacobi Smeta (?) Campensem.".
+HsDate = 1586, based on the inscription on f. 1r.
+HsBinding = Late 17th-century binding, half red roan, marbled paper of paste-paper boards, spine label reading "187", blue sprinkled edges. Watermark in the paste-downs dated ca. 1680 (cf. Churchill nr. 316).
+HsWatermark = cross on eagle's breast (cf. Briquet 1357-1377).
+HsLanguage = Dutch; a few texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 79, pp. 38-41.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+Smeta, Reina Jacobi,
+active approximately 1590
+annotator
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Mostly written in a 16th-century gothic cursiva, with additions in another hand. </cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiv humanistic script</cmdp:script>
+                        <cmdp:handNote>Latin parts are in an humanistic cursiva.</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Added entry on f. 154v, dated 15 July 1590 and located in Zwolle: "Gescreven wth het reiseboeck der stad Campen. Bij mij Reine Jacobi Smeta (?) Campensem.".
+HsDate = 1586, based on the inscription on f. 1r.
+HsBinding = Late 17th-century binding, half red roan, marbled paper of paste-paper boards, spine label reading "187", blue sprinkled edges. Watermark in the paste-downs dated ca. 1680 (cf. Churchill nr. 316).
+HsWatermark = cross on eagle's breast (cf. Briquet 1357-1377).
+HsLanguage = Dutch; a few texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 79, pp. 38-41.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A late 17th-century binding: half red roan, marbled paper paste-paper boards. The spine label reads "187", and the book block has blue sprinkled edges. </cmdp:bindingDescription>
+                     <cmdp:notBefore>1670</cmdp:notBefore>
+                     <cmdp:notAfter>1699</cmdp:notAfter>
+                     <cmdp:date>Late 17th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1586 -     
+[Overijssel],
+1586.
+HsLocalisation = Added entry on f. 154v, dated 15 July 1590 and located in Zwolle: "Gescreven wth het reiseboeck der stad Campen. Bij mij Reine Jacobi Smeta (?) Campensem.".
+HsDate = 1586, based on the inscription on f. 1r.
+HsBinding = Late 17th-century binding, half red roan, marbled paper of paste-paper boards, spine label reading "187", blue sprinkled edges. Watermark in the paste-downs dated ca. 1680 (cf. Churchill nr. 316).
+HsWatermark = cross on eagle's breast (cf. Briquet 1357-1377).
+HsLanguage = Dutch; a few texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 79, pp. 38-41.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Overijssel</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q13189044</cmdp:placeUri>
+                     <cmdp:origDate>1586</cmdp:origDate>
+                     <cmdp:note>The date is based on the inscription on f. 1r. "Wth broederlicke leiffte und affectie hefft dit boeck gescreven omme seiner i/ ... bij tho gedencken ... (name made illegible by ink) Ao 1586 in Martio, ex finiuit c.../anno in mense septembri."</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Inscription (f. 1r): "Wth broederlicke leiffte und affectie hefft dit boeck gescreven omme seiner i/ ... bij tho gedencken ... (name made illegible by ink) Ao 1586 in Martio, ex finiuit c.../anno in mense septembri.".
+Inscription (f. 2r): "Bulsheimb. Rhurde de 20 Junii 1640".
+Loose leaf with notes between ff. 166/167 and between ff. 244/245.
+Smeta, Reina Jacobi,
+active approximately 1590
+annotator
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Smeta, Reina Jacobi,
+active approximately 1590
+annotator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Inscription (f. 2r): "Bulsheimb. Rhurde de 20 Junii 1640".  
+</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Source of acquisition unknown.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>The source of acquisition is unknown.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Smeta, Reina Jacobi,
+active approximately 1590
+annotator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/55630</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 79, pp. 38-41
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 79, pp. 38-41; also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

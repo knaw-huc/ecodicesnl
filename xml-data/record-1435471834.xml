@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776347676">2026-04-16</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1435471834</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 525
+Nijmegen, Radboud University copy
+[Antiphonary]
+(Hs 525)
+Antifonarium
+Antiphonarium
+Antiphonary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 525</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/88646/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 525</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Antiphonary: large choir book of antiphons and responsories from the octave of Easter to the end of the church year.
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is a large choir book with antiphons and responsories from the octave of Easter to the end of the church year. It is unknown where the manuscript was made and also date of the manuscript is unsure: probably (late) fifteenth or (early) sixteenth century. The parchment manuscript has been damaged: leaves are (partly) torn and cut out. A letter attached to the recto side of the first free endpaper describes that there were larger initials and full-page miniatures present in the manuscript, but they were cut out. Only two smaller painted initials remain.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>[Antiphonary]
+</cmdp:verhuisdoos_item>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 525
+Nijmegen, Radboud University copy
+[Antiphonary]
+(Hs 525)
+Antifonarium
+Antiphonarium
+Antiphonary (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Antiphonary</cmdp:title>
+                        <cmdp:altTitle xml:lang="none">Antifonarium</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Janszen, Emile,
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Antiphonaries
+fast
+Antiphonaries
+fast
+manuscripts (documents)
+aat
+antiphonaries.
+aat
+Manuscripts
+fast
+Antiphonaries (Service books)
+fast
+Antiphonaries (Service books)
+lcgft
+Antiphonaires.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#antiphonaries">antiphonaries</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Antiphonary: large choir book of antiphons and responsories from the octave of Easter to the end of the church year.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>With two maculatures (manuscript fragments), separately stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, pages and parts of pages with miniatures and larger initials were originally part of this manuscript but are now missing.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>parchment with modern paper endpapers
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                        <cmdp:note>Parchment with modern paper endpapers.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume :
+390 x 280 mm
+writing area: four-line staves with text lines on 290 x 180 mm
+</cmdp:verhuisdoos_measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume :
+390 x 280 mm
+writing area: four-line staves with text lines on 290 x 180 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>390 mm</cmdp:height>
+                           <cmdp:width>280 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>290 mm</cmdp:height>
+                           <cmdp:width>180 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis
+HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+Janszen, Emile,
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Square notation</cmdp:musicNotation>
+                     <cmdp:note>square notation on four lines</cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished and decorated initials, cadel letters ;
+HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Three painted initials remain, with red, blue, white, green, yellow and pink; black decorated initials with red accents; red and blue initials; rubrics.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A modern (late 20th-century?) binding: half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1970</cmdp:notBefore>
+                     <cmdp:notAfter>1999</cmdp:notAfter>
+                     <cmdp:date>Modern (late 20th century?)</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1450 - 1550
+[S.l.],
+[s.d.]
+HsDate = Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.
+HsBinding = Modern (late 20th-century?) binding, half white morocco over paste-paper boards, blue cloth sides. Bound over previous binding: half maroon morocco (?), marbled paper sides.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the whole gradual.
+HsDecoration = pen-flourished and decorated initials, cadel letters.
+HsLanguage = Latin.
+HsAccompanyingMaterial = With two maculatures (manuscript fragments), loosely stored between the book block and the back board, which were probably detached during an earlier rebinding of the manuscript. One is a long stroke of parchment, which seems to be older than the other one, with text in Latin. The other one is a larger vellum leaf, likely used as former paste-down, written on both sides, with two columns of text in Latin.
+HsCondition = The manuscript is damaged: leaves are (partly) torn and cut out. According to the letter attached to the recto of the first free endpaper, also the larger initials and full-page miniatures, which appeared to have been in the manuscript, were cut out, besides complete folia.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>(late) 15th century, or (early) 16th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1550</cmdp:notAfter>
+                     <cmdp:note>Although the manuscript was once dated ca. 1600, it seems more likely the manuscript was made earlier, in the (late) 15th- or (early) 16th-century.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Emile Janszen and his father (?) (Tilburg, -1913); Collectie Nederlandse Dominicanen (Zwolle) (1913?-1996). Gift by Collectie Nederlandse Domicanen (part: Dominican monastery, Zwolle) to Radboud University in 1996.
+Letter on the recto of the first free endpaper, describing how the manuscript was gifted to the Dominican monastery in Zwolle (very likely on 24 August 1913 by Emile Janszen (?)) and discussing the damage made to the manuscript and the loss of leaves and parts of them.
+Older library stamp of the Dominican monastery, Zwolle on the recto of the first free endpaper and on the verso of the second free endpaper. Later library stamp of the Dominican monastery, Zwolle, on the front and back paste-down.
+Janszen, Emile,
+former owner
+Collectie Nederlandse Dominicanen
+former owner
+Dominican monastery
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Letter on the recto of the first free endpaper, describing how the manuscript was gifted to the Dominican monastery in Zwolle (very likely on 24 August 1913 by Emile Janszen (?) and discussing the damage made to the manuscript and the loss of leaves and parts of them. </cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2345404</cmdp:provenanceUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Janszen, Emile,
+former owner
+Collectie Nederlandse Dominicanen
+former owner
+Dominican monastery
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Older library stamp of the Dominican monastery, Zwolle on the recto of the first free endpaper and on the verso of the second free endpaper. Later library stamp of the Dominican monastery, Zwolle, on the front and back paste-down.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2345404</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Collectie Nederlandse Dominicanen (Zwolle),
+Gift,
+1996.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Gift by Collectie Nederlandse Domicanen (part: Dominican monastery, Zwolle) to Radboud University in 1996.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Janszen, Emile,
+former owner
+Collectie Nederlandse Dominicanen
+former owner
+Dominican monastery
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/88646</cmdp:onlineResource>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

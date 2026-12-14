@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1789400014">2026-09-14</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://11230</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 B 2</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 B 2</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I.van Renswoude </cmdp:creator>
+            <cmdp:creator>I. van Renswoude </cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/MMW_10_B_2/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 B 2</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Vita of St. Trudo / pseudo-Donatus of Metz - Vita of St. Eucharius</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This late ninth-century hagiographical manuscript, probably produced in Tours, contains the Vita of Trudo of Metz, attributed to Donatus of Metz, and the Vita of Eucharius of Trier. Fols. 1r–7v are later additions from the tenth, eleventh, and twelfth centuries: they comprise an epilogue to the Vita of St Trudo (fols. 1r–2r), a table of contents (fols. 2v–4v), and a prologue (fols. 5r–7v)</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1onb</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>066r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Vita of St. Trudo</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>@Guicardus"</cmdp:verhuisdoos_author>
+                        <cmdp:author>Donatus of Metz</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/59479579</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                        <cmdp:scribalContext>Later hand</cmdp:scribalContext>
+                        <cmdp:note>The author's name is given in a later-added prologue (letter of dedication). </cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hagiographies">hagiographies</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The epilogue is copied twice at the beginning (fols. 1r and 1v–2r). Together with the table of contents (fols. 2v–4v) and the prologue (fols. 5r–7v), these are later additions dating from the tenth to the twelfth centuries. According to the prologue (letter of dedication), this Vita of St. Trudo was written by Donatus of Metz and dedicated to his teacher, St Angelramnus. P. C. Boeren (1979), relying on secondary literature, suggested that the author might instead have been a certain Guicardus; this hypothesis, however, has been challenged (see Handschriften uit de abdij van Sint Truiden [1986], cat. 10)</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>The Hague, MM : ms. 10 B 2, ff. 067v-082r</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>067v</cmdp:locusFrom>
+                     <cmdp:locusTo>082r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Vita of St. Eucharius</cmdp:verhuisdoos_title>
+                        <cmdp:title>Vita of St. Eucharius</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#hagiographies">hagiographies</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>A now-erased text was added on fol. 82r, after the closing rubric of the Vita of St Eucharius.</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:collation>II (4) + III-2 (8) + 7 IV (64) + I (66) + 2 IV (82)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>82</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>255mm</cmdp:height>
+                           <cmdp:width>123mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>175mm</cmdp:height>
+                           <cmdp:width>70mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Carolingian minuscule</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>littera carolina</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Colourful display script (Roman square capitals) on the title page of the Vita of St. Eucharius (fol.67v) and a decorated initial (fol.68r)</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Medieval binding, restored in the 18th century</cmdp:bindingDescription>
+                     <cmdp:date>Medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Touraine
+Tours, France, late 9th century
+Touraine
+0890-1200 $ [late 9th and 10th-12th century]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Tours, France</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q288</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q142</cmdp:placeUri>
+                     <cmdp:origDate>Late 9th century, and 10th to 12th century</cmdp:origDate>
+                     <cmdp:notBefore>800</cmdp:notBefore>
+                     <cmdp:notAfter>1199</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to the contents, possibly owned by the Benedictines of St. Trudo in Sint-Truiden. Anyhow, later owned by the Benedictines of St. James in Liège and hereafter by the Cathedral of St. Lambert, Liège. 15th-century note the fly-leaf: liber monasterii Sancti Jacobi (by another hand changed into Lamberti) Leodiensis</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>The contents point at ownership by the Benedictines of St. Trudo in Sint-Truiden. Later owned by the Benedictines of St. James in Liège and hereafter by the Cathedral of St. Lambert, Liège. 15th-century note the fly-leaf: liber monasterii Sancti Jacobi (a different hand changed this into Lamberti) Leodiensis.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2694141</cmdp:provenanceUri>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q2694141</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague in 1820-1821. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague in 1820-1821. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague in 1820-1821. Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

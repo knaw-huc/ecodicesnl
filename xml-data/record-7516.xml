@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1773398492">2026-03-13</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://7516</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 48 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 48 hs </cmdp:title>
+            <cmdp:creator>C. Burgio, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_48_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 48 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Satyrae / Juvenal, With interlinear and marginal glosses, Preceded and followed by a number of epigrams by Martial, and at least one poem by Janus Pannonius (1434-1472) (ff. 1v-18v, 141r-146r)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, written in the 15th century at an unknown location, contains Juvenal's Satyrae, with a full set of interlinear and marginal commentary (ff. 19r-141r). The text is preceded and followed by a number of epigrams by the Roman poet Martial and at least one poem by Janus Pannonius (ff. 1v-18v, 141r-146r). The book must have contained more quires before: presumably it also contained at least one text by Boethius, because the name 'boetius' is written on the edge of the book. The book features pen-flourished initials in the main part of the book in red and blue, with green touches. In the text, yellow and green touches structure the text for the eye of the reader.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1lat</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 48 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>019r</cmdp:locusFrom>
+                     <cmdp:locusTo>141r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>@Satyrae / Juvenal (and some of Martial's Epigrams)</cmdp:verhuisdoos_title>
+                        <cmdp:title>Satyrae</cmdp:title>
+                        <cmdp:title_uri>https://www.wikidata.org/entity/Q2707099</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>!068845723!D. Junius Juvenalis (ca. 60-140)</cmdp:verhuisdoos_author>
+                        <cmdp:author>Junius Juvenalis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/12538697</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#poetry">poetry</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#satires">satires</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#classical-histories">classical histories</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>141v</cmdp:locusFrom>
+                     <cmdp:locusTo>146r</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epigrammata</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/w/Item:Q285505</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Marcus Valerius Martialis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/8099277</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification>Accepted attribution</cmdp:authorQualification>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#poetry">poetry</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001v</cmdp:locusFrom>
+                     <cmdp:locusTo>018v </cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Epigrammata</cmdp:title>
+                        <cmdp:title_uri>https://data.biblissima.fr/w/Item:Q285505</cmdp:title_uri>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Marcus Valerius Martialis</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/8099277</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#poetry">poetry</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Many interlinear and marginal glosses in the Juvenal part of the manuscript.</cmdp:additions>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>146</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>128 mm</cmdp:height>
+                           <cmdp:width>86 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>16</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>78 mm</cmdp:height>
+                           <cmdp:width>58 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>1 column, 16 lines, littera hybrida, littera cursiva (C) (Epigrams)</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>The main text of Juvenal's Satyres is written in a bookhand style hybrida. The glosses and marginal commentary are in cursiva.</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:handNote>The main text of Juvenal's Satyres is written in a bookhand style hybrida. The glosses and marginal commentary are in cursiva. The added texts on ff. 1v-18v and 141v-166r are also in cursiva.</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Pen-flourished initials</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Decorated and pen-flourished initials in red, blue and white, with border painted decoration in red, green and yellow (ff. 019r; 024v; 030r; 040r; 045r; 050v; 071v; 088r; 092v; 104r; 111r; 115r; 123r; 133v; 139r. Rubrication and markings with green and yellow. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding </cmdp:bindingDescription>
+                     <cmdp:date>Post-medieval</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>[S.l.]
+Sine loco, 15th century 
+[S.l.]
+1400-1500 $ [15th century]</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:origDate>15th century</cmdp:origDate>
+                     <cmdp:notBefore>1400</cmdp:notBefore>
+                     <cmdp:notAfter>1500</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Of unknown provenance</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>unknown</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843). Donated by Georgius Coopmans (d. 1800)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843). Donated by Georgius Coopmans (d. 1800). </cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843). Donated by Georgius Coopmans (d. 1800)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Georgius Coopmans </cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4232153</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, p. 12-23; J.M.M. Hermans &amp; A. Pastoor, De oudheid in handen, Leeuwarden 2002, p. 75-76.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

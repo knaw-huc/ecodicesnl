@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776932342">2026-04-23</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://446</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 6168 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 6168 hs</cmdp:title>
+            <cmdp:creator>E. Joppe, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_6168_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 6168 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>A description by H. Wagenaar-Nolthenius has been inserted into the ms, With 19th-century additions</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, made around 1520 in Holland, is a large liturgical book with music notation: the winter part of an antiphonal (use of Rome). The text is Latin, the rubrics sometimes in Dutch. Ff. 1r-4v are added later and contain more chants in a later script and square notation. The same hand also added songs in the other part of the book.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                     <cmdp:otherLang>Dutch</cmdp:otherLang>
+                     <cmdp:note>Some rubrics in Dutch</cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 6168 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>004r</cmdp:locusFrom>
+                     <cmdp:locusTo>226r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Antiphonal, use of Rome (winter part)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Special attention is offered to St Anthony Abbot (Anthony the Great, d. 356). Songs have been added in a later hand.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:accMat>Contains later additions and a modern inserted description by H. Wagenaar-Nolthenius.</cmdp:accMat>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>unknown</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>227</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>c. 400 mm</cmdp:height>
+                           <cmdp:width>c. 280 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>9</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                     <cmdp:note>The music is notated in German plainsong notation (Hufnagelnotation).</cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Decorated initials (very simple)</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>simple decorated blue and red initials</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Contemporary medieval binding, blind stamped</cmdp:bindingDescription>
+                     <cmdp:notBefore>1510</cmdp:notBefore>
+                     <cmdp:notAfter>1530</cmdp:notAfter>
+                     <cmdp:date>c. 1520</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Holland
+Holland</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Holland</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q102911</cmdp:placeUri>
+                     <cmdp:origDate>c. 1520</cmdp:origDate>
+                     <cmdp:notBefore>1510</cmdp:notBefore>
+                     <cmdp:notAfter>1530</cmdp:notAfter>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Text in Latin, but with some Dutch in rubrics. Special attention is offered to St. Anthony Abbot. H. Wagenaar-Nolthenius first suspected an origin in Marie͏̈npoel near Oegstgeest, then concluded that the ms. may have originated in the convent of St. Catherine in Den Briel/Brielle (according to an annotation in the front of the ms., dated 13 February 1970). It could not have originated in the North-Brabant convent of Ravenstein (see provenance), as its entire library burnt down in 1539</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>In the 20th century the manuscript was owned by the Institute for Musicology at Utrecht University. A description by H. Wagenaar-Nolthenius has been added to the front board. She dates the later additions to the 19th century.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Helene Nolthenius</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/7532283</cmdp:personUri>
+                     <cmdp:personType>Annotator</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Of uncertain provenance, but the ms. was at one point in time in the convent of the Canonesses Regular of St Mary, Soeterbeek (Deursen-Ravenstein, N.-B.) (H. Wagenaar-Nolthenius, based on the 19th-century additions which correspond exactly with other mss. from that convent).</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q17439330</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Of uncertain provenance, but the ms. was in the convent of the Canonesses Regular of St. Mary, Soeterbeek (Deursen-Ravenstein, N.-B.) (H. Wagenaar-Nolthenius, based on the 19th-century additions which correspond exactly with other mss. from that convent)</cmdp:verhuisdoos_acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:note>Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, 155</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

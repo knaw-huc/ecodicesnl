@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776533199">2026-04-18</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1475282306</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 76
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript]
+(IV 76 nr.2 and nr.3)
+Liturgisch verzamelhandschrift
+Vesperal
+Processional
+IV 76 nr.2 (ff. 129-197, 200-209): Collectary for Vespers, expanded with Compline, additional antiphons (including those for Vespers of the Vigil of the Dead), hymns and other chants, a psalm tonary, a list of versicles and the rituals for a sister's investment and profession. -- Empty: ff. 199v, 209v. -- 17th-century addition: (ff. 198r-199r) Noted hymn Ihesu corona virginum.
+IV 76 nr.3 (ff. 210, 212-223): Processional (fragmentary). -- 17th-century addition: (ff. 211rv) noted hymn O lux beata Trinitas.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 76</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/85536/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 76</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Composite liturgical manuscript, consisting of a vesperal, expanded with other texts (IV 76 nr.2), and a fragmentary processional (IV 76 nr.3). This liturgical manuscript is bound after a printed psalter (IV 76 nr.1), continuing the foliation of it. Three leaves are added later (ff. 198^199 and f. 211).
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. In a printed psalter (Nijmegen, Radboud University, IV 76 nr. 1), manuscript units are inserted in the binding. The first (IV 76 nr. 2, i.e. ff. 129-197 and 200-209) is a Collectary for Vespers and Compline; the second (IV 76 nr. 3, i.e. ff. 210, 212-223) is a fragment of a Processional. The first part of the manuscript, so IV 76 nr.2, is probably made at the Brethren of the Common Life in 's-Hertogenbosch, based on the style of the manuscript. The watermarks in the paper date the first part to ca 1528-1553; the second to ca 1497-1499 for the second part.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>IV 76 nr.2 (ff. 129-197, 200-209): Collectary for Vespers, expanded with Compline, additional antiphons (including those for Vespers of the Vigil of the Dead), hymns and other chants, a psalm tonary, a list of versicles and the rituals for a sister's investment and profession. -- Empty: ff. 199v, 209v. -- 17th-century addition: (ff. 198r-199r) Noted hymn Ihesu corona virginum.
+IV 76 nr.3 (ff. 210, 212-223): Processional (fragmentary). -- 17th-century addition: (ff. 211rv) noted hymn O lux beata Trinitas.
+[Composite liturgical manuscript]
+Vesperal
+Processional
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>129r</cmdp:locusFrom>
+                     <cmdp:locusTo>209r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 76
+Nijmegen, Radboud University copy
+[Composite liturgical manuscript]
+(IV 76 nr.2 and nr.3)
+Liturgisch verzamelhandschrift
+Vesperal
+Processional
+IV 76 nr.2 (ff. 129-197, 200-209): Collectary for Vespers, expanded with Compline, additional antiphons (including those for Vespers of the Vigil of the Dead), hymns and other chants, a psalm tonary, a list of versicles and the rituals for a sister's investment and profession. -- Empty: ff. 199v, 209v. -- 17th-century addition: (ff. 198r-199r) Noted hymn Ihesu corona virginum.
+IV 76 nr.3 (ff. 210, 212-223): Processional (fragmentary). -- 17th-century addition: (ff. 211rv) noted hymn O lux beata Trinitas.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Collectary for Vespers, expanded with Compline, additional antiphons, and other texts</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Cappeval, Johanna
+1596-1660
+annotator
+Uden, Hadewich van,
+Sister,
+annotator
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Monastic libraries
+fast
+Rites and ceremonies
+fast
+Hymns
+fast
+Processionals (Liturgical Books)
+(OCoLC)fst 01078060
+fast
+Vespers (Music)
+fast
+manuscripts (documents)
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+psalms.
+aat
+graduals.
+aat
+hymns.
+aat
+processionals.
+aat
+Manuscripts
+fast
+Hymns
+fast
+Processionals (Service books)
+fast
+Graduals (Service books)
+lcgft
+Processionals (Service books)
+lcgft
+Graduels (Livres de chant liturgique)
+rvmgf
+Processionnaux.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>IV 76 nr.2 (ff. 129-197, 200-209): Collectary for Vespers, expanded with Compline, additional antiphons (including those for Vespers of the Vigil of the Dead), hymns and other chants, a psalm tonary, a list of versicles and the rituals for a sister's investment and profession. -- Empty: ff. 199v, 209v. -- 17th-century addition: (ff. 198r-199r) Noted hymn Ihesu corona virginum.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>210r</cmdp:locusFrom>
+                     <cmdp:locusTo>223v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Processional (fragmentary), with a seventeenth-century addition on f. 211rv. </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>IV 76 nr.3 (ff. 210, 212-223): Processional (fragmentary). -- 17th-century addition: (ff. 211rv) noted hymn O lux beata Trinitas.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.</cmdp:additions>
+                  <cmdp:accMat>Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs, which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas. </cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 76, ff. 129-197, 200-209</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper were used to date this part of the manuscript.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (92 leaves) :
+194 x 126 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>79</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (92 leaves) :
+194 x 126 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>194 mm</cmdp:height>
+                           <cmdp:width>126 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>21</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis and hybrida (IV 76 nr.2, 1 hand) and littera textualis (IV 76 nr.3, 1 hand)
+Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+Cappeval, Johanna
+1596-1660
+annotator
+Uden, Hadewich van,
+Sister,
+annotator
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3) ;
+Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Decorated and pen-flourished initials with border decoration, in red, gold, green, yellow, with floral motifs (e.g. 161v; 168v; 171r). The style resembles that of the Brethren of Common Life in 's-Hertogenbosch. Red and blue initials; rubrics; rubrication.  </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 76, ff. 210-223</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Ink has in some places damaged the paper</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper were used to date this part of the manuscript.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>13</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>194 mm</cmdp:height>
+                           <cmdp:width>126 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:handNote>One hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Red decorated initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A contemporary binding: brown calf over wooden boards, which have a blind-tooled fillet frame in a lozenge pattern on both boards. There are remnants of two brass fastenings, and a linen strip on the spine for protection.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1599</cmdp:notAfter>
+                     <cmdp:date>Contemporary binding</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1497 - 1553
+[S.l.] ('s-Hertogenbosch, Brethren of the Common Life?),
+[ca. 1528-1533]
+[S.l.],
+[ca.1497-1499]
+Bound with IV 76 nr.1: In hoc libello contenta: psalterium dauidicum: cum aliquot canticis ecclesiasticis. Litanie, hymni ecclesiastici [...]. Paris: [Claude Chevallon] , 1536. - OCLC 1475286639.
+HsLocalisation = Based on the style of the illumination, the illumination of the first manuscript part (IV 76 nr.2) could be possibly located at the Brethren of the Common Life in 's-Hertogenbosch.
+HsDate = Both parts (IV 76 nr.2; IV 76 nr.3) are dated respectively 1528-1553 and 1497-1499 based on the watermarks.
+HsBinding = Contemporary binding, brown calf over wooden boards, blind-tooled fillet frame in a lozenge pattern on both boards, remnants of two brass fastenings, linen strip on spine for protection.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript, alternated with text.
+HsDecoration = decorated initials, ink-drawn initials (IV 76 nr.2) and ink-drawn initials, cadel letters (IV 76 nr.3). The style of decoration of the decorated initials in IV 76 nr.2 resembles the style of decoration of the Brethren of Common Life in 's-Hertogenbosch.
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), pp. 440-441.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 94-95.
+HsAccompanying Material = Manuscript fragment of an unidentified 13-century manuscript used as binding material on the both paste-downs which were loosened from the boards during the restoration of the manuscript in 2007/2008. Added bifolium (ff. 198-199) in IV 76 nr.2 with noted hymn Ihesu corona virginum in the same 17th-century hand that added a leaf in IV 76 nr.3 (f. 211) with the noted hymn O lux beata Trinitas.
+HsMarginalia = Revisions by Sister Johanna Cappeval in IV 76 nr.2 on f. 130v. Also revisions and additions by a 17th-century hand in IV 76 nr.2 (on f. 183r) and nr. 3, by adding additional leaves and text on pasted-in strips across the original text and with the notes mostly in the original staves. Also with revisions and additions in the same way on f. 183v, but by another hand.  Marginal insertion on f. 215v by Sister Hadewich van Uden of Onze-Lieve-Vrouw in de Hage in Helmond.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>'s-Hertogenbosch, Brethren of the Common Life?</cmdp:origPlace>
+                     <cmdp:origDate>ca. 1528-1553</cmdp:origDate>
+                     <cmdp:notBefore>1518</cmdp:notBefore>
+                     <cmdp:notAfter>1563</cmdp:notAfter>
+                     <cmdp:note>The style of the decoration in this first part resembles the style of the Brethren of the Common Life in 's-Hertogenbosch. The date, ca. 1528-1553, is based on watermarks in the paper. </cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>sine loco</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1497-1499</cmdp:origDate>
+                     <cmdp:notBefore>1487</cmdp:notBefore>
+                     <cmdp:notAfter>1509</cmdp:notAfter>
+                     <cmdp:note>This second part is dated at ca. 1497-1499, based on watermarks in the paper. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Cappeval, Johanna
+1596-1660
+annotator
+Uden, Hadewich van,
+Sister,
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Uden, Hadewich van,
+Sister,
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Cappeval, Johanna
+1596-1660
+annotator
+Uden, Hadewich van,
+Sister,
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+Brethren of the Common Life
+illuminator
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/85536</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+pp. 440-441
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 94-95
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>440-441</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>94-95</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

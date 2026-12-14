@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778484945">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1428438093</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 316
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 316)
+Gebedenboek
+(ff. 1r-2r) Prayer by Saint Gregory on the Arma Christi. -- (f. 2r) Prayer to the shoulder wounds of Christ. -- (f. 2v) Prayer. -- (ff. 3r-3v) Prayer on the Sacrament. -- (ff. 4r-7v) Fifteen Pater Noster. -- (ff. 8r-8v) Prayer to the five wounds of Christ. -- (f. 8v) Prayer to the shoulder wounds of Christ (same prayer as on f. 2r). -- (f. 8v) Prayer to Christ. -- (ff. 9r-20v) Gulden litanie (Golden litany). -- (ff. 21r-22r) Prayer to Christ. -- (ff. 22r-22v) Prayer. -- (f. 23r) Prayer. -- (ff. 23v-24v) Ave Maria. -- (f. 24v) Morning prayer. -- (ff. 25r-28v) Prayer. -- (ff. 29r-33v) Prayer. -- (ff. 33v-36v) Mass prayers. -- (ff. 37r-44v) Devotional reflections. -- (ff. 45r-45v) Prayers to the apostles. -- (ff. 46r-51v) Suffrages. -- (ff. 52v-56v) Fifteen bruises of Christ. -- (ff. 56v-58r) Mass prayers. -- (ff. 58r-59r) Five Pater Noster. -- (ff. 59r-59v) Three Pater Noster. -- (ff. 60r-83v) Dialogue between Mary and the sinner / Jacobus de Gruytrode. -- (ff. 84r-91v) Reflections on five Pater Noster on the five wounds of Christ. -- (ff. 92r-95v) Mass prayers. -- (ff. 96r-97v) Indulgence prayers. -- (ff. 98r-99v) Directions for saying the creed. -- (ff. 100r-105r) Veertig cellekens (40 cellekens). -- (ff. 105r-105v) Indulgence prayers. -- (ff. 106r-117v) Mass prayers. -- (ff. 118r-149r) Litany for ceremonies in an (Augustinian?) women's monastery. -- Empty: f. 149v.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 316</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/51818/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 316</cmdp:shelfmark>
+               <cmdp:formerShelfmark>Olim. hs. Wittem 16.</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper book of prayer in Dutch is likely made in Flanders in ca. 1500. The date and localization are both based on the penwork in the manuscript, which is in the style of the Southern Netherlands. The contents suggest that the manuscript possibly was made in and for a women's monastery.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-2r) Prayer by Saint Gregory on the Arma Christi. -- (f. 2r) Prayer to the shoulder wounds of Christ. -- (f. 2v) Prayer. -- (ff. 3r-3v) Prayer on the Sacrament. -- (ff. 4r-7v) Fifteen Pater Noster. -- (ff. 8r-8v) Prayer to the five wounds of Christ. -- (f. 8v) Prayer to the shoulder wounds of Christ (same prayer as on f. 2r). -- (f. 8v) Prayer to Christ. -- (ff. 9r-20v) Gulden litanie (Golden litany). -- (ff. 21r-22r) Prayer to Christ. -- (ff. 22r-22v) Prayer. -- (f. 23r) Prayer. -- (ff. 23v-24v) Ave Maria. -- (f. 24v) Morning prayer. -- (ff. 25r-28v) Prayer. -- (ff. 29r-33v) Prayer. -- (ff. 33v-36v) Mass prayers. -- (ff. 37r-44v) Devotional reflections. -- (ff. 45r-45v) Prayers to the apostles. -- (ff. 46r-51v) Suffrages. -- (ff. 52v-56v) Fifteen bruises of Christ. -- (ff. 56v-58r) Mass prayers. -- (ff. 58r-59r) Five Pater Noster. -- (ff. 59r-59v) Three Pater Noster. -- (ff. 60r-83v) Dialogue between Mary and the sinner / Jacobus de Gruytrode. -- (ff. 84r-91v) Reflections on five Pater Noster on the five wounds of Christ. -- (ff. 92r-95v) Mass prayers. -- (ff. 96r-97v) Indulgence prayers. -- (ff. 98r-99v) Directions for saying the creed. -- (ff. 100r-105r) Veertig cellekens (40 cellekens). -- (ff. 105r-105v) Indulgence prayers. -- (ff. 106r-117v) Mass prayers. -- (ff. 118r-149r) Litany for ceremonies in an (Augustinian?) women's monastery. -- Empty: f. 149v.
+[Book of prayer]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>149r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 316
+Nijmegen, Radboud University copy
+[Book of prayer]
+(Hs 316)
+Gebedenboek
+(ff. 1r-2r) Prayer by Saint Gregory on the Arma Christi. -- (f. 2r) Prayer to the shoulder wounds of Christ. -- (f. 2v) Prayer. -- (ff. 3r-3v) Prayer on the Sacrament. -- (ff. 4r-7v) Fifteen Pater Noster. -- (ff. 8r-8v) Prayer to the five wounds of Christ. -- (f. 8v) Prayer to the shoulder wounds of Christ (same prayer as on f. 2r). -- (f. 8v) Prayer to Christ. -- (ff. 9r-20v) Gulden litanie (Golden litany). -- (ff. 21r-22r) Prayer to Christ. -- (ff. 22r-22v) Prayer. -- (f. 23r) Prayer. -- (ff. 23v-24v) Ave Maria. -- (f. 24v) Morning prayer. -- (ff. 25r-28v) Prayer. -- (ff. 29r-33v) Prayer. -- (ff. 33v-36v) Mass prayers. -- (ff. 37r-44v) Devotional reflections. -- (ff. 45r-45v) Prayers to the apostles. -- (ff. 46r-51v) Suffrages. -- (ff. 52v-56v) Fifteen bruises of Christ. -- (ff. 56v-58r) Mass prayers. -- (ff. 58r-59r) Five Pater Noster. -- (ff. 59r-59v) Three Pater Noster. -- (ff. 60r-83v) Dialogue between Mary and the sinner / Jacobus de Gruytrode. -- (ff. 84r-91v) Reflections on five Pater Noster on the five wounds of Christ. -- (ff. 92r-95v) Mass prayers. -- (ff. 96r-97v) Indulgence prayers. -- (ff. 98r-99v) Directions for saying the creed. -- (ff. 100r-105r) Veertig cellekens (40 cellekens). -- (ff. 105r-105v) Indulgence prayers. -- (ff. 106r-117v) Mass prayers. -- (ff. 118r-149r) Litany for ceremonies in an (Augustinian?) women's monastery. -- Empty: f. 149v.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Book of prayer</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Gregory
+I,
+Pope,
+approximately 540-604,
+author.
+https://id.oclc.org/worldcat/entity/E39PCjBVKFD7kpxWw7DXV3b36X
+Jacobus,
+de Gruytrode,
+active 1440-1475,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJy4hJ3Wb7ycPxwgvKBVmd
+Gimbrère, Lucie,
+Zr
+restorationist
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Gregory I</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/100184667</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Author>
+                        <cmdp:author>Jacobus de Gruytrode</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/7515276</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>Jacobus de Gruytrode is the author of (ff. 60r-83v) Dialogue between Mary and the sinner</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Prayer books
+fast
+manuscripts (documents)
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(ff. 1r-2r) Prayer by Saint Gregory on the Arma Christi. -- (f. 2r) Prayer to the shoulder wounds of Christ. -- (f. 2v) Prayer. -- (ff. 3r-3v) Prayer on the Sacrament. -- (ff. 4r-7v) Fifteen Pater Noster. -- (ff. 8r-8v) Prayer to the five wounds of Christ. -- (f. 8v) Prayer to the shoulder wounds of Christ (same prayer as on f. 2r). -- (f. 8v) Prayer to Christ. -- (ff. 9r-20v) Gulden litanie (Golden litany). -- (ff. 21r-22r) Prayer to Christ. -- (ff. 22r-22v) Prayer. -- (f. 23r) Prayer. -- (ff. 23v-24v) Ave Maria. -- (f. 24v) Morning prayer. -- (ff. 25r-28v) Prayer. -- (ff. 29r-33v) Prayer. -- (ff. 33v-36v) Mass prayers. -- (ff. 37r-44v) Devotional reflections. -- (ff. 45r-45v) Prayers to the apostles. -- (ff. 46r-51v) Suffrages. -- (ff. 52v-56v) Fifteen bruises of Christ. -- (ff. 56v-58r) Mass prayers. -- (ff. 58r-59r) Five Pater Noster. -- (ff. 59r-59v) Three Pater Noster. -- (ff. 60r-83v) Dialogue between Mary and the sinner / Jacobus de Gruytrode. -- (ff. 84r-91v) Reflections on five Pater Noster on the five wounds of Christ. -- (ff. 92r-95v) Mass prayers. -- (ff. 96r-97v) Indulgence prayers. -- (ff. 98r-99v) Directions for saying the creed. -- (ff. 100r-105r) Veertig cellekens (40 cellekens). -- (ff. 105r-105v) Indulgence prayers. -- (ff. 106r-117v) Mass prayers. -- (ff. 118r-149r) Litany for ceremonies in an (Augustinian?) women's monastery. -- Empty: f. 149v.
+Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: a letter P, and a hand.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (149 leaves) :
+135 x 95 mm
+writing area variable: varying number of lines on 90-100 x 60-70 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>149</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (149 leaves) :
+135 x 95 mm
+writing area variable: varying number of lines on 90-100 x 60-70 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>135 mm</cmdp:height>
+                           <cmdp:width>95 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>varies</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>varies</cmdp:height>
+                           <cmdp:width>varies</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida and littera cursiva (several hands)
+Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+Gregory
+I,
+Pope,
+approximately 540-604,
+author.
+Jacobus,
+de Gruytrode,
+active 1440-1475,
+attributed name.
+Gimbrère, Lucie,
+Zr
+restorationist
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Several hands. The manuscript is possibly written by a woman ("sondersse", "peccatrice").</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>vocal score
+1011
+staff notation
+1007
+Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                     <cmdp:note>Music notation in the litany on ff. 118r-123r, 142v-143v (Hufnagel notation on four lines)</cmdp:note>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, penwork ;
+Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Decorated and pen-flourished initials in red and blue, pen-flourished with blue, red and green; red initials and rubrics. In the music part also black initials with red. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>A late 19th- or early 20th-century binding: light brown calf over wooden bevelled boards. The boards are blind-tooled with a panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame. The panel stamp is the same as the one used for the binding of Hs 315. The book block has green painted edges.  The binding is restored in 1982 by Zr. Lucie Gimbrère.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1870</cmdp:notBefore>
+                     <cmdp:notAfter>1930</cmdp:notAfter>
+                     <cmdp:date>late 19th or early 20th century </cmdp:date>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère</cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Conservator</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1500 -     
+[Flanders],
+[ca. 1500]
+Based on the contents, the manuscript originates possibly from a women's monastery. In the litany, both on f. 119v and on f. 129r, Saint Augustine is mentioned as one of the first martyrs.
+HsLocalisation = The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders).
+HsDate = The penwork is the same as the penwork in Hs 235, which is dated 1503, so the manuscript could be possibly be dated ca. 1500.
+HsScribe = The manuscript is possibly written by a woman ("sondersse", "peccatrice").
+HsBinding = Late 19th- or early 20th-century binding, light brown calf over wooden bevelled boards, blind-tooled boards with panel stamp of angels before an altar on both boards, stamped within an arabesque frame which is framed within a fillet frame, green painted edges. The panel stamp is the same as the one used for the binding of Hs 315. Restored in 1982 by Zr Lucie Gimbrère.
+HsWatermark = letter P, a hand.
+HsMusicNotation = Music notation in the litany on ff. 118r-149r.
+HsDecoration = pen-flourished initials, penwork.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 316, pp. 449-462.
+HsBibliography = Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008), part VI, p. 217.
+HsBibliography =  Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Flanders</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q157070</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1500</cmdp:origDate>
+                     <cmdp:notBefore>1490</cmdp:notBefore>
+                     <cmdp:notAfter>1510</cmdp:notAfter>
+                     <cmdp:note>The penwork is the same as the penwork in Hs 235. Based on the style of the penwork, the manuscript can be located in the Southern Netherlands (Flanders), and can be dated around 1500. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Former shelfmark: Olim. hs. Wittem 16.
+Gregory
+I,
+Pope,
+approximately 540-604,
+author.
+https://id.oclc.org/worldcat/entity/E39PCjBVKFD7kpxWw7DXV3b36X
+Jacobus,
+de Gruytrode,
+active 1440-1475,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJy4hJ3Wb7ycPxwgvKBVmd
+Gimbrère, Lucie,
+Zr
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Former shelfmark: Olim. hs. Wittem 16.
+</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gregory
+I,
+Pope,
+approximately 540-604,
+author.
+https://id.oclc.org/worldcat/entity/E39PCjBVKFD7kpxWw7DXV3b36X
+Jacobus,
+de Gruytrode,
+active 1440-1475,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJy4hJ3Wb7ycPxwgvKBVmd
+Gimbrère, Lucie,
+Zr
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gregory
+I,
+Pope,
+approximately 540-604,
+author.
+https://id.oclc.org/worldcat/entity/E39PCjBVKFD7kpxWw7DXV3b36X
+Jacobus,
+de Gruytrode,
+active 1440-1475,
+attributed name.
+https://id.oclc.org/worldcat/entity/E39PBJy4hJ3Wb7ycPxwgvKBVmd
+Gimbrère, Lucie,
+Zr
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/51818</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314986</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 316, pp. 449-462
+Maria Sherwood-Smith &amp; Patricia Stoop, Repertorium van Middelnederlandse preken in handschriften tot en met 1550 = Repertorium of Middle Dutch sermons preserved in manuscripts from before 1550 (2003-2008),
+part VI, p. 217
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>449-462</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Sherwood-Smith &amp; Stoop 2003-2008</cmdp:shortTitle>
+                     <cmdp:pageRange>217</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

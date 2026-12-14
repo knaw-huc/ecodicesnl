@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1778485107">2026-05-11</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1430416752</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 322
+Nijmegen, Radboud University copy
+[Vanden XII dogheden] /
+(Hs 322)
+Horae beatae Mariae virginis
+Vanden papegaey der ydelheit
+Part 1: (ff. 1r-79r) Vanden XII dogheden / Godfried van Wevel. -- (ff. 81r-86r) Treatise. -- (ff. 86r-92v) Three exempla. -- (ff. 92v-98v) On the Testament. -- (ff. 98v-100r) On dancing. -- (f. 100r) Quote of Saint Jerome. -- (ff. 100v-101r) Five consolations. -- (f. 101r) Quote of Paul the Apostle. -- (ff. 102r-104v) Prayers (later 16th-century additions). -- (ff. 105v-122r) Anonymous letter to a 15th-century lay woman -- (ff. 123r-123v) Horae beatae Mariae virginis (fragmentary, being the same text as ff. 127rv without rubrication). -- (ff. 124r-129v) Horae beatae Mariae virginis (vesper and completen). -- Empty: ff. 79v-80v, 101v, 122v, 130rv.
+Part 2: (ff. 131r-178v) Vanden papegaey der ydelheit / Gielijs vander Schueren. -- (ff. 178rv) Colophon. -- (f. 178v) Beginning of the chronicle of the St. Agnes convent in Maaseik.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 322</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/53902/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 322</cmdp:shelfmark>
+               <cmdp:formerShelfmark>Olim hs. Wittem 22</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>The manuscript consists of two parts: ff. 1-130 (part 1) and ff. 131-178 (part 2).
+</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript consists of two parts. The first part, with Vanden XII dogheden by Godfried van Wevel and other religious texts, is likely made in the Dutch-German border region, probably in Arnhem. This first part can be dated in the second half of the fifteenth century. The second part, containing the work Vanden papegaey der ydelheit, a colophon and a beginning of the chronicle of the St. Agnes convent in Maaseik, is written by Gielijs vander Schueren. The first text in this part is also attributed to him. Based on the colophon, the manuscript is dated in 1470. The manuscript is made out of paper as well as parchment. The texts are mostly in Dutch, but some parts are in Latin. The first part has a pen-flourished initial in blue, with red and green penwork. </cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+dut
+lat
+Dutch; a few (parts of) texts in Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                     <cmdp:otherLang>Latin</cmdp:otherLang>
+                     <cmdp:note>The texts are mostly in Dutch, but there are some (parts of) texts in Latin. </cmdp:note>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Part 1: (ff. 1r-79r) Vanden XII dogheden / Godfried van Wevel. -- (ff. 81r-86r) Treatise. -- (ff. 86r-92v) Three exempla. -- (ff. 92v-98v) On the Testament. -- (ff. 98v-100r) On dancing. -- (f. 100r) Quote of Saint Jerome. -- (ff. 100v-101r) Five consolations. -- (f. 101r) Quote of Paul the Apostle. -- (ff. 102r-104v) Prayers (later 16th-century additions). -- (ff. 105v-122r) Anonymous letter to a 15th-century lay woman -- (ff. 123r-123v) Horae beatae Mariae virginis (fragmentary, being the same text as ff. 127rv without rubrication). -- (ff. 124r-129v) Horae beatae Mariae virginis (vesper and completen). -- Empty: ff. 79v-80v, 101v, 122v, 130rv.
+Part 2: (ff. 131r-178v) Vanden papegaey der ydelheit / Gielijs vander Schueren. -- (ff. 178rv) Colophon. -- (f. 178v) Beginning of the chronicle of the St. Agnes convent in Maaseik.
+[Vanden XII dogheden] /
+Godfried van Wevel
+Horae beatae Mariae virginis
+Vanden papegaey der ydelheit
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>129v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 322
+Nijmegen, Radboud University copy
+[Vanden XII dogheden] /
+(Hs 322)
+Horae beatae Mariae virginis
+Vanden papegaey der ydelheit
+Part 1: (ff. 1r-79r) Vanden XII dogheden / Godfried van Wevel. -- (ff. 81r-86r) Treatise. -- (ff. 86r-92v) Three exempla. -- (ff. 92v-98v) On the Testament. -- (ff. 98v-100r) On dancing. -- (f. 100r) Quote of Saint Jerome. -- (ff. 100v-101r) Five consolations. -- (f. 101r) Quote of Paul the Apostle. -- (ff. 102r-104v) Prayers (later 16th-century additions). -- (ff. 105v-122r) Anonymous letter to a 15th-century lay woman -- (ff. 123r-123v) Horae beatae Mariae virginis (fragmentary, being the same text as ff. 127rv without rubrication). -- (ff. 124r-129v) Horae beatae Mariae virginis (vesper and completen). -- Empty: ff. 79v-80v, 101v, 122v, 130rv.
+Part 2: (ff. 131r-178v) Vanden papegaey der ydelheit / Gielijs vander Schueren. -- (ff. 178rv) Colophon. -- (f. 178v) Beginning of the chronicle of the St. Agnes convent in Maaseik.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Vanden XII dogheden and other texts</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Godfried,
+van Wevel,
+1320-1396,
+attributed name.
+Schueren, Gielijs vander
+attributed name
+scribe
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+</cmdp:verhuisdoos_author>
+                        <cmdp:author>Godfried van Wevel</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/283891700</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>The text Vanden XII dogheden is by Godfried van Wevel.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Penwork (Decoration)
+fast
+Monastic libraries
+fast
+Christian ethics
+fast
+Exempla
+fast
+manuscripts (documents)
+aat
+compilation manuscripts
+(CStmoGRI)300403970
+aat
+prayer books.
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+Prayers and devotions
+fast
+Prayers.
+lcgft
+Prières.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#prayer-books">prayer books</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#letters">letters</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#books-of-hours">books of hours</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Part 1: (ff. 1r-79r) Vanden XII dogheden / Godfried van Wevel. -- (ff. 81r-86r) Treatise. -- (ff. 86r-92v) Three exempla. -- (ff. 92v-98v) On the Testament. -- (ff. 98v-100r) On dancing. -- (f. 100r) Quote of Saint Jerome. -- (ff. 100v-101r) Five consolations. -- (f. 101r) Quote of Paul the Apostle. -- (ff. 102r-104v) Prayers (later 16th-century additions). -- (ff. 105v-122r) Anonymous letter to a 15th-century lay woman -- (ff. 123r-123v) Horae beatae Mariae virginis (fragmentary, being the same text as ff. 127rv without rubrication). -- (ff. 124r-129v) Horae beatae Mariae virginis (vesper and completen). -- Empty: ff. 79v-80v, 101v, 122v, 130rv.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>131r</cmdp:locusFrom>
+                     <cmdp:locusTo>178v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Vanden papegaey der ydelheit, colophon and beginning of the chronicle of the St. Agnes convent in Maaseik</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Gielijs vander Schueren</cmdp:author>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:scribalContext>Original scribe</cmdp:scribalContext>
+                        <cmdp:note>Gielijs vander Schueren is mentioned in the colophon as the scribe of the second part of the manuscript. His name is also attributed to the work Vanden papegaey der ydelheit.</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-texts">religious texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#chronicles">chronicles</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>178v</cmdp:locusFrom>
+                        <cmdp:locusTo>178v</cmdp:locusTo>
+                        <cmdp:colText>"Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich"</cmdp:colText>
+                        <cmdp:Person>
+                           <cmdp:name>Gielijs vander Schueren</cmdp:name>
+                           <cmdp:personType>Scribe</cmdp:personType>
+                           <cmdp:personStatus>Named in manuscript</cmdp:personStatus>
+                        </cmdp:Person>
+                     </cmdp:Colophon>
+                     <cmdp:Note>
+                        <cmdp:note>Part 2: (ff. 131r-178v) Vanden papegaey der ydelheit / Gielijs vander Schueren. -- (ff. 178rv) Colophon. -- (f. 178v) Beginning of the chronicle of the St. Agnes convent in Maaseik.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, Hs 322, ff. 1-79</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper and parchment
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (178 leaves) :
+140 x 100 mm
+writing area: 20 lines on 99 x 66 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>129</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (178 leaves) :
+140 x 100 mm
+writing area: 20 lines on 99 x 66 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>140 mm</cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>20-26</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>varies</cmdp:height>
+                           <cmdp:width>varies</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida (two different hands, one for each part)
+For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+Schueren, Gielijs vander
+attributed name
+scribe
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>One hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part) ;
+For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Pen-flourished initial in blue, with red and green penwork (f. 001r); red decorated initials (e.g. f. 100v); red initials; rubrics.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, Hs 322, ff. 131-178</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                        <cmdp:note>The paper has watermarks: coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:measure>49</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>140 mm </cmdp:height>
+                           <cmdp:width>100 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>23</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>92 mm</cmdp:height>
+                           <cmdp:width>67 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:handNote>One hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>Red initials</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The manuscript has a new binding made by Zr. Lucie Gimbrère, dated 1986: brown calf over wooden boards.</cmdp:bindingDescription>
+                     <cmdp:date>1986</cmdp:date>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère </cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Binder</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1470 -     
+[Dutch-German border area: Arnhem?]
+[second half of the 15th century]
+[S.l.],
+1470.
+For more information on the letter to a 15th-century lay woman (ff. 105v-122r), providing an unique insight in the religious reading practices of lay women, see the article of Susanne de Jong.
+HsDate = The second part of the manuscript is dated 1470, based on the colophon. The first part is dated in the second half of the 15th century.
+HsColophon = Colophon for part 2 on f. 178rv: "Dit is vergadert ghescreuen ende voleynt op den xxviij dach in Julio van brueder gielijs vander schueren [an]no domini 1470 Dat is doen men screef duysent vierhondert ende tseuentich".
+HsScribe = According to the colophon, the manuscript was written by Gielijs vander Schueren, to whom also the text on ff. 131r-178v is attributed.
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1986, brown calf over wooden boards.
+HsWatermark = coat of arms with three fleur-de-lis (cf. Briquet 1748), letter P, unicorn (quire 6) (cf. Briquet 10024).
+HsDecoration = pen-flourished initials, penwork (first part), ink-drawn initials (simple) (second part).
+HsLanguage = Dutch; a few (parts of) texts in Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 322, pp. 483-491.
+HsBibliography = Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997), nr. 854.
+HsBibliography = Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I, pp. 32-54.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Dutch-German border region; Arnhem?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127692033</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q1310</cmdp:placeUri>
+                     <cmdp:origDate>second half of the 15th century</cmdp:origDate>
+                     <cmdp:notBefore>1450</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>1470</cmdp:origDate>
+                     <cmdp:note>The year 1470 is stated in the colophon in this second part of the manuscript. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Redemptorists CSsR, Wittem (-1975). Purchase by Radboud University from Redemptorists CSsR, Wittem in 1975.
+Former shelfmark: Olim hs. Wittem 22.
+The book's relationship to the Saint Agnes convent at Maaseik, the beginning of whose chronicle appears on f. 178v, cannot be further determined.
+Schueren, Gielijs vander
+attributed name
+scribe
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>The book's relationship to the Saint Agnes convent at Maaseik, the beginning of whose chronicle appears on f. 178v, cannot be further determined.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Schueren, Gielijs vander
+attributed name
+scribe
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Former shelfmark: Olim hs. Wittem 22.</cmdp:provenance>
+                  <cmdp:provenanceUri>https://www.wikidata.org/entity/Q1983896</cmdp:provenanceUri>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Redemptorists CSsR, Wittem,
+Purchase,
+1975.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Purchased by Radboud University from Redemptorists CSsR, Wittem in 1975.</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1983896</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Schueren, Gielijs vander
+attributed name
+scribe
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Redemptorists CSsR
+former owner
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/53902</cmdp:onlineResource>
+                  <cmdp:onlineResource>https://rkd.nl/images/314991</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 322, pp. 483-491
+Karl Stooker &amp; Theo Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden (1997),
+nr. 854
+Susanne de Jong, 'Read some good Dutch books: laypeople, books and religious reading in the late medieval domestic setting', in: Queeste 25 (2018), I,
+pp. 32-54
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>483-491</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Stooker &amp; Verbeij 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>nr. 854</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>De Jong 2018</cmdp:shortTitle>
+                     <cmdp:pageRange>32-54</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

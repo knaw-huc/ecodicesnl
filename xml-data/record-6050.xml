@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776954858">2026-04-23</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://6050</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 111 E 6</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 111 E 6 KL</cmdp:title>
+            <cmdp:creator>S. Boreel, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/0bc7bf60-3487-11e6-92f9-975e20001ab8</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>111 E 6 KL</cmdp:shelfmark>
+               <cmdp:formerShelfmark>77</cmdp:formerShelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>De quattuor coaequaevis is the frist book of the Summa de creaturis. It also circulated as an independent treatise</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript was perhaps written in 1437 as stated by the colophon, but the the watermark might point to a later dating. It is a manuscript on paper and parchment in Latin, containing the theological treatise on creation by Albertus Magnus: De quattuor coaequaevis. This is the first book of his Summa de creaturis, which also circulated as an independent treatise. The manuscript was owned in Deventer. It features red and blue pen-flourished initials. The style of the decoration suggests a place of origin in the IJssel region (Netherlands).</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 111 E 6</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r </cmdp:locusFrom>
+                     <cmdp:locusTo>144v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>De quattuor coaequaevis</cmdp:title>
+                        <cmdp:altTitle xml:lang="en">On the four coevals, book I of Summa de creaturis</cmdp:altTitle>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Albertus Magnus</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/88125532</cmdp:uri>
+                        <cmdp:authorStatus>Named in manuscript</cmdp:authorStatus>
+                        <cmdp:authorQualification/>
+                        <cmdp:note>A later hand added a note on the front flyleaf: Albertus de quatuor coequeuis</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Note>
+                        <cmdp:note>With a table of contents on fol. 151v–152r. De quattuor coaequaevis is the first book of the Summa de creaturis by Albertus Magnus. It also circulated as an independent treatise.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:Collation>
+                     <cmdp:collation>I+153</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>mixed</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment and paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>153</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>287 mm</cmdp:height>
+                           <cmdp:width>210 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>41-48</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>215 mm</cmdp:height>
+                           <cmdp:width>160 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Cursiva</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, c. 41-48 lines, littera cursiva</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>1 hand</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>One blue pen-flourished initial extending over 5 lines, with openwork flowers in the shafts (ajour); red Lombard capitals</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                        <cmdp:Locus>
+                           <cmdp:locus>001r</cmdp:locus>
+                           <cmdp:from>001r</cmdp:from>
+                           <cmdp:to>001r</cmdp:to>
+                        </cmdp:Locus>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Medieval binding, contemporary. Fifteenth-century brown calfskin binding with reinforced spine, simple tooling on the front and back boards of fillets in blind lines: a square filled with three pairs of diagonally crossing lines, forming lozenges. Two brass clasps, bosses present, leather straps absent. On the back board, upper right, a metal fitting with an eye for a chain (different from the other chain fittings in the collection but identical to Deventer, SAB: 111 E 8 KL). Binding probably from the Heer Florenshuis in Deventer.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1437</cmdp:notBefore>
+                     <cmdp:notAfter>1499</cmdp:notAfter>
+                     <cmdp:date>fifteenth century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>[S.l.]
+Northern Netherlands (?), 1437</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJsselregion  </cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1437</cmdp:origDate>
+                     <cmdp:notBefore>1437</cmdp:notBefore>
+                     <cmdp:notAfter>1437</cmdp:notAfter>
+                     <cmdp:note>According to a note on fol. 151r the manuscript was written in 1437: "Scriptus et finitus per manus etcetera anno domni millesimo cccc xxxvijo mensis octobris die xviija in punctis hore 2e post meridiem". According to CMD-NL 1 the date 1437 is dubious because the watermark resembles a watermark of 1455.</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>According to a note on the front pastedown, this manuscript was bequeathed by Willem van Lochem to the Brethren of the Common Life of SS. Mary, Gregory and Jerome (Meester Florenshuis/Fraterhuis), Deventer ("Iste liber pertinet ad librariam in domo domini florencij in dauentria. Ex legacione magistri wilhelmi de lochem") Willem van Lochem was the pastor of the church of St. Mary in Deventer. </cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:persName>Willem van Lochem </cmdp:persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/0bc7bf60-3487-11e6-92f9-975e20001ab8/media/73aa5416-6cab-bc75-b9be-ac7cffa95c57?mode=detail</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 60 ("Alberti magni Lib. quatuor."); P.C. Molhuysen and W.B.J. van Eyk, Catalogus Publicae Daventriensis, I, Daventriae 1832, no. 1719; J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, vol. I, no. 77; unpublished documentation by Bonny Rademaker-Helfferich, Athenaeumbibliotheek; G.I. Lieftinck, Manuscrits datés conservés dans les Pays-Bas. I: Les manuscrits d'origine étrangère (816-c.1550). Leiden 1964 = CMD-NL 1, no. 22; A. Weiler, Volgens de norm van de vroege kerk. De geschiedenis van de huizen van de broeders van het Gemene leven in Nederland. Nijmegen 199, p. 201</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

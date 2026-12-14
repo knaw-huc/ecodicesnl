@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777631487">2026-05-01</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://3734</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Gecontroleerd</cmdp:status>
+            <cmdp:verhuisdoos_title>Leeuwarden, Tresoar : PBF 681 hs</cmdp:verhuisdoos_title>
+            <cmdp:title>Leeuwarden, Tresoar, PBF 681 hs</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen, I. van Renswoude</cmdp:creator>
+            <cmdp:creator>I. van Renswoude</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://access.ecodices.nl/iiif/presentation/TRL_PBF_681_hs/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Leeuwarden</cmdp:settlement>
+               <cmdp:repository>Tresoar</cmdp:repository>
+               <cmdp:shelfmark>PBF 681 hs</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>With marginal notes (concordance references)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript contains the New Testament of the Bible with concordance references in the margin. According to the colophon (f. 219r) it was produced by the Brethren of the Common Life of St. Gregory (Rijke Fraterhuis), Zwolle, in 1452. The manuscript bears witness to the fact that it was read in a refectory for some time during the Middle Ages: a remark in the margin of f. 94r reads "In cena domini ad collationem in refectorio..." (Hermans &amp; Pastoor 2002, pp. 107 and 109). The manuscript features historiated initials, border decoration, and pen-flourished initials in IJssel region style.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Leeuwarden, Tresoar : PBF 681 hs</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>221v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Bible (New Testament) </cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The manuscript bears witness to the fact that it was read in a refectory for some time during the Middle Ages: a remark in the margin of f. 94r reads "In cena domini ad collationem in refectorio..." (Hermans &amp; Pastoor 2002, pp. 107 and 109).</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>221</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>390 mm</cmdp:height>
+                           <cmdp:width>287 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>32</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>265 mm</cmdp:height>
+                           <cmdp:width>178 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 32 lines each, littera textualis (formata)</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>littera textualis formata</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>Historiated initials, border decoration, pen-flourished initials in IJssel region style</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Historiated initials, border decoration, pen-flourished initials in IJssel region style</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>historiated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>border decoration</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval binding</cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+Zwolle, Netherlands, 1452</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJssel region, Zwolle</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q13189044</cmdp:placeUri>
+                     <cmdp:origDate>1452</cmdp:origDate>
+                     <cmdp:note>According to the colophon, produced by the Brethren of the Common Life of St. Gregory (Rijke Fraterhuis), Zwolle, in 1452. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843).</cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q1293929</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>From the library of the Franeker Academy (1585-1811), later Rijksathenaeum (1815-1843)</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/315800</cmdp:onlineResource>
+                  <cmdp:note>Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân, 92; 
+Cat. Verwijs 1881, p. 1882; 
+Hermans &amp; Pastoor 2002, no. 17; CMD-NL 2, no. 523
+Jacob van Sluis, Inventaris van de handschriften van de voormalige Provinsjale Biblioteek fan Fryslân. Leeuwarden 2007, p. 92;
+J.M.M. Hermans et al., De Oudheid in handen: klassieke handschriften in de Provinsjale &amp; Buma Biblioteek fan Fryslân. Exhibition catalogue Provinsjale &amp; Buma Biblioteek fan Fryslân. Leeuwarden 2002, pp. 106-108;
+B. Kruitwagen, Laat middeleeuwsche paleografica, paleotypica, liturgica, kalendalia, grammaticalia. 's-Gravenhage 1942, pp. 70-73, 76-77;
+J.P. Gumbert, Manuscrits datés conserves dans les Pays-Bas. Catalogue paléographique des manuscrits en écriture latine portent des indications de date. T. 2 : Les manuscripts d'origine néerlandaise (XIVe-XVIe siècle) et supplement du tome permier. 2 vols., Leiden/New York etc. 1988, no. 523, pls. 552-553;
+A.W. Byvanck, La miniature dans les Pays-Bas Septentrionaux. Paris 1937, pp. 97, 142, fig. 229 on pl. LXXXII;
+[J.J.M. Timmers], Verluchte handschriften uit de Nederlanden tot 1550 uit Nederlands bezit. Exhibition catalogue Museum Willet Holthuijsen. Amsterdam 1954, no. 40;
+Illuminated manuscripts in Dutch collections. An inventory compiled by the Aelxander Willem Byvanck Foundation: preliminary precursor. 3 vols., The Hague 1989-1993, part 1. (Second, revised edition), Den Haag 1991, p. 36</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

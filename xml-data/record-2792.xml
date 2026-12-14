@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1770718842">2026-02-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://2792</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Deventer, SAB : 101 D 8</cmdp:verhuisdoos_title>
+            <cmdp:title>Deventer, Athenaeumbibliotheek, 101 D 8 KL</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/manifest/c75d3b4c-cc7f-67e4-a028-f8102252e29d</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Deventer</cmdp:settlement>
+               <cmdp:repository>Athenaeum Library</cmdp:repository>
+               <cmdp:shelfmark>101 D 8 KL</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Dutch translation of Conrad of Eberbach's Exordium magnum Cisterciense, The manuscript probably formed a set with Deventer, SAB : 101 D 9 (Cat. I, no. 39) (binding and contents)</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, dated to 1469, contains a Dutch translation (from Latin) of Conrad of Eberbach's Exordium magnum Cisterciense: "Van den claren ende verluchten mannen der oerden van cistercien" (Dist. I-III). The manuscript probably formed a set with Deventer, Athenaeumbibliotheek: 101 D 9 KL (argument based on the binding and contents). The manuscript features a single decorated and pen-flourished initial. The binding suggests ownership by the Sisters of the Common Life of St. Ursula, Deventer (IJssel region, Netherlands).</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Deventer, SAB : 101 D 8</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>206v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Exordium magnum Cisterciense (in Dutch translation)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:author>Conrad of Eberbach</cmdp:author>
+                        <cmdp:uri>http://viaf.org/viaf/24956688</cmdp:uri>
+                        <cmdp:authorStatus>Attributed</cmdp:authorStatus>
+                        <cmdp:note>Dutch translation of his work</cmdp:note>
+                     </cmdp:Author>
+                     <cmdp:Translator>
+                        <cmdp:translatorStatus>Anonymous</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#religious-literature">religious literature</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Colophon>
+                        <cmdp:locusFrom>199r</cmdp:locusFrom>
+                        <cmdp:locusTo>199r</cmdp:locusTo>
+                        <cmdp:colText xml:lang="en">"Gescreuen van Johan henricsoen scoelmeyster. ende gheeyndet op sunte Appolonien dach. In den iaer ons heren M.CCCC. ende lxix. Bidt voer hem een Aue maria om god."</cmdp:colText>
+                     </cmdp:Colophon>
+                     <cmdp:Note>
+                        <cmdp:note>Dutch translation of the Exordium Magnum Cisterciense of Conrad of Eberbach, Dist. I-III: "Hier beghint dat yerste onderscheit des boekes vanden claren ende verluchten mannen der oerden van cistercien", inc.: "Die ewige god ende des ewigen godes sone ihesus cristus onse here die scepper alre dinge...".</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Note on the pastedown: "Cyrurgia magistri Guidonis", corrections in the margins.</cmdp:additions>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>chart</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>199</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>206 mm</cmdp:height>
+                           <cmdp:width>141 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24-28</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>147 mm</cmdp:height>
+                           <cmdp:width>c. 95 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 24-28 lines each, littera hybrida</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>In a note on f. 199r (rubric), the scribe identifies himself and gives a year of production: "Gescreuen van Johan henricsoen scoelmeyster. ende gheeyndet op sunte Appolonien dach. In den iaer ons heren M.CCCC. ende lxix. Bidt voer hem een Aue maria om god." [Johan Hendrikszoon, schoolmaster, 1469]</cmdp:handNote>
+                     </cmdp:HandNote>
+                     <cmdp:Person>
+                        <cmdp:name>Johan Hendrikszoon</cmdp:name>
+                        <cmdp:personType>Scribe</cmdp:personType>
+                        <cmdp:personStatus>Named in manuscript</cmdp:personStatus>
+                     </cmdp:Person>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>decorated and pen-flourished initials</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>pen-flourished initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Medieval binding, not contemporary</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>15th or 16th-century dark brown leather binding, blind tooled. 2 copper clasps (damaged), on the backside on the upper and lower right corner eyelets for a chain.</cmdp:bindingDescription>
+                     <cmdp:notBefore>1469</cmdp:notBefore>
+                     <cmdp:notAfter>1600</cmdp:notAfter>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>IJssel region (Zwolle-Zutphen)
+IJssel region (Zwolle-Zutphen), 1469</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>IJssel region (Zwolle-Zutphen)</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q127691948</cmdp:placeUri>
+                     <cmdp:origDate>1469</cmdp:origDate>
+                     <cmdp:notBefore>1469</cmdp:notBefore>
+                     <cmdp:notAfter>1469</cmdp:notAfter>
+                     <cmdp:note>According to colophon on f. 199r</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>According to a note f. 205r, copied by Johan Henricsoen in 1469</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>According to a note f. 199r, copied by Johan Henricsoen in 1469. According to database BNM the manuscript was owned by the Sisters of the Common Life of St. Ursula, Deventer (based on the binding).</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Probably acquired by the SAB after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Probably acquired by the Athenaeumbibliotheek after the dissolution of the monasteries and convents in Deventer and Diepenveen at the end of the 16th century.</cmdp:acquisition>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://athenaeumcollecties.nl/middeleeuwse-handschriften-tot-1601/detail/c75d3b4c-cc7f-67e4-a028-f8102252e29d/media/1138112e-170f-2162-8832-6a759b1a4597</cmdp:onlineResource>
+                  <cmdp:note>Catalogus Bibliothecae Publicae Daventriensis confectus a J. de Rhoer, 1761, p. 65 ("Onderscheid van den verligten mannen der ordre van Cistercien"). - P.C. Molhuysen en W.B.J. van Eyk, Catalogus Bibliothecae Publicae Daventriensis, I. Daventriae 1832, no. 1758. - J.C. van Slee, Catalogus der handschriften berustende op de Athenaeum-bibliotheek te Deventer. Deventer 1892, dl. I, no. 38. - C.G.N. de Vooys, Middelnederlandse legenden en exempelen. Bijdrage tot de kennis van de prozalitteratuur en het volksgeloof der Middeleeuwen. Groningen 1926, p. 15-20. - Jan Deschamps, Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken. Tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis, Brussel, Koninklijke Bibliotheek Albert I, 24 okt.-24 dec. 1970. Catalogus. Leiden 1972, p. 184 (ingangen 62 en 63). - Kroniek van het archief- en bibliotheekwezen in België, XLIV, 3/4 (1973), p. 712 e.v.. - J.T.J.M. Otten, Van claren ouden verluchten [etc.], Groningen 1987. - J.P. Gumbert, Manuscrits datés conservés dans les Pays-Bas. II: Les manuscrits d'origine néerlandaise (XIVe-XVIe siècles) et supplément au tome premier. Leiden 1988 = CMD-NL 2, no. 346. - K. Stooker &amp; Th. Verbeij, Collecties op orde. Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden, 2 dln. Leuven 1997, no. 324, 339, 360.</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

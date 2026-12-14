@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1776432824">2026-04-17</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1452445623</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>IV 88
+Nijmegen, Radboud University copy
+[Vesperal (incomplete)]
+(IV 88)
+Vesperale
+Vesperal, with: (ff. 1r-1v) Benedicamus tonary. -- (ff. 2r-4r) List of versicles. -- (ff. 4v-6r) Vidi aquam and Asperges me for Mass. -- (ff. 6r-8r) Responsories and antiphons for a sister's investment and profession. -- (ff. 8v-9r) Antiphons Da pacem and Media vita. -- (ff. 10r-51v) Collectary for vespers.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, IV 88</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/81417/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>IV 88</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This manuscript is part of the Soeterbeeck Collection. It is a paper manuscript, made ca. 1521-1536 (based on watermark research, ff. 1-9). It may consist of two codicological units, since different watermarks are found in ff. 1-9 versus 10-51. The manuscript contains an incomplete notated Vesperal. It is not known where it was made. The manuscript features one painted initial. The binding of the manuscript is now missing.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>Vesperal, with: (ff. 1r-1v) Benedicamus tonary. -- (ff. 2r-4r) List of versicles. -- (ff. 4v-6r) Vidi aquam and Asperges me for Mass. -- (ff. 6r-8r) Responsories and antiphons for a sister's investment and profession. -- (ff. 8v-9r) Antiphons Da pacem and Media vita. -- (ff. 10r-51v) Collectary for vespers.
+[Vesperal (incomplete)]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>009r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>IV 88
+Nijmegen, Radboud University copy
+[Vesperal (incomplete)]
+(IV 88)
+Vesperale
+Vesperal, with: (ff. 1r-1v) Benedicamus tonary. -- (ff. 2r-4r) List of versicles. -- (ff. 4v-6r) Vidi aquam and Asperges me for Mass. -- (ff. 6r-8r) Responsories and antiphons for a sister's investment and profession. -- (ff. 8v-9r) Antiphons Da pacem and Media vita. -- (ff. 10r-51v) Collectary for vespers.
+Vesperal (Catholic Church)
+fast
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Vesperal (incomplete)</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>monasteries (institutions)
+aat
+decorated initials.
+aat
+Manuscripts, Medieval
+fast
+Initials
+fast
+Monastic libraries
+fast
+Vespers (Music)
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Vespers (Music)
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>Vesperal, with: (ff. 1r-1v) Benedicamus tonary. -- (ff. 2r-4r) List of versicles. -- (ff. 4v-6r) Vidi aquam and Asperges me for Mass. -- (ff. 6r-8r) Responsories and antiphons for a sister's investment and profession. -- (ff. 8v-9r) Antiphons Da pacem and Media vita. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>010r</cmdp:locusFrom>
+                     <cmdp:locusTo>051r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Collectary for vespers</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>(ff. 10r-51v) Collectary for vespers</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect. </cmdp:additions>
+                  <cmdp:accMat>Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'. </cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 88, ff. 1-9</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Incomplete vesperal of which only 51 leaves remain. </cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper of this first part were used to date the manuscript.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (51 leaves) :
+198 x 135 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>9</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (51 leaves) :
+198 x 135 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>135 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>21</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis (1 hand)
+HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+Hovelmans, Anna,
+1610-1679
+annotator
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>Both parts are written by the same hand. </cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>choir book
+1001
+staff notation
+1007
+HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+</cmdp:verhuisdoos_musicNotation>
+                     <cmdp:musicNotation>Hufnagelschrift</cmdp:musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>1 decorated initial, ink-drawn initials (very simple) ;
+HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red and blue initials; rubrics</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:Part>
+                  <cmdp:PartTitle>
+                     <cmdp:shelfmarkPlusPageRange>Nijmegen, Radboud Universiteit, IV 88, ff. 10-51</cmdp:shelfmarkPlusPageRange>
+                  </cmdp:PartTitle>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>Some leaves are cut out in this second part (ff. 10-51).</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>There are watermarks in the paper that differ from those in the paper of the first codicological unit.</cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>42</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>198 mm</cmdp:height>
+                           <cmdp:width>135 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>21</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:decoNote>One decorated, painted field initial: gold on a pink field with red decorations; red and blue initials; rubrics</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>The binding of this manuscript is gone. Only remnants of four binding chords are still present. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1521 - 1536
+[S.l.],
+[ca. 1521-1536]
+HsDate = The manuscript is dated ca. 1521-1536 based on the watermarks in the first codicological unit.
+HsBinding = Binding gone, only remnants of four binding chords.
+HsMusicNotation = Music notation (staff notation, choir book) throughout the manuscript.
+HsDecoration = 1 decorated field initial, ink-drawn initials (very simple)
+HsLanguage = Latin.
+HsBibliography = Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023), p. 445.
+HsBibliography = Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005), pp. 120-121.
+HsAccompanying Material = Piece of paper with versicles from the 'processio ad postulandam serinitatem', headed 'Preces pro serenitate meus'.
+HsMarginalia = Revisions and additions in the hand that we attribute to sister Anna Hovelmans (f. 9v), expanding an antiphon; by a hand contemporary to the scribe, adding the collect for the feast of Anthony abbot (17 January); and by an 18th-century hand, adding a correction of the first words of the first collect.
+HsCondition = Incomplete vesperal of which only 51 leaves remain. Although they are written by the same hand, they can be regarded as two codicological units: ff. 1-9 and ff. 10-51, as the watermarks differ. Some leaves are cut out in ff. 10-51.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1521-1536</cmdp:origDate>
+                     <cmdp:notBefore>1511</cmdp:notBefore>
+                     <cmdp:notAfter>1546</cmdp:notAfter>
+                     <cmdp:note>This part of the manuscript is dated ca. 1421-1536, based on watermark research.</cmdp:note>
+                  </cmdp:Part>
+                  <cmdp:Part>
+                     <cmdp:origPlace>unknown</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q11254169</cmdp:placeUri>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Part of the Soeterbeeck Collection.
+Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Soeterbeeck Collection,
+2014.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Part of the Soeterbeeck Collection. </cmdp:acquisition>
+                  <cmdp:acquisitionUri>https://www.wikidata.org/entity/Q17439330</cmdp:acquisitionUri>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Hovelmans, Anna,
+1610-1679
+annotator
+Klooster Soeterbeeck te Deursen,
+former owner.
+https://id.oclc.org/worldcat/entity/E39QH7JmpmPMqC4RdhwHmtCxc6
+</cmdp:verhuisdoos_persName>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/81417</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Hans Kienhorst &amp; Ad Poirters, Book collections as archaeological sites : a study of interconnectedness and meaning in the historical library of the canonesses regular of Soeterbeeck (2023),
+p. 445
+Hans Kienhorst, Rijkdom in eenvoud: laatmiddeleeuwse handschriften uit klooster Soeterbeeck (2005),
+pp. 120-121
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst &amp; Poirters 2023</cmdp:shortTitle>
+                     <cmdp:pageRange>445</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Kienhorst 2005</cmdp:shortTitle>
+                     <cmdp:pageRange>120-121</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

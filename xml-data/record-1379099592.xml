@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1775818735">2026-04-10</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1379099592</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 208
+Nijmegen, Radboud University copy
+[Passion of Christ]
+(Hs 208)
+Passieverhaal
+(pp. 1-132) Passion of Christ, arranged according to the hours of the day. -- (pp. 133-172) Passion of Christ.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 208</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/94673/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 208</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This paper manuscript, made around 1500 in the eastern Netherlands, contains the Passion of Christ in Dutch. Only some remnants of the binding remain.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>dut
+Dutch.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(pp. 1-132) Passion of Christ, arranged according to the hours of the day. -- (pp. 133-172) Passion of Christ.
+[Passion of Christ]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001</cmdp:locusFrom>
+                     <cmdp:locusTo>172</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 208
+Nijmegen, Radboud University copy
+[Passion of Christ]
+(Hs 208)
+Passieverhaal
+(pp. 1-132) Passion of Christ, arranged according to the hours of the day. -- (pp. 133-172) Passion of Christ.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Passion of Christ</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Gils, Petrus Josephus Maria van,
+1869-1956,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgCMqhHJt9gjpPtKv4yVC
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>Passion cycles.
+aat
+private devotion.
+aat
+Manuscripts, Medieval
+fast
+Marginalia
+fast
+Passion of Jesus Christ
+fast
+manuscripts (documents)
+aat
+Manuscripts
+fast
+Devotional literature
+fast
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#devotional-texts">devotional texts</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+</cmdp:verhuisdoos_note>
+                        <cmdp:note>(pp. 1-132) Passion of Christ, arranged according to the hours of the day. -- (pp. 133-172) Passion of Christ. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Some strikethroughs of words in red and marginal corrections with references to the text.</cmdp:additions>
+                  <cmdp:accMat>There is a printed leaf inserted between p. 132-133 with a Litany for the Departed (Litaniae sacrae pro fidelibus vita defuncti) with an engraving of Death and two skeletons rising from their graves.</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper. </cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>paper
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Paper</cmdp:material>
+                        <cmdp:note>The watermarks in the paper are used to date the manuscript: a hand with a four-leaf clover (cf. Briquet 11435); a vase with ear and crown (cf. Briquet 12613-4); and a part of the letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam. </cmdp:note>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>pagesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (172 pages) :
+140 x 105 mm
+writing area: variable for the different hands, I: 18-19 lines on 95 x 66 mm, II: 19-20 lines on 97 x 70 mm, III: 21-22 lines on 101 x 67 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>172</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (172 pages) :
+140 x 105 mm
+writing area: variable for the different hands, I: 18-19 lines on 95 x 66 mm, II: 19-20 lines on 97 x 70 mm, III: 21-22 lines on 101 x 67 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>140 mm</cmdp:height>
+                           <cmdp:width>105 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>18-22</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>varies</cmdp:height>
+                           <cmdp:width>varies</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Hybrida</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera hybrida
+HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+Gils, Petrus Josephus Maria van,
+1869-1956,
+former owner.
+</cmdp:verhuisdoos_handNote>
+                        <cmdp:handNote>At least three different hands have been recognized. The writing area is variable for the different hands, I: 18-19 lines on 95 x 66 mm, II: 19-20 lines on 97 x 70 mm, III: 21-22 lines on 101 x 67 mm.</cmdp:handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials (simple) ;
+HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript features red initials and rubrics.</cmdp:decoNote>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>This manuscript has no binding. The book block is sewn on three supports without a cover. There are fore-edge markers on pp. 97/98 and 133/134. </cmdp:bindingDescription>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1500 -     
+[Northern Netherlands] :
+[eastern provinces],
+[ca. 1500]
+HsLocalisation = Based upon the orthography and language, the manuscript must very likely be located in the eastern Netherlands.
+HsDate = Based upon the hand and vase watermarks, the manuscript can be dated ca. 1500.
+HsBinding = Book block sewn upon three supports without a cover.
+HsWatermark = hand with a four-leaf clover (cf. Briquet 11435); vase with ear and crown (cf. Briquet 12613-4); part of letter P. The four-leaf clover (cf. Briquet 11435) watermark is the same as the one used in a manuscript with shelfmark 96 F 4, held at Bibliotheek Rotterdam.
+HsLanguage = Dutch.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 208, pp. 199-202.
+HsBibliography = W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript), in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple)
+HsMarginalia = Some strikethroughs of words in red and marginal corrections with references to the text.
+HsCondition = According to the remnants of binding ties and the quires, at least 9 quires must be lacking at the beginning. Ink sometimes bleeds through to the back of the paper.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Eastern provinces of the Northern Netherlands</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q2863378</cmdp:placeUri>
+                     <cmdp:origDate>ca. 1500</cmdp:origDate>
+                     <cmdp:notBefore>1490</cmdp:notBefore>
+                     <cmdp:notAfter>1510</cmdp:notAfter>
+                     <cmdp:note>Based on the orthography and language, the eastern Netherlands are very probable as the manuscript's place of origin. The manuscript is dated ca. 1500 based on watermarks. </cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Mgr. P.J.M. van Gils (shortly before 1940-1948). Gift by Mgr. P.J.M. van Gils (Roermond, 1869-1956) to Radboud University in 1948.
+According to Dols (1940), Van Gils possessed the manuscript only briefly when he gave it to him for study.
+Owner's inscription of Van Gils on p. 1, p. 117 and p. 172.
+With a printed leaf with a small engraving being inserted between p. 132-133.
+With fore-edge markers to pp. 97/98 and 133/134.
+Gils, Petrus Josephus Maria van,
+1869-1956,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgCMqhHJt9gjpPtKv4yVC
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>According to Dols (1940), Van Gils possessed the manuscript only briefly when he gave it to him for study. There is an owner's inscription of Van Gils on p. 1, p. 117 and p. 172.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gils, Petrus Josephus Maria van,
+1869-1956,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgCMqhHJt9gjpPtKv4yVC
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>P.J.M. van Gils</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/76083980</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Provenance>
+                  <cmdp:provenance>A printed leaf with a small engraving is inserted between p. 132-133.</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Mgr. P.J.M. van Gils (Roermond, 1869-1956),
+Gift,
+1948.
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Gift by Mgr. P.J.M. (Roermond, 1869-1956) to Radboud University in 1948.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gils, Petrus Josephus Maria van,
+1869-1956,
+former owner.
+https://id.oclc.org/worldcat/entity/E39PBJgCMqhHJt9gjpPtKv4yVC
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>P.J.M. van Gils</cmdp:persName>
+                     <cmdp:personUri>http://viaf.org/viaf/76083980</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/94673</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 208, pp. 199-202
+W. Dols, 'Een Oostmiddelnederlands passieboek' (including a description of the manuscript),
+in: Tijdschrift voor Taal en Letteren 28 (1940), pp. 151-204
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta. -- This manuscript has been digitized by the mobile scanning team of eCodicesNL in 2025, with thanks to Janou Munnik and Annelynn Koenders.</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>199-202</cmdp:pageRange>
+                  </cmdp:Bibliography>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Dols 1940</cmdp:shortTitle>
+                     <cmdp:pageRange>151-204</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

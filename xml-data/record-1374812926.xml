@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1775565560">2026-04-07</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://1374812926</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>Hs 192
+Nijmegen, Radboud University copy
+[Synodal statutes, Ordinarius]
+(Hs 192)
+Synodale statuten (met toevoegingen), Ordinarius
+(ff. 1r-22v) Synodal statutes. -- (ff. 23v-51r) Ordinarius.
+</cmdp:verhuisdoos_title>
+            <cmdp:title>Nijmegen, Radboud Universiteit, Hs 192</cmdp:title>
+            <cmdp:creator>E. Mijnster</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>https://bijzonderecollecties.ubn.ru.nl/iiif/info/Handschriften/69674/manifest.json</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Nijmegen</cmdp:settlement>
+               <cmdp:repository>Radboud University</cmdp:repository>
+               <cmdp:shelfmark>Hs 192</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:summary>This parchment manuscript contains Latin texts: synodal statutes and an ordinarius. It was written in the fourteenth century, as is suggested by paleographical arguments and the mentioning of "our predecessor" domino Guidone, who may be identified either as bishop Guido III de Bolonia (1324-1335) or as Guido IV de Ventadour (1342-1349). The calendar suggests an origin in the archdiocese of Cambrai.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>lat
+Latin.
+</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Latin</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:verhuisdoos_item>(ff. 1r-22v) Synodal statutes. -- (ff. 23v-51r) Ordinarius.
+[Synodal statutes, Ordinarius]
+</cmdp:verhuisdoos_item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>022v</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:verhuisdoos_title>Hs 192
+Nijmegen, Radboud University copy
+[Synodal statutes, Ordinarius]
+(Hs 192)
+Synodale statuten (met toevoegingen), Ordinarius
+(ff. 1r-22v) Synodal statutes. -- (ff. 23v-51r) Ordinarius.
+</cmdp:verhuisdoos_title>
+                        <cmdp:title>Synodal statutes</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:verhuisdoos_author>Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Haas, Petrus
+former owner
+</cmdp:verhuisdoos_author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:verhuisdoos_class>synods.
+aat
+Manuscripts, Medieval
+fast
+Councils and synods
+fast
+manuscripts (documents)
+aat
+statutes.
+aat
+Statutes and codes
+fast
+Manuscripts
+fast
+Lois et codes.
+rvmgf
+</cmdp:verhuisdoos_class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#law-regulations">law &amp; regulations</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:verhuisdoos_note>It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+</cmdp:verhuisdoos_note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>023v</cmdp:locusFrom>
+                     <cmdp:locusTo>051r</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Ordinarius</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#liturgy">liturgy</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>The text discusses offices and masses and was meant for private use of a priest. </cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Some corrections by expunction. On f. 9r in red, but smudged and wiped out: "Iste liber est meus".</cmdp:additions>
+                  <cmdp:Collation>
+                     <cmdp:verhuisdoos_collation>It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+</cmdp:verhuisdoos_collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:condition>The parchment is of varying quality, sometimes with holes or visible skin edges. It is quite discoloured in places and sometimes stained. Sometimes leaves smaller than the size of the book block are used. In some places (for example f. 16) the ink has gone through the parchment to such an extent that it made the other side of the sheet illegible. Pricking holes are visible.</cmdp:condition>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>parchment
+</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:verhuisdoos_measure>1 volume (51 leaves) :
+165 x 125 mm
+writing area: 24-25 lines on 119 x 87 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:measure>51</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:verhuisdoos_measure>1 volume (51 leaves) :
+165 x 125 mm
+writing area: 24-25 lines on 119 x 87 mm
+</cmdp:verhuisdoos_measure>
+                           <cmdp:height>165 mm</cmdp:height>
+                           <cmdp:width>125 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>1</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24-25</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>119 mm</cmdp:height>
+                           <cmdp:width>87 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>handwritten, littera textualis
+It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Haas, Petrus
+former owner
+</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:MusicNotation>
+                     <cmdp:verhuisdoos_musicNotation>It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+</cmdp:verhuisdoos_musicNotation>
+                  </cmdp:MusicNotation>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>ink-drawn initials (simple) ;
+It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>The manuscript has simple ink-drawn red initials; rubrication. The first part of the manuscript features some cadel letters (ff. 008r sqq) with red highlights, red line fillings. </cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>cadel letters</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:bindingDescription>New binding by Zr. Lucie Gimbrère, dated 1974: uncovered oak wooden boards with brown leather spine. The binding has two fastenings: leather ties with brass strap plates, pins and pin sockets.</cmdp:bindingDescription>
+                     <cmdp:date>1974</cmdp:date>
+                  </cmdp:Binding>
+                  <cmdp:Person>
+                     <cmdp:name>Zr. Lucie Gimbrère</cmdp:name>
+                     <cmdp:uri>https://www.wikidata.org/entity/Q96874308</cmdp:uri>
+                     <cmdp:personType>Binder</cmdp:personType>
+                  </cmdp:Person>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>1300 - 1400
+Archdiocese of Cambrai,
+[14th century]
+It seems the 'Ordinarius' was meant for private use of a priest, discussing the offices and masses.
+HsLocalisation = Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 10r, 17v). Also mentioned are "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) is possibly meant.  Besides this, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré.
+HsDate = Based on the script and the mentioned names of the bishop, the manuscript is likely manufactured in the 14th century,
+HsBinding = Binding by Zr Lucie Gimbrère, dated 1974, uncovered oak wooden boards with brown leather spine, two fastenings: leather ties with brass strap plates, pins and pin sockets.
+HsLanguage = Latin.
+HsBibliography = Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997), Hs 192, pp. 102-104.
+HsBibliography = Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+HsDecoration = ink-drawn initials (simple).
+HsMarginalia = Some corrections by expunction.
+HsCondition = The parchment, irregular of quality and sometimes with holes or missing edges, is a little discoloured and sometimes stained. Sometimes the leaves are too small.  At some places (for example f. 16) the ink has gone through the vellum to such an extent, making the other side of the sheet illegible. Pricking holes are good visible.
+</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Archdiocese of Cambrai?</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q1364285</cmdp:placeUri>
+                     <cmdp:origDate>14th century</cmdp:origDate>
+                     <cmdp:notBefore>1300</cmdp:notBefore>
+                     <cmdp:notAfter>1399</cmdp:notAfter>
+                     <cmdp:note>Both Cambrai and the archdiocese of Cambrai are mentioned in the manuscript (ff. 010r, 017v). Also mentioned is "our predecessor" domino Guidone, by whom bishop Guido III de Bolonia (1324-1335) or Guido IV de Ventadour (1342-1349) could have been indicated.  In addition, specific days in the calendar (among others those of Saint Giles and Saint Gaugericus (11 August, bishop of Cambrai)) suggest the manuscript originates from the diocese of Cambrai. The Hallelujah-verses for the Sundays after Pentecost (45v-46v) follow the usus of Prémontré. The dating in the 14th century is based on the script and the mentioning of "Guido" (who may be identified as one of two 14th-century bishops).</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:verhuisdoos_provenance>Petrus Haas (1876). Source and date of acquisition unknown, but at least before 1974, as Zr Lucie Gimbrère was responsible for the binding.
+On f. 9r in red, but smudged and wiped out: "Iste liber est meus".
+On f. 22v: "Petrus Haas 1876".
+On f. 51v an illegible inscription.
+Fore-edge marker to f. 23.
+Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Haas, Petrus
+former owner
+</cmdp:verhuisdoos_provenance>
+                  <cmdp:provenance>Various additions: On f. 9r in red, but smudged and wiped out: "Iste liber est meus". On f. 22v: "Petrus Haas 1876". On f. 51v an illegible inscription. Fore-edge marker to f. 23.</cmdp:provenance>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Haas, Petrus
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Petrus Haas</cmdp:persName>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Unknown,
+unknown,
+unknown (at least before 1974).
+</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Source and date of acquisition unknown, but at least before 1974, since in that year Zr. Lucie Gimbrère was hired to restore the binding.</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Gimbrère, Lucie,
+Zr
+binder
+restorationist
+Haas, Petrus
+former owner
+</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Zr. Lucie Gimbrère</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q96874308</cmdp:personUri>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://cdm21010.contentdm.oclc.org/cdm/ref/collection/Handschriften/id/69674</cmdp:onlineResource>
+                  <cmdp:verhuisdoos_bibliography>Gerda Huisman, Catalogus van de middeleeuwse handschriften in de Universiteitsbibliotheek Nijmegen (1997),
+Hs 192, pp. 102-104
+Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta
+</cmdp:verhuisdoos_bibliography>
+                  <cmdp:note>Also described in the digital catalogue (BNM-I) of the Bibliotheca Neerlandica Manuscripta.
+</cmdp:note>
+                  <cmdp:Bibliography>
+                     <cmdp:shortTitle>Huisman 1997</cmdp:shortTitle>
+                     <cmdp:pageRange>102-104</cmdp:pageRange>
+                  </cmdp:Bibliography>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>

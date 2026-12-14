@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?><cmd:CMD xmlns:cmd="http://www.clarin.eu/cmd/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097 http://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.2/profiles/clarin.eu:cr1:p_1744616237097/xsd" CMDVersion="1.2">
+   <cmd:Header>
+      <cmd:MdCreator>old_books</cmd:MdCreator>
+      <cmd:MdCreationDate xmlns:clariah="http://www.clariah.eu/" clariah:epoch="1777539372">2026-04-30</cmd:MdCreationDate>
+      <cmd:MdSelfLink>unl://8191</cmd:MdSelfLink>
+      <cmd:MdProfile>clarin.eu:cr1:p_1744616237097</cmd:MdProfile>
+      <cmd:MdCollectionDisplayName/>
+   </cmd:Header>
+   <cmd:Resources>
+      <cmd:ResourceProxyList/>
+      <cmd:JournalFileProxyList/>
+      <cmd:ResourceRelationList/>
+      <cmd:IsPartOfList/>
+   </cmd:Resources>
+   <cmd:Components>
+      <cmdp:eCodices xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1744616237097">
+         <cmdp:Title>
+            <cmdp:status>Klaar</cmdp:status>
+            <cmdp:verhuisdoos_title>The Hague, MM : ms. 10 D 24</cmdp:verhuisdoos_title>
+            <cmdp:title>Den Haag, Huis van het boek, MMW 10 D 24</cmdp:title>
+            <cmdp:creator>J. Knol, M. Teeuwen</cmdp:creator>
+            <cmdp:creator>M. Teeuwen</cmdp:creator>
+         </cmdp:Title>
+         <cmdp:Publication>
+            <cmdp:publisher>eCodicesNL</cmdp:publisher>
+            <cmdp:manifestUri>access.ecodices.nl/iiif/presentation/MMW_10_D_24/manifest</cmdp:manifestUri>
+         </cmdp:Publication>
+         <cmdp:Source>
+            <cmdp:MsIdentifier>
+               <cmdp:settlement>Den Haag</cmdp:settlement>
+               <cmdp:repository>House of the Book</cmdp:repository>
+               <cmdp:shelfmark>MMW 10 D 24</cmdp:shelfmark>
+            </cmdp:MsIdentifier>
+            <cmdp:ManuscriptDescription>
+               <cmdp:Summary>
+                  <cmdp:verhuisdoos_summary>Contains: Table of epistle pericopes - Letters and acts of the Apostles - Apocalypse - Old Testament Pericopes - Sermon on the suffering of Christ A; partly translated into Dutch by Johannes Scutken</cmdp:verhuisdoos_summary>
+                  <cmdp:summary>This manuscript, written in 1399 in Holland, contains biblical texts, sermons and liturgical texts in Dutch: Table of epistle pericopes; Letters and acts of the Apostles; Apocalypse: Old Testament Pericopes; Sermon on the suffering of Christ (partly translated into Dutch by Johannes Scutken). The manuscript features decorated and pen-flourished initials.</cmdp:summary>
+               </cmdp:Summary>
+               <cmdp:Contents>
+                  <cmdp:textLang>
+                     <cmdp:verhuisdoos_textLang>/1ned</cmdp:verhuisdoos_textLang>
+                     <cmdp:textLang>Dutch</cmdp:textLang>
+                  </cmdp:textLang>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>001r</cmdp:locusFrom>
+                     <cmdp:locusTo>006r</cmdp:locusTo>
+                     <cmdp:itemOrder>1</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Table of Epistle pericopes</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>201v</cmdp:locusFrom>
+                     <cmdp:locusTo>209v</cmdp:locusTo>
+                     <cmdp:itemOrder>5</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Sermons on the suffering of Christ</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Author>
+                        <cmdp:authorStatus>Anonymous</cmdp:authorStatus>
+                     </cmdp:Author>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#sermons">sermons</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>These sermons were added in later hands.</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>007r</cmdp:locusFrom>
+                     <cmdp:locusTo>105v</cmdp:locusTo>
+                     <cmdp:itemOrder>2</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Letters and Acts of the Apostles in Dutch translation</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translator>Johannes Scutken</cmdp:translator>
+                        <cmdp:uri>http://viaf.org/viaf/95147024</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>105v</cmdp:locusFrom>
+                     <cmdp:locusTo>144v</cmdp:locusTo>
+                     <cmdp:itemOrder>3</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Apocalypse in Dutch translation</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translator>Johannes Scutken</cmdp:translator>
+                        <cmdp:uri>http://viaf.org/viaf/290686696</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Translation from Latin into Dutch by Johannes Scutken</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+                  <cmdp:Item>
+                     <cmdp:locusFrom>144v</cmdp:locusFrom>
+                     <cmdp:locusTo>201v</cmdp:locusTo>
+                     <cmdp:itemOrder>4</cmdp:itemOrder>
+                     <cmdp:Title>
+                        <cmdp:title>Old Testament pericopes and Porphecies in Dutch translation</cmdp:title>
+                     </cmdp:Title>
+                     <cmdp:Translator>
+                        <cmdp:translator>Johannes Scutken</cmdp:translator>
+                        <cmdp:uri>http://viaf.org/viaf/290686696</cmdp:uri>
+                        <cmdp:translatorStatus>Attributed</cmdp:translatorStatus>
+                     </cmdp:Translator>
+                     <cmdp:Class>
+                        <cmdp:class cmd:valueConceptLink="https://skosmos.sd.di.huc.knaw.nl/ecodicesvocabs/genre#bibles">bibles</cmdp:class>
+                     </cmdp:Class>
+                     <cmdp:Note>
+                        <cmdp:note>Translation from Latin into Dutch by Johannes Scutken</cmdp:note>
+                     </cmdp:Note>
+                  </cmdp:Item>
+               </cmdp:Contents>
+            </cmdp:ManuscriptDescription>
+            <cmdp:PhysDesc>
+               <cmdp:ObjectDesc>
+                  <cmdp:form>Codex</cmdp:form>
+                  <cmdp:additions>Occasional marginal glosses</cmdp:additions>
+                  <cmdp:accMat>Inserted strip: f. 191a</cmdp:accMat>
+                  <cmdp:Collation>
+                     <cmdp:collation>III (1 + '5') + I ('6') + 11 IV (88) + V (98) + 11 IV (186) + V (196) + II-1 (199) + IV (208)</cmdp:collation>
+                  </cmdp:Collation>
+               </cmdp:ObjectDesc>
+               <cmdp:Part>
+                  <cmdp:SupportDesc>
+                     <cmdp:foliation>Mixed and muddled foliation: both modern ink foliation and contemporary foliation in Roman numerals</cmdp:foliation>
+                     <cmdp:Material>
+                        <cmdp:verhuisdoos_material>perg</cmdp:verhuisdoos_material>
+                        <cmdp:material>Parchment</cmdp:material>
+                     </cmdp:Material>
+                     <cmdp:Extent>
+                        <cmdp:MeasureLeavesCount>
+                           <cmdp:type>leavesCount</cmdp:type>
+                           <cmdp:measure>209</cmdp:measure>
+                        </cmdp:MeasureLeavesCount>
+                        <cmdp:MeasurePageDimensions>
+                           <cmdp:height>180 mm</cmdp:height>
+                           <cmdp:width>134 mm</cmdp:width>
+                        </cmdp:MeasurePageDimensions>
+                     </cmdp:Extent>
+                  </cmdp:SupportDesc>
+                  <cmdp:LayoutDesc>
+                     <cmdp:Layout>
+                        <cmdp:Columns>
+                           <cmdp:columns>2</cmdp:columns>
+                        </cmdp:Columns>
+                        <cmdp:WrittenLines>
+                           <cmdp:writtenLines>24</cmdp:writtenLines>
+                        </cmdp:WrittenLines>
+                        <cmdp:MeasureTextBlock>
+                           <cmdp:height>135 mm</cmdp:height>
+                           <cmdp:width>97 mm</cmdp:width>
+                        </cmdp:MeasureTextBlock>
+                     </cmdp:Layout>
+                  </cmdp:LayoutDesc>
+                  <cmdp:HandDesc>
+                     <cmdp:HandNote>
+                        <cmdp:script>Gothic textualis</cmdp:script>
+                        <cmdp:verhuisdoos_handNote>2 columns, 24 lines, littera textualis</cmdp:verhuisdoos_handNote>
+                     </cmdp:HandNote>
+                  </cmdp:HandDesc>
+                  <cmdp:DecoDesc>
+                     <cmdp:verhuisdoos_decoNote>pen-flourished initial</cmdp:verhuisdoos_decoNote>
+                     <cmdp:decoNote>Red and blue duplex initials, on f. 002v one duplex initial decorated with green and yellow and red and blue border decoration, and purple penwork. Red paraphs, rubrics, rubricated black initials.</cmdp:decoNote>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>decorated initials</cmdp:decoType>
+                     </cmdp:DecoElement>
+                     <cmdp:DecoElement>
+                        <cmdp:decoType>penwork</cmdp:decoType>
+                     </cmdp:DecoElement>
+                  </cmdp:DecoDesc>
+               </cmdp:Part>
+               <cmdp:BindingDesc>
+                  <cmdp:Binding>
+                     <cmdp:verhuisdoos_binding>Post-medieval binding</cmdp:verhuisdoos_binding>
+                     <cmdp:bindingDescription>Post-medieval vellum binding (17th or 18th century), blind tooled
+</cmdp:bindingDescription>
+                     <cmdp:notBefore>1600</cmdp:notBefore>
+                     <cmdp:notAfter>1800</cmdp:notAfter>
+                     <cmdp:date>17th or 18th century</cmdp:date>
+                  </cmdp:Binding>
+               </cmdp:BindingDesc>
+            </cmdp:PhysDesc>
+            <cmdp:History>
+               <cmdp:Origin>
+                  <cmdp:Part>
+                     <cmdp:verhuisdoos_origin>Holland
+Holland, Netherlands, 1399
+Holland
+1399</cmdp:verhuisdoos_origin>
+                     <cmdp:origPlace>Holland</cmdp:origPlace>
+                     <cmdp:placeUri>https://www.wikidata.org/entity/Q102911</cmdp:placeUri>
+                     <cmdp:origDate>1399</cmdp:origDate>
+                     <cmdp:note>Date based on a note on f. 195v; localisation based on the dialect</cmdp:note>
+                  </cmdp:Part>
+               </cmdp:Origin>
+               <cmdp:Provenance>
+                  <cmdp:provenance>Canonesses Regular of SS. Mary &amp; Dionysius (Ter Lelie/Nieuwe Nonnen), Amsterdam</cmdp:provenance>
+               </cmdp:Provenance>
+               <cmdp:Acquisition>
+                  <cmdp:verhuisdoos_acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_acquisition>
+                  <cmdp:acquisition>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852).</cmdp:acquisition>
+                  <cmdp:PersName>
+                     <cmdp:verhuisdoos_persName>Acquired in 1824 by Willem H.J. van Westreenen van Tielland (1783-1848) of The Hague at the auction of the collection of J. Meerman (d. 1815). Bequeathed to the State of the Netherlands, under the precondition of the foundation of a museum (founded in 1852)</cmdp:verhuisdoos_persName>
+                     <cmdp:persName>Willem H.J. van Westreenen van Tielland</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q4015771</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+                  <cmdp:PersName>
+                     <cmdp:persName>J. Meerman</cmdp:persName>
+                     <cmdp:personUri>https://www.wikidata.org/entity/Q3173480</cmdp:personUri>
+                     <cmdp:personType>Former owner</cmdp:personType>
+                  </cmdp:PersName>
+               </cmdp:Acquisition>
+            </cmdp:History>
+            <cmdp:Additional>
+               <cmdp:Availability>
+                  <cmdp:state>Free</cmdp:state>
+                  <cmdp:licence>CC0 1.0 Universal</cmdp:licence>
+                  <cmdp:licenceUri>https://creativecommons.org/publicdomain/zero/1.0/</cmdp:licenceUri>
+               </cmdp:Availability>
+               <cmdp:Bibliography>
+                  <cmdp:onlineResource>https://rkd.nl/images/314326</cmdp:onlineResource>
+                  <cmdp:note>K. Stooker and T. Verbeij, Collecties op orde: Middelnederlandse handschriften uit kloosters en semi-religieuze gemeenschappen in de Nederlanden. 2 vols., Leuven 1997, vol. 1, p. 199, dl. 2, no. 83;
+M. Schilder, Amsterdamse kloosters in de Middeleeuwen. Exhibition catalogue Universiteitsmuseum De Agnietenkapel. Amsterdam 1997, no. 33;
+P.J.H. Vermeeren, A.F. Dekker, Inventaris van de handschriften van het Museum Meermanno-Westreenianum. 's-Gravenhage 1960, no. 64;
+J.P. Gumbert, Manuscrits datés conserves dans les Pays-Bas. Catalogue paléographique des manuscrits en écriture latine portent des indications de date. T. 2 : Les manuscripts d'origine néerlandaise (XIVe-XVIe siècle) et supplement du tome permier. 2 vols., Leiden/New York etc. 1988, no. 517, pl. 511;
+I. Le Long, Boek-zaal der Nederduytsche bybels geopent, in een historische verhandelinge van de oversttinge der Heyligen Schriftuure in de Nederduytsche taal. Amsterdam 1732, pp. 287-289;
+P.C. Boeren, Catalogus van de handschriften van het Rijksmuseum Meermanno Westreenianum. The Hague 1979, p. 115
+J. Deschamps, 'De verspreiding van Johan Scutkens vertaling van het Nieuwe Testament en de Oudtestamentische perikopen', Nederlands archief voor kerkgeschiedenis 56 (1975), pp. 159-179, p. 163;
+J.A.A.M. Biemans, Middelnederlandse Bijbelhandschriften. Leiden 1984, no. 190 (with bibliography)</cmdp:note>
+               </cmdp:Bibliography>
+            </cmdp:Additional>
+         </cmdp:Source>
+      </cmdp:eCodices>
+   </cmd:Components>
+</cmd:CMD>
